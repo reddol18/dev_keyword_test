@@ -326,8 +326,8 @@ export default function ListScreen({ onExit }: { onExit: () => void }) {
             <Text style={l.dataNote}>
               학습 기록은 이 기기에만 저장됩니다. 앱을 지우면 사라집니다.
               {'\n'}
-              단어 학습은 오프라인으로 동작하고, 인터넷은 광고 표시에만
-              사용합니다.
+              단어 학습은 오프라인으로 동작하고, 인터넷은 광고 표시와
+              새 용어 목록을 받는 데만 사용합니다.
             </Text>
             <Pressable onPress={exportProgress} style={l.dataBtn}>
               <Text style={l.dataBtnText}>진도 내보내기</Text>

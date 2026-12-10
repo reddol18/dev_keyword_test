@@ -11,6 +11,8 @@ import SplashScreen from './src/SplashScreen';
 import { loadModel } from './src/embedding';
 import type { ModelStatus } from './src/embedding';
 import mobileAds from 'react-native-google-mobile-ads';
+import { BUNDLED_TERMS, setTermWords } from './src/decks';
+import { syncTerms } from './src/remoteTerms';
 
 // 네이티브 스플래시를 런칭 화면이 뜰 때까지 붙잡아 둔다.
 // 컴포넌트 밖(전역)에서 불러야 자동으로 숨겨지기 전에 실행된다.
@@ -65,6 +67,17 @@ export default function App() {
         console.warn('[model] 로딩 실패, 규칙 기반으로 동작:', e);
         setModelStatus('failed');
       });
+  }, []);
+
+  // IT 용어 목록을 원격에서 받아 온다. 바뀌면 숫자를 올려 화면을 다시
+  // 그린다 — 화면들은 그릴 때마다 getDeck() 으로 덱을 새로 읽는다.
+  // 실패해도 앱에 들어 있는 목록으로 그대로 동작한다.
+  const [, setTermsRev] = useState(0);
+  useEffect(() => {
+    syncTerms(BUNDLED_TERMS, (words) => {
+      setTermWords(words);
+      setTermsRev((n) => n + 1);
+    }).catch((e) => console.warn('[terms] 원격 목록 실패, 내장 목록으로 동작:', e));
   }, []);
 
   // 광고 SDK. 결과 화면에 배너 하나를 띄우는 데만 쓴다.

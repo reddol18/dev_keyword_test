@@ -38,6 +38,7 @@ export const DECKS: Deck[] = [
     name: 'IT 개발 용어',
     description: '면접에서 바로 나오는 용어·약어',
     modes: CHOICE_ONLY,
+    // 앱을 켜면 원격 목록으로 바뀔 수 있다 (setTermWords)
     words: itTerms as Word[],
   },
   {
@@ -50,6 +51,21 @@ export const DECKS: Deck[] = [
     words: itWords as Word[],
   },
 ];
+
+/** 앱에 들어 있는 IT 용어 목록. 원격 목록을 고를 때 기준이 된다. */
+export const BUNDLED_TERMS = itTerms as Word[];
+
+/**
+ * IT 용어 덱의 단어를 바꾼다 (`remoteTerms.ts` 가 부른다).
+ *
+ * 덱 객체를 **새로 만들어** 끼운다. 화면들이 `useMemo(..., [deck])` 로
+ * 분야·레벨 목록을 기억하고 있어서, 안의 `words` 만 바꾸면 객체가 같아
+ * 다시 계산되지 않는다. 이미 시작한 시험은 시작 시점의 목록을 그대로 쓴다.
+ */
+export function setTermWords(words: Word[]): void {
+  const i = DECKS.findIndex((d) => d.id === 'it-terms');
+  DECKS[i] = { ...DECKS[i], words };
+}
 
 /** 덱이 지원하지 않는 방식을 걸러낸다. 저장된 설정에 남아 있을 수 있다. */
 export function allowedModes(deck: Deck, modes: QuizMode[]): QuizMode[] {

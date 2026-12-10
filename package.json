@@ -31,6 +31,7 @@
     "web": "expo start --web",
     "test": "jest",
     "typecheck": "tsc --noEmit",
+    "publish-terms": "node -e \"require('fs').mkdirSync('remote',{recursive:true});require('fs').copyFileSync('data/it_terms.json','remote/it_terms.v1.json')\"",
     "postinstall": "node scripts-postinstall.js"
   },
   "jest": {
