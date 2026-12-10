@@ -442,6 +442,63 @@ STACK = [
 ]
 
 
+# ── 12/10 추가 — 최근 2주 채용공고·작업에서 나온 용어 ────────────────────
+# 출처: fund_agent 세션 제안(Vision AI·공간 AI·세무 AI 공고, 플레이 출시·GPU 작업).
+# 제안 36개 중 Docker·Serverless 는 기초에 이미 있어 뺐다.
+# 제안의 '근접어'는 관련 용어였다. near 는 정답으로 인정할 표현이므로 그대로 쓰지 않고,
+# 관련 용어는 CONFUSABLE(객관식 오답 후보)로 옮겼다.
+JD_1210 = [
+    # [Vision AI] 검출 모델과 라벨링 비용
+    ("Vision AI", "YOLO", "You Only Look Once", "이미지를 한 번 보고 물체 위치와 종류를 함께 찾는 실시간 객체 검출 모델 계열", ["욜로"], 1),
+    ("Vision AI", "RT-DETR", "Real-Time DEtection TRansformer", "트랜스포머로 만든 실시간 객체 검출 모델(YOLO 의 비교 대상)", ["알티디트르", "실시간 검출 트랜스포머"], 1),
+    ("Vision AI", "Segmentation", "Image Segmentation", "이미지를 픽셀 단위로 나눠 물체의 윤곽 영역을 구분하는 작업", ["세그멘테이션", "영상 분할", "이미지 분할"], 1),
+    ("Vision AI", "Weak supervision", "Weak Supervision", "정확한 라벨 대신 간접·부정확한 신호를 라벨로 써서 학습하는 방법", ["약지도 학습", "약한 지도 학습"], 0),
+    ("Vision AI", "Active learning", "Active Learning", "모델이 헷갈려하는 데이터부터 골라 사람이 라벨링하게 하는 방법", ["능동 학습", "액티브 러닝"], 0),
+    ("Vision AI", "Pre-labeling", "Model-assisted Pre-labeling", "모델이 라벨 초안을 먼저 달고 사람은 고치기만 하는 라벨링 방식", ["사전 라벨링", "프리라벨링"], 0),
+    ("Vision AI", "Tiled inference", "Tiled Inference (SAHI 등)", "큰 이미지를 조각으로 나눠 추론해 작은 물체를 놓치지 않게 하는 방법", ["타일 추론", "분할 추론"], 0),
+    ("Vision AI", "Class imbalance", "Class Imbalance", "클래스별 데이터 수가 크게 달라 드문 클래스를 잘 못 맞히는 문제", ["클래스 불균형", "데이터 불균형"], 0),
+    ("Vision AI", "Inter-annotator agreement", "Inter-Annotator Agreement", "라벨러끼리 같은 데이터에 같은 라벨을 다는 정도(라벨 품질 지표)", ["라벨러 간 일치도", "평가자 간 일치도"], 0),
+
+    # [LLM 서빙] 모델을 작고 빠르게
+    ("LLM 서빙", "Knowledge distillation", "Knowledge Distillation", "큰 모델(교사)의 출력을 작은 모델(학생)이 따라 배우게 해 경량화하는 기법", ["지식 증류", "증류"], 1),
+    ("LLM 서빙", "TensorRT", "NVIDIA TensorRT", "NVIDIA GPU 에서 추론이 빨라지도록 모델을 최적화·양자화하는 엔진", ["텐서RT", "텐서알티"], 1),
+    ("LLM 서빙", "ONNX", "Open Neural Network Exchange", "프레임워크가 달라도 모델을 주고받게 하는 공통 모델 형식", ["오닉스"], 1),
+    ("LLM 서빙", "Jetson", "NVIDIA Jetson", "엣지 추론용 NVIDIA 임베디드 GPU 보드", ["젯슨"], 0),
+
+    # [프레임워크·인프라]
+    ("AI·에이전트", "LangChain", "LangChain", "LLM 호출·프롬프트·도구·검색을 체인으로 엮는 프레임워크", ["랭체인"], 1),
+    ("RAG·검색", "LlamaIndex", "LlamaIndex", "문서를 색인해 LLM 에 연결하는 RAG 중심 프레임워크", ["라마인덱스"], 1),
+    ("아키텍처", "WebSocket", "WebSocket", "연결을 유지한 채 서버와 클라이언트가 양방향으로 실시간 메시지를 주고받는 프로토콜", ["웹소켓"], 1),
+    ("아키텍처", "Cold start", "Cold Start", "꺼져 있던 함수·컨테이너가 첫 요청에 기동하느라 응답이 늦어지는 현상", ["콜드 스타트", "냉시동"], 1),
+    ("개발·DevOps", "GitHub Actions", "GitHub Actions", "GitHub 저장소에서 빌드·테스트·배포를 자동으로 돌리는 CI/CD 기능", ["깃허브 액션"], 0),
+    ("쿠버네티스·인프라", "MIG / MPS", "Multi-Instance GPU / Multi-Process Service",
+     "GPU 하나를 여러 작업이 나눠 쓰는 NVIDIA 방식(MIG 는 하드웨어 분할, MPS 는 프로세스 공유)", ["GPU 분할", "GPU 공유"], 0),
+    ("모바일·프론트", "WebView", "WebView", "앱 안에서 웹페이지를 띄우는 화면 구성 요소(하이브리드 앱의 핵심)", ["웹뷰"], 0),
+    ("모바일·프론트", "AAB", "Android App Bundle", "구글 플레이 업로드용 앱 묶음 형식(기기별 APK 는 플레이가 만든다)", ["앱 번들", "안드로이드 앱 번들"], 0),
+
+    # [LLM 평가] 실험·데이터 버전 관리
+    ("LLM 평가", "MLflow", "MLflow", "실험 파라미터·지표·모델 버전을 기록하고 관리하는 MLOps 도구", ["엠엘플로"], 0),
+    ("LLM 평가", "W&B", "Weights & Biases", "학습 실험의 지표·그래프를 추적하고 비교하는 도구", ["WandB", "웨이츠 앤 바이어시스"], 0),
+    ("LLM 평가", "DVC", "Data Version Control", "데이터셋과 모델 파일을 Git 처럼 버전 관리하는 도구", ["데이터 버전 관리"], 0),
+
+    # [생성형 이미지]
+    ("생성형 이미지", "Diffusion model", "Diffusion Model", "노이즈를 단계적으로 걷어내며 이미지를 만드는 생성 모델 방식", ["확산 모델", "디퓨전 모델"], 0),
+    ("생성형 이미지", "Stable Diffusion", "Stable Diffusion", "가중치가 공개된 대표 확산 이미지 생성 모델 계열", ["스테이블 디퓨전", "SD"], 0),
+    ("생성형 이미지", "FLUX", "FLUX (Black Forest Labs)", "Stable Diffusion 개발진이 세운 회사가 만든 이미지 생성 모델 계열", ["플럭스"], 0),
+    ("생성형 이미지", "ControlNet", "ControlNet", "선화·깊이맵 등으로 구도를 고정한 채 이미지를 생성하게 하는 보조 네트워크", ["컨트롤넷"], 0),
+    ("생성형 이미지", "Image-to-video", "Image-to-Video Generation", "정지 이미지를 입력으로 움직이는 영상을 만드는 생성 기능", ["이미지 투 비디오", "I2V", "이미지 영상화"], 0),
+
+    # [공간 데이터] 건축·도면
+    ("공간 데이터", "BIM", "Building Information Modeling", "건물의 형상·자재·설비 정보를 3D 모델 하나로 관리하는 방식", ["빔", "건축 정보 모델링"], 0),
+    ("공간 데이터", "IFC", "Industry Foundation Classes", "BIM 데이터를 프로그램끼리 주고받는 표준 파일 형식", ["아이에프씨"], 0),
+    ("공간 데이터", "DWG / DXF", "Drawing / Drawing Exchange Format", "AutoCAD 도면 파일 형식(DWG)과 교환용 텍스트 형식(DXF)", ["캐드 도면", "CAD 도면"], 0),
+
+    # [품질 인증] 성능을 공식 문서로 입증할 때
+    ("품질 인증", "KOLAS", "Korea Laboratory Accreditation Scheme", "국가가 인정한 공인시험기관 제도(공식 시험성적서를 낸다)", ["콜라스", "공인시험기관"], 0),
+    ("품질 인증", "TTA", "Telecommunications Technology Association", "SW·AI 시험인증(GS 인증 등)을 맡는 한국정보통신기술협회", ["한국정보통신기술협회"], 0),
+]
+
+
 # ── 0. 기초 (면접장에서 '쉬운데 안 떠오르는' 용어 — 로드밸런싱 사례) ─────────
 B = "기초"
 BASIC = [
@@ -667,13 +724,25 @@ CONFUSABLE = [
     # 같은 입력에 같은 답이 나오게 하는 이야기 — 셋이 자주 섞인다.
     # deterministic 은 영단어 덱에 있어 여기 못 넣는다(묶음은 한 덱 안에서만 쓴다).
     ["Reproducibility", "Temperature", "Idempotency"],            # 재현 정도 / 무작위성 조절 / 여러 번 호출
+    # 12/10 추가분
+    ["YOLO", "RT-DETR", "Object detection"],                      # CNN 계열 / 트랜스포머 계열 / 작업 이름
+    ["Object detection", "Segmentation", "Bounding box"],         # 박스로 찾기 / 픽셀 윤곽 / 결과 좌표
+    ["Knowledge distillation", "Quantization", "LoRA"],           # 작은 모델에 옮기기 / 정밀도 낮추기 / 일부만 학습
+    ["TensorRT", "ONNX", "vLLM"],                                 # GPU 최적화 엔진 / 교환 형식 / LLM 서빙 엔진
+    ["LangChain", "LlamaIndex", "LangGraph"],                     # 체인 / 색인·RAG / 상태 그래프
+    ["Weak supervision", "Active learning", "Pre-labeling"],      # 약한 라벨 / 고를 데이터 / 초안 라벨
+    ["MLflow", "W&B", "DVC"],                                     # 실험·모델 기록 / 실험 그래프 / 데이터 버전
+    ["Diffusion model", "Stable Diffusion", "ControlNet"],        # 방식 / 모델 / 구도 고정 보조
+    ["BIM", "IFC", "DWG / DXF"],                                  # 관리 방식 / BIM 교환 형식 / CAD 도면
+    ["KOLAS", "TTA"],                                             # 시험기관 인정 제도 / 시험인증 기관
+    ["WebSocket", "SSE", "Webhook"],                              # 양방향 / 서버→브라우저 / 서버→서버
 ]
 
 
 def main():
     global T
     # 기초는 level 1. Load balancer 는 기초의 Load balancing 과 겹치므로 아키텍처에서 뺀다.
-    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK \
+    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 \
         + [(c, w, f, k, n, 0) for c, w, f, k, n in BASIC]
     lv = {w: 1 for _, w, *_ in BASIC}
 

@@ -1426,7 +1426,8 @@
       "Pub/Sub",
       "Event-driven",
       "SSE",
-      "Streaming"
+      "Streaming",
+      "WebSocket"
     ]
   },
   {
@@ -2838,7 +2839,8 @@
     ],
     "confusable": [
       "LoRA",
-      "Fine-tuning"
+      "Fine-tuning",
+      "Knowledge distillation"
     ]
   },
   {
@@ -2859,7 +2861,8 @@
     ],
     "confusable": [
       "Quantization",
-      "Fine-tuning"
+      "Fine-tuning",
+      "Knowledge distillation"
     ]
   },
   {
@@ -2922,7 +2925,9 @@
     ],
     "confusable": [
       "Gemma",
-      "Open-weight model"
+      "Open-weight model",
+      "TensorRT",
+      "ONNX"
     ]
   },
   {
@@ -3801,7 +3806,11 @@
     ],
     "confusable": [
       "MOT",
-      "Re-ID"
+      "Re-ID",
+      "YOLO",
+      "RT-DETR",
+      "Segmentation",
+      "Bounding box"
     ]
   },
   {
@@ -3822,7 +3831,9 @@
     ],
     "confusable": [
       "IoU",
-      "mAP"
+      "mAP",
+      "Object detection",
+      "Segmentation"
     ]
   },
   {
@@ -5649,7 +5660,9 @@
     ],
     "confusable": [
       "StateGraph",
-      "Subgraph"
+      "Subgraph",
+      "LangChain",
+      "LlamaIndex"
     ]
   },
   {
@@ -6761,7 +6774,8 @@
       "RxJS",
       "Observable",
       "Webhook",
-      "Streaming"
+      "Streaming",
+      "WebSocket"
     ]
   },
   {
@@ -7025,6 +7039,665 @@
     "confusable": [
       "Agile",
       "Scrum"
+    ]
+  },
+  {
+    "word": "YOLO",
+    "meanings": [
+      "이미지를 한 번 보고 물체 위치와 종류를 함께 찾는 실시간 객체 검출 모델 계열",
+      "You Only Look Once"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "욜로"
+    ],
+    "level": 3,
+    "aliases": [
+      "YOLO",
+      "You Only Look Once"
+    ],
+    "confusable": [
+      "RT-DETR",
+      "Object detection"
+    ]
+  },
+  {
+    "word": "RT-DETR",
+    "meanings": [
+      "트랜스포머로 만든 실시간 객체 검출 모델(YOLO 의 비교 대상)",
+      "Real-Time DEtection TRansformer"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "알티디트르",
+      "실시간 검출 트랜스포머"
+    ],
+    "level": 3,
+    "aliases": [
+      "RT-DETR",
+      "Real-Time DEtection TRansformer"
+    ],
+    "confusable": [
+      "YOLO",
+      "Object detection"
+    ]
+  },
+  {
+    "word": "Segmentation",
+    "meanings": [
+      "이미지를 픽셀 단위로 나눠 물체의 윤곽 영역을 구분하는 작업",
+      "Image Segmentation"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "세그멘테이션",
+      "영상 분할",
+      "이미지 분할"
+    ],
+    "level": 3,
+    "aliases": [
+      "Segmentation",
+      "Image Segmentation"
+    ],
+    "confusable": [
+      "Object detection",
+      "Bounding box"
+    ]
+  },
+  {
+    "word": "Weak supervision",
+    "meanings": [
+      "정확한 라벨 대신 간접·부정확한 신호를 라벨로 써서 학습하는 방법",
+      "Weak Supervision"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "약지도 학습",
+      "약한 지도 학습"
+    ],
+    "level": 2,
+    "aliases": [
+      "Weak supervision",
+      "Weak Supervision"
+    ],
+    "confusable": [
+      "Active learning",
+      "Pre-labeling"
+    ]
+  },
+  {
+    "word": "Active learning",
+    "meanings": [
+      "모델이 헷갈려하는 데이터부터 골라 사람이 라벨링하게 하는 방법",
+      "Active Learning"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "능동 학습",
+      "액티브 러닝"
+    ],
+    "level": 2,
+    "aliases": [
+      "Active learning",
+      "Active Learning"
+    ],
+    "confusable": [
+      "Weak supervision",
+      "Pre-labeling"
+    ]
+  },
+  {
+    "word": "Pre-labeling",
+    "meanings": [
+      "모델이 라벨 초안을 먼저 달고 사람은 고치기만 하는 라벨링 방식",
+      "Model-assisted Pre-labeling"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "사전 라벨링",
+      "프리라벨링"
+    ],
+    "level": 2,
+    "aliases": [
+      "Pre-labeling",
+      "Model-assisted Pre-labeling"
+    ],
+    "confusable": [
+      "Weak supervision",
+      "Active learning"
+    ]
+  },
+  {
+    "word": "Tiled inference",
+    "meanings": [
+      "큰 이미지를 조각으로 나눠 추론해 작은 물체를 놓치지 않게 하는 방법",
+      "Tiled Inference (SAHI 등)"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "타일 추론",
+      "분할 추론"
+    ],
+    "level": 2,
+    "aliases": [
+      "Tiled inference",
+      "Tiled Inference (SAHI 등)"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Class imbalance",
+    "meanings": [
+      "클래스별 데이터 수가 크게 달라 드문 클래스를 잘 못 맞히는 문제",
+      "Class Imbalance"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "클래스 불균형",
+      "데이터 불균형"
+    ],
+    "level": 2,
+    "aliases": [
+      "Class imbalance",
+      "Class Imbalance"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Inter-annotator agreement",
+    "meanings": [
+      "라벨러끼리 같은 데이터에 같은 라벨을 다는 정도(라벨 품질 지표)",
+      "Inter-Annotator Agreement"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "라벨러 간 일치도",
+      "평가자 간 일치도"
+    ],
+    "level": 2,
+    "aliases": [
+      "Inter-annotator agreement",
+      "Inter-Annotator Agreement"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Knowledge distillation",
+    "meanings": [
+      "큰 모델(교사)의 출력을 작은 모델(학생)이 따라 배우게 해 경량화하는 기법",
+      "Knowledge Distillation"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "지식 증류",
+      "증류"
+    ],
+    "level": 3,
+    "aliases": [
+      "Knowledge distillation",
+      "Knowledge Distillation"
+    ],
+    "confusable": [
+      "Quantization",
+      "LoRA"
+    ]
+  },
+  {
+    "word": "TensorRT",
+    "meanings": [
+      "NVIDIA GPU 에서 추론이 빨라지도록 모델을 최적화·양자화하는 엔진",
+      "NVIDIA TensorRT"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "텐서RT",
+      "텐서알티"
+    ],
+    "level": 3,
+    "aliases": [
+      "TensorRT",
+      "NVIDIA TensorRT"
+    ],
+    "confusable": [
+      "ONNX",
+      "vLLM"
+    ]
+  },
+  {
+    "word": "ONNX",
+    "meanings": [
+      "프레임워크가 달라도 모델을 주고받게 하는 공통 모델 형식",
+      "Open Neural Network Exchange"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "오닉스"
+    ],
+    "level": 3,
+    "aliases": [
+      "ONNX",
+      "Open Neural Network Exchange"
+    ],
+    "confusable": [
+      "TensorRT",
+      "vLLM"
+    ]
+  },
+  {
+    "word": "Jetson",
+    "meanings": [
+      "엣지 추론용 NVIDIA 임베디드 GPU 보드",
+      "NVIDIA Jetson"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "젯슨"
+    ],
+    "level": 2,
+    "aliases": [
+      "Jetson",
+      "NVIDIA Jetson"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "LangChain",
+    "meanings": [
+      "LLM 호출·프롬프트·도구·검색을 체인으로 엮는 프레임워크",
+      "LangChain"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "랭체인"
+    ],
+    "level": 3,
+    "aliases": [
+      "LangChain"
+    ],
+    "confusable": [
+      "LlamaIndex",
+      "LangGraph"
+    ]
+  },
+  {
+    "word": "LlamaIndex",
+    "meanings": [
+      "문서를 색인해 LLM 에 연결하는 RAG 중심 프레임워크",
+      "LlamaIndex"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "라마인덱스"
+    ],
+    "level": 3,
+    "aliases": [
+      "LlamaIndex"
+    ],
+    "confusable": [
+      "LangChain",
+      "LangGraph"
+    ]
+  },
+  {
+    "word": "WebSocket",
+    "meanings": [
+      "연결을 유지한 채 서버와 클라이언트가 양방향으로 실시간 메시지를 주고받는 프로토콜",
+      "WebSocket"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "웹소켓"
+    ],
+    "level": 3,
+    "aliases": [
+      "WebSocket"
+    ],
+    "confusable": [
+      "SSE",
+      "Webhook"
+    ]
+  },
+  {
+    "word": "Cold start",
+    "meanings": [
+      "꺼져 있던 함수·컨테이너가 첫 요청에 기동하느라 응답이 늦어지는 현상",
+      "Cold Start"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "콜드 스타트",
+      "냉시동"
+    ],
+    "level": 3,
+    "aliases": [
+      "Cold start",
+      "Cold Start"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "GitHub Actions",
+    "meanings": [
+      "GitHub 저장소에서 빌드·테스트·배포를 자동으로 돌리는 CI/CD 기능",
+      "GitHub Actions"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "깃허브 액션"
+    ],
+    "level": 2,
+    "aliases": [
+      "GitHub Actions"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "MIG / MPS",
+    "meanings": [
+      "GPU 하나를 여러 작업이 나눠 쓰는 NVIDIA 방식(MIG 는 하드웨어 분할, MPS 는 프로세스 공유)",
+      "Multi-Instance GPU / Multi-Process Service"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "GPU 분할",
+      "GPU 공유"
+    ],
+    "level": 2,
+    "aliases": [
+      "MIG / MPS",
+      "Multi-Instance GPU / Multi-Process Service"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "WebView",
+    "meanings": [
+      "앱 안에서 웹페이지를 띄우는 화면 구성 요소(하이브리드 앱의 핵심)",
+      "WebView"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "웹뷰"
+    ],
+    "level": 2,
+    "aliases": [
+      "WebView"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "AAB",
+    "meanings": [
+      "구글 플레이 업로드용 앱 묶음 형식(기기별 APK 는 플레이가 만든다)",
+      "Android App Bundle"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "앱 번들",
+      "안드로이드 앱 번들"
+    ],
+    "level": 2,
+    "aliases": [
+      "AAB",
+      "Android App Bundle"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "MLflow",
+    "meanings": [
+      "실험 파라미터·지표·모델 버전을 기록하고 관리하는 MLOps 도구",
+      "MLflow"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "엠엘플로"
+    ],
+    "level": 2,
+    "aliases": [
+      "MLflow"
+    ],
+    "confusable": [
+      "W&B",
+      "DVC"
+    ]
+  },
+  {
+    "word": "W&B",
+    "meanings": [
+      "학습 실험의 지표·그래프를 추적하고 비교하는 도구",
+      "Weights & Biases"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "WandB",
+      "웨이츠 앤 바이어시스"
+    ],
+    "level": 2,
+    "aliases": [
+      "W&B",
+      "Weights & Biases"
+    ],
+    "confusable": [
+      "MLflow",
+      "DVC"
+    ]
+  },
+  {
+    "word": "DVC",
+    "meanings": [
+      "데이터셋과 모델 파일을 Git 처럼 버전 관리하는 도구",
+      "Data Version Control"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "데이터 버전 관리"
+    ],
+    "level": 2,
+    "aliases": [
+      "DVC",
+      "Data Version Control"
+    ],
+    "confusable": [
+      "MLflow",
+      "W&B"
+    ]
+  },
+  {
+    "word": "Diffusion model",
+    "meanings": [
+      "노이즈를 단계적으로 걷어내며 이미지를 만드는 생성 모델 방식",
+      "Diffusion Model"
+    ],
+    "partOfSpeech": "생성형 이미지",
+    "near": [
+      "확산 모델",
+      "디퓨전 모델"
+    ],
+    "level": 2,
+    "aliases": [
+      "Diffusion model",
+      "Diffusion Model"
+    ],
+    "confusable": [
+      "Stable Diffusion",
+      "ControlNet"
+    ]
+  },
+  {
+    "word": "Stable Diffusion",
+    "meanings": [
+      "가중치가 공개된 대표 확산 이미지 생성 모델 계열",
+      "Stable Diffusion"
+    ],
+    "partOfSpeech": "생성형 이미지",
+    "near": [
+      "스테이블 디퓨전",
+      "SD"
+    ],
+    "level": 2,
+    "aliases": [
+      "Stable Diffusion"
+    ],
+    "confusable": [
+      "Diffusion model",
+      "ControlNet"
+    ]
+  },
+  {
+    "word": "FLUX",
+    "meanings": [
+      "Stable Diffusion 개발진이 세운 회사가 만든 이미지 생성 모델 계열",
+      "FLUX (Black Forest Labs)"
+    ],
+    "partOfSpeech": "생성형 이미지",
+    "near": [
+      "플럭스"
+    ],
+    "level": 2,
+    "aliases": [
+      "FLUX",
+      "FLUX (Black Forest Labs)"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "ControlNet",
+    "meanings": [
+      "선화·깊이맵 등으로 구도를 고정한 채 이미지를 생성하게 하는 보조 네트워크",
+      "ControlNet"
+    ],
+    "partOfSpeech": "생성형 이미지",
+    "near": [
+      "컨트롤넷"
+    ],
+    "level": 2,
+    "aliases": [
+      "ControlNet"
+    ],
+    "confusable": [
+      "Diffusion model",
+      "Stable Diffusion"
+    ]
+  },
+  {
+    "word": "Image-to-video",
+    "meanings": [
+      "정지 이미지를 입력으로 움직이는 영상을 만드는 생성 기능",
+      "Image-to-Video Generation"
+    ],
+    "partOfSpeech": "생성형 이미지",
+    "near": [
+      "이미지 투 비디오",
+      "I2V",
+      "이미지 영상화"
+    ],
+    "level": 2,
+    "aliases": [
+      "Image-to-video",
+      "Image-to-Video Generation"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "BIM",
+    "meanings": [
+      "건물의 형상·자재·설비 정보를 3D 모델 하나로 관리하는 방식",
+      "Building Information Modeling"
+    ],
+    "partOfSpeech": "공간 데이터",
+    "near": [
+      "빔",
+      "건축 정보 모델링"
+    ],
+    "level": 2,
+    "aliases": [
+      "BIM",
+      "Building Information Modeling"
+    ],
+    "confusable": [
+      "IFC",
+      "DWG / DXF"
+    ]
+  },
+  {
+    "word": "IFC",
+    "meanings": [
+      "BIM 데이터를 프로그램끼리 주고받는 표준 파일 형식",
+      "Industry Foundation Classes"
+    ],
+    "partOfSpeech": "공간 데이터",
+    "near": [
+      "아이에프씨"
+    ],
+    "level": 2,
+    "aliases": [
+      "IFC",
+      "Industry Foundation Classes"
+    ],
+    "confusable": [
+      "BIM",
+      "DWG / DXF"
+    ]
+  },
+  {
+    "word": "DWG / DXF",
+    "meanings": [
+      "AutoCAD 도면 파일 형식(DWG)과 교환용 텍스트 형식(DXF)",
+      "Drawing / Drawing Exchange Format"
+    ],
+    "partOfSpeech": "공간 데이터",
+    "near": [
+      "캐드 도면",
+      "CAD 도면"
+    ],
+    "level": 2,
+    "aliases": [
+      "DWG / DXF",
+      "Drawing / Drawing Exchange Format"
+    ],
+    "confusable": [
+      "BIM",
+      "IFC"
+    ]
+  },
+  {
+    "word": "KOLAS",
+    "meanings": [
+      "국가가 인정한 공인시험기관 제도(공식 시험성적서를 낸다)",
+      "Korea Laboratory Accreditation Scheme"
+    ],
+    "partOfSpeech": "품질 인증",
+    "near": [
+      "콜라스",
+      "공인시험기관"
+    ],
+    "level": 2,
+    "aliases": [
+      "KOLAS",
+      "Korea Laboratory Accreditation Scheme"
+    ],
+    "confusable": [
+      "TTA"
+    ]
+  },
+  {
+    "word": "TTA",
+    "meanings": [
+      "SW·AI 시험인증(GS 인증 등)을 맡는 한국정보통신기술협회",
+      "Telecommunications Technology Association"
+    ],
+    "partOfSpeech": "품질 인증",
+    "near": [
+      "한국정보통신기술협회"
+    ],
+    "level": 2,
+    "aliases": [
+      "TTA",
+      "Telecommunications Technology Association"
+    ],
+    "confusable": [
+      "KOLAS"
     ]
   },
   {
