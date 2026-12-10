@@ -1,7 +1,10 @@
 import type { QuizMode, Word } from './types';
 import { ALL_MODES } from './types';
 
-import itTerms from '../data/it_terms.json';
+// 앱에 넣는 것은 원본(it_terms.json)이 아니라 출시 때 떠 둔 사본이다.
+// 원본은 원격 배포본(remote/it_terms.v1.json)이 되고, 그 사이 늘어난
+// 용어는 앱이 켜질 때 받아 온다. 사본 갱신: npm run bundle-terms
+import itTerms from '../data/it_terms.bundled.json';
 import itWords from '../data/it_words.json';
 
 export type DeckId = 'it-terms' | 'it-words';

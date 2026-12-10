@@ -1,0 +1,8576 @@
+[
+  {
+    "word": "LLM",
+    "meanings": [
+      "대규모 언어 모델",
+      "Large Language Model"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "거대언어모델",
+      "언어모델"
+    ],
+    "level": 3,
+    "aliases": [
+      "LLM",
+      "Large Language Model"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Agent",
+    "meanings": [
+      "목표를 받아 도구를 쓰며 스스로 여러 단계를 수행하는 AI",
+      "AI Agent"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "에이전트",
+      "자율 AI"
+    ],
+    "level": 3,
+    "aliases": [
+      "Agent",
+      "AI Agent"
+    ],
+    "confusable": [
+      "Subagent",
+      "Multi-agent",
+      "Orchestration"
+    ]
+  },
+  {
+    "word": "Agentic workflow",
+    "meanings": [
+      "에이전트가 계획·실행·검토를 반복하는 작업 흐름",
+      "Agentic Workflow"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "에이전트형 워크플로"
+    ],
+    "level": 3,
+    "aliases": [
+      "Agentic workflow",
+      "Agentic Workflow"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "System prompt",
+    "meanings": [
+      "모델의 역할·규칙·권한을 정해 두는 최상위 지시문",
+      "System Prompt"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "시스템 프롬프트",
+      "시스템 지시"
+    ],
+    "level": 3,
+    "aliases": [
+      "System prompt",
+      "System Prompt"
+    ],
+    "confusable": [
+      "Few-shot",
+      "CoT",
+      "Temperature"
+    ]
+  },
+  {
+    "word": "Tool calling",
+    "meanings": [
+      "모델이 외부 함수·API를 호출하는 기능",
+      "Tool / Function Calling"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "함수 호출",
+      "펑션 콜링",
+      "도구 호출"
+    ],
+    "level": 3,
+    "aliases": [
+      "Tool calling",
+      "Tool / Function Calling",
+      "Function calling"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "MCP",
+    "meanings": [
+      "AI가 외부 도구·데이터에 붙는 표준 연결 규약",
+      "Model Context Protocol"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "모델 컨텍스트 프로토콜"
+    ],
+    "level": 3,
+    "aliases": [
+      "MCP",
+      "Model Context Protocol"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "RAG",
+    "meanings": [
+      "검색한 자료를 근거로 답을 생성하는 방식",
+      "Retrieval-Augmented Generation"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "검색 증강 생성"
+    ],
+    "level": 3,
+    "aliases": [
+      "RAG",
+      "Retrieval-Augmented Generation"
+    ],
+    "confusable": [
+      "Fine-tuning",
+      "Grounding",
+      "Embedding"
+    ]
+  },
+  {
+    "word": "HITL",
+    "meanings": [
+      "중요 단계에 사람의 확인·승인을 끼워 넣는 구조",
+      "Human-in-the-Loop"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "휴먼 인 더 루프",
+      "사람 개입"
+    ],
+    "level": 3,
+    "aliases": [
+      "HITL",
+      "Human-in-the-Loop"
+    ],
+    "confusable": [
+      "Escalation",
+      "Approval gate",
+      "interrupt",
+      "Review flag"
+    ]
+  },
+  {
+    "word": "Guardrail",
+    "meanings": [
+      "모델이 넘지 말아야 할 행동을 막는 안전장치",
+      "Guardrail"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "가드레일",
+      "안전장치"
+    ],
+    "level": 3,
+    "aliases": [
+      "Guardrail"
+    ],
+    "confusable": [
+      "Hallucination",
+      "Prompt injection"
+    ]
+  },
+  {
+    "word": "Hallucination",
+    "meanings": [
+      "사실이 아닌 내용을 그럴듯하게 지어내는 현상",
+      "Hallucination"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "환각",
+      "할루시네이션"
+    ],
+    "level": 3,
+    "aliases": [
+      "Hallucination"
+    ],
+    "confusable": [
+      "Prompt injection",
+      "Guardrail"
+    ]
+  },
+  {
+    "word": "Grounding",
+    "meanings": [
+      "답을 실제 자료·데이터에 근거하게 만드는 것",
+      "Grounding"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "그라운딩",
+      "근거 기반"
+    ],
+    "level": 3,
+    "aliases": [
+      "Grounding"
+    ],
+    "confusable": [
+      "RAG",
+      "Fine-tuning",
+      "Embedding"
+    ]
+  },
+  {
+    "word": "Escalation",
+    "meanings": [
+      "에이전트가 판단 범위를 넘으면 사람에게 넘기는 것",
+      "Escalation"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "에스컬레이션",
+      "상위 이관"
+    ],
+    "level": 3,
+    "aliases": [
+      "Escalation"
+    ],
+    "confusable": [
+      "HITL",
+      "Approval gate"
+    ]
+  },
+  {
+    "word": "Reversibility",
+    "meanings": [
+      "행동이 틀렸을 때 되돌릴 수 있는 정도(자율 허용 기준)",
+      "Reversibility"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "가역성",
+      "되돌림 가능성"
+    ],
+    "level": 3,
+    "aliases": [
+      "Reversibility"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Confidence",
+    "meanings": [
+      "모델이 자기 판단을 얼마나 확신하는지의 값",
+      "Confidence Score"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "확신도",
+      "신뢰도"
+    ],
+    "level": 3,
+    "aliases": [
+      "Confidence",
+      "Confidence Score"
+    ],
+    "confusable": [
+      "Logprobs",
+      "Calibration"
+    ]
+  },
+  {
+    "word": "Orchestration",
+    "meanings": [
+      "여러 에이전트·도구의 순서와 역할을 조율하는 것",
+      "Agent Orchestration"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "오케스트레이션",
+      "조율"
+    ],
+    "level": 3,
+    "aliases": [
+      "Orchestration",
+      "Agent Orchestration"
+    ],
+    "confusable": [
+      "Agent",
+      "Subagent",
+      "Multi-agent"
+    ]
+  },
+  {
+    "word": "Multi-agent",
+    "meanings": [
+      "역할이 다른 에이전트 여럿이 협업하는 구조",
+      "Multi-Agent System"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "멀티 에이전트",
+      "다중 에이전트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Multi-agent",
+      "Multi-Agent System"
+    ],
+    "confusable": [
+      "Agent",
+      "Subagent",
+      "Orchestration"
+    ]
+  },
+  {
+    "word": "Subagent",
+    "meanings": [
+      "메인 에이전트가 일을 떼어 맡기는 하위 에이전트",
+      "Subagent"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "서브에이전트",
+      "하위 에이전트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Subagent"
+    ],
+    "confusable": [
+      "Agent",
+      "Multi-agent",
+      "Orchestration"
+    ]
+  },
+  {
+    "word": "Context window",
+    "meanings": [
+      "모델이 한 번에 읽을 수 있는 토큰 한도",
+      "Context Window"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "컨텍스트 윈도",
+      "문맥 길이"
+    ],
+    "level": 3,
+    "aliases": [
+      "Context window",
+      "Context Window"
+    ],
+    "confusable": [
+      "Token",
+      "Embedding"
+    ]
+  },
+  {
+    "word": "Token",
+    "meanings": [
+      "모델이 글을 쪼개 처리하는 단위(과금 단위)",
+      "Token"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "토큰"
+    ],
+    "level": 2,
+    "aliases": [
+      "Token"
+    ],
+    "confusable": [
+      "Context window",
+      "Embedding"
+    ]
+  },
+  {
+    "word": "Embedding",
+    "meanings": [
+      "글의 의미를 숫자 벡터로 바꾼 것",
+      "Embedding"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "임베딩",
+      "벡터화"
+    ],
+    "level": 2,
+    "aliases": [
+      "Embedding"
+    ],
+    "confusable": [
+      "RAG",
+      "Fine-tuning",
+      "Grounding",
+      "Token",
+      "Context window",
+      "Chunking",
+      "Top-k",
+      "Cosine similarity"
+    ]
+  },
+  {
+    "word": "Vector DB",
+    "meanings": [
+      "임베딩을 저장해 의미로 검색하는 DB",
+      "Vector Database"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "벡터 데이터베이스",
+      "벡터 DB"
+    ],
+    "level": 2,
+    "aliases": [
+      "Vector DB",
+      "Vector Database"
+    ],
+    "confusable": [
+      "pgvector",
+      "Milvus",
+      "Qdrant"
+    ]
+  },
+  {
+    "word": "Fine-tuning",
+    "meanings": [
+      "기존 모델을 특정 데이터로 추가 학습시키는 것",
+      "Fine-tuning"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "파인튜닝",
+      "미세조정"
+    ],
+    "level": 2,
+    "aliases": [
+      "Fine-tuning"
+    ],
+    "confusable": [
+      "RAG",
+      "Grounding",
+      "Embedding",
+      "LoRA",
+      "Quantization",
+      "Data drift",
+      "Eval"
+    ]
+  },
+  {
+    "word": "RLHF",
+    "meanings": [
+      "사람 피드백으로 모델을 강화학습시키는 방법",
+      "Reinforcement Learning from Human Feedback"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "인간 피드백 강화학습"
+    ],
+    "level": 2,
+    "aliases": [
+      "RLHF",
+      "Reinforcement Learning from Human Feedback"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "CoT",
+    "meanings": [
+      "단계별로 생각을 풀어 답하게 하는 기법",
+      "Chain-of-Thought"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "사고의 사슬",
+      "단계적 추론"
+    ],
+    "level": 2,
+    "aliases": [
+      "CoT",
+      "Chain-of-Thought"
+    ],
+    "confusable": [
+      "System prompt",
+      "Few-shot",
+      "Temperature"
+    ]
+  },
+  {
+    "word": "ReAct",
+    "meanings": [
+      "생각과 행동(도구 사용)을 번갈아 하는 에이전트 패턴",
+      "Reason + Act"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "리액트 패턴"
+    ],
+    "level": 2,
+    "aliases": [
+      "ReAct",
+      "Reason + Act"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Few-shot",
+    "meanings": [
+      "예시 몇 개를 프롬프트에 넣어 따라 하게 하는 것",
+      "Few-shot Prompting"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "퓨샷",
+      "예시 학습"
+    ],
+    "level": 2,
+    "aliases": [
+      "Few-shot",
+      "Few-shot Prompting"
+    ],
+    "confusable": [
+      "System prompt",
+      "CoT",
+      "Temperature"
+    ]
+  },
+  {
+    "word": "Eval",
+    "meanings": [
+      "모델·에이전트 품질을 정해진 시험셋으로 재는 것",
+      "Evaluation"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "평가",
+      "이밸"
+    ],
+    "level": 3,
+    "aliases": [
+      "Eval",
+      "Evaluation",
+      "Evals"
+    ],
+    "confusable": [
+      "RAGAS",
+      "Faithfulness",
+      "Golden set",
+      "Data drift",
+      "Fine-tuning",
+      "LangSmith",
+      "Langfuse",
+      "LLM-as-judge"
+    ]
+  },
+  {
+    "word": "Prompt injection",
+    "meanings": [
+      "외부 입력에 숨긴 지시로 모델을 조종하는 공격",
+      "Prompt Injection"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "프롬프트 인젝션",
+      "프롬프트 주입"
+    ],
+    "level": 3,
+    "aliases": [
+      "Prompt injection",
+      "Prompt Injection"
+    ],
+    "confusable": [
+      "Hallucination",
+      "Guardrail",
+      "Replay attack",
+      "Header spoofing"
+    ]
+  },
+  {
+    "word": "Red teaming",
+    "meanings": [
+      "일부러 공격해 약점을 찾는 검증",
+      "Red Teaming"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "레드팀",
+      "레드티밍"
+    ],
+    "level": 2,
+    "aliases": [
+      "Red teaming",
+      "Red Teaming"
+    ],
+    "confusable": [
+      "OWASP",
+      "OWASP LLM Top 10"
+    ]
+  },
+  {
+    "word": "Temperature",
+    "meanings": [
+      "답의 무작위성(창의성)을 정하는 값",
+      "Temperature"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "온도",
+      "템퍼러처"
+    ],
+    "level": 2,
+    "aliases": [
+      "Temperature"
+    ],
+    "confusable": [
+      "System prompt",
+      "Few-shot",
+      "CoT",
+      "Reproducibility",
+      "Idempotency"
+    ]
+  },
+  {
+    "word": "Inference",
+    "meanings": [
+      "학습된 모델로 실제 답을 내는 과정",
+      "Inference"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "추론",
+      "인퍼런스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Inference"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SLM",
+    "meanings": [
+      "작고 가벼운 언어 모델(기업 내부 구축·기기 내 실행용)",
+      "Small Language Model"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "소형 언어 모델",
+      "sLLM",
+      "경량 LLM"
+    ],
+    "level": 3,
+    "aliases": [
+      "SLM",
+      "Small Language Model",
+      "sLLM",
+      "SLLM",
+      "경량 LLM",
+      "소형 LLM"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "On-device AI",
+    "meanings": [
+      "서버 없이 기기 안에서 도는 AI",
+      "On-device AI"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "온디바이스",
+      "기기 내 AI"
+    ],
+    "level": 2,
+    "aliases": [
+      "On-device AI"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Multimodal",
+    "meanings": [
+      "글·이미지·음성 등 여러 형식을 함께 다루는 것",
+      "Multimodal"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "멀티모달",
+      "다중 모달"
+    ],
+    "level": 2,
+    "aliases": [
+      "Multimodal"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "AX",
+    "meanings": [
+      "AI로 업무·조직을 바꾸는 것",
+      "AI Transformation"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "AI 전환",
+      "AI 트랜스포메이션"
+    ],
+    "level": 3,
+    "aliases": [
+      "AX",
+      "AI Transformation"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Sovereign AI",
+    "meanings": [
+      "자국 기술·데이터로 통제하는 AI",
+      "Sovereign AI"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "소버린 AI",
+      "주권 AI"
+    ],
+    "level": 2,
+    "aliases": [
+      "Sovereign AI"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "CI/CD",
+    "meanings": [
+      "코드 통합·테스트·배포를 자동으로 이어 가는 체계",
+      "Continuous Integration / Continuous Delivery"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "지속적 통합 배포"
+    ],
+    "level": 3,
+    "aliases": [
+      "CI/CD",
+      "Continuous Integration / Continuous Delivery",
+      "CICD",
+      "CI CD"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "DevOps",
+    "meanings": [
+      "개발과 운영을 한 흐름으로 자동화하는 문화·방식",
+      "Development + Operations"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "데브옵스"
+    ],
+    "level": 3,
+    "aliases": [
+      "DevOps",
+      "Development + Operations"
+    ],
+    "confusable": [
+      "MLOps",
+      "LLMOps"
+    ]
+  },
+  {
+    "word": "LLMOps",
+    "meanings": [
+      "LLM 기반 서비스의 배포·평가·모니터링 운영",
+      "LLM Operations"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "엘엘엠옵스"
+    ],
+    "level": 3,
+    "aliases": [
+      "LLMOps",
+      "LLM Operations"
+    ],
+    "confusable": [
+      "MLOps",
+      "DevOps"
+    ]
+  },
+  {
+    "word": "MLOps",
+    "meanings": [
+      "ML 모델의 학습·배포·운영 자동화",
+      "Machine Learning Operations"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "엠엘옵스"
+    ],
+    "level": 2,
+    "aliases": [
+      "MLOps",
+      "Machine Learning Operations"
+    ],
+    "confusable": [
+      "LLMOps",
+      "DevOps"
+    ]
+  },
+  {
+    "word": "Spec-driven development",
+    "meanings": [
+      "명세를 먼저 쓰고 그 명세로 AI·코드를 구현하는 방식",
+      "Spec-driven Development"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "명세 주도 개발",
+      "스펙 드리븐"
+    ],
+    "level": 3,
+    "aliases": [
+      "Spec-driven development",
+      "Spec-driven Development"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Vibe coding",
+    "meanings": [
+      "자연어로 AI에게 지시하며 코드를 만드는 방식",
+      "Vibe Coding"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "바이브 코딩"
+    ],
+    "level": 2,
+    "aliases": [
+      "Vibe coding",
+      "Vibe Coding"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Hook",
+    "meanings": [
+      "특정 이벤트 때 자동 실행되게 걸어 두는 스크립트",
+      "Hook"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "훅",
+      "후크"
+    ],
+    "level": 3,
+    "aliases": [
+      "Hook"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "PR",
+    "meanings": [
+      "변경 코드를 합치기 전 검토를 요청하는 것",
+      "Pull Request"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "풀 리퀘스트",
+      "병합 요청"
+    ],
+    "level": 3,
+    "aliases": [
+      "PR",
+      "Pull Request"
+    ],
+    "confusable": [
+      "Commit",
+      "Branch",
+      "Merge"
+    ]
+  },
+  {
+    "word": "Code review",
+    "meanings": [
+      "다른 사람이 코드를 검토하는 과정",
+      "Code Review"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "코드 리뷰"
+    ],
+    "level": 2,
+    "aliases": [
+      "Code review",
+      "Code Review"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "TDD",
+    "meanings": [
+      "테스트를 먼저 쓰고 코드를 맞추는 개발 방식",
+      "Test-Driven Development"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "테스트 주도 개발"
+    ],
+    "level": 2,
+    "aliases": [
+      "TDD",
+      "Test-Driven Development"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Regression test",
+    "meanings": [
+      "고친 뒤 기존 기능이 안 깨졌는지 보는 테스트",
+      "Regression Test"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "회귀 테스트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Regression test",
+      "Regression Test"
+    ],
+    "confusable": [
+      "QA",
+      "UAT",
+      "Smoke test",
+      "E2E test"
+    ]
+  },
+  {
+    "word": "E2E test",
+    "meanings": [
+      "사용자 흐름 처음부터 끝까지 검증하는 테스트",
+      "End-to-End Test"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "종단간 테스트",
+      "이투이"
+    ],
+    "level": 2,
+    "aliases": [
+      "E2E test",
+      "End-to-End Test"
+    ],
+    "confusable": [
+      "QA",
+      "UAT",
+      "Regression test",
+      "Smoke test"
+    ]
+  },
+  {
+    "word": "Smoke test",
+    "meanings": [
+      "핵심 기능만 빠르게 켜 보는 최소 테스트",
+      "Smoke Test"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "스모크 테스트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Smoke test",
+      "Smoke Test"
+    ],
+    "confusable": [
+      "QA",
+      "UAT",
+      "Regression test",
+      "E2E test"
+    ]
+  },
+  {
+    "word": "Rollback",
+    "meanings": [
+      "문제 생긴 배포를 이전 상태로 되돌리는 것",
+      "Rollback"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "롤백",
+      "되돌리기"
+    ],
+    "level": 3,
+    "aliases": [
+      "Rollback"
+    ],
+    "confusable": [
+      "Canary release",
+      "Blue-green",
+      "Feature flag"
+    ]
+  },
+  {
+    "word": "Canary release",
+    "meanings": [
+      "일부 사용자에게만 먼저 배포해 보는 방식",
+      "Canary Release"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "카나리 배포"
+    ],
+    "level": 2,
+    "aliases": [
+      "Canary release",
+      "Canary Release"
+    ],
+    "confusable": [
+      "Blue-green",
+      "Feature flag",
+      "Rollback"
+    ]
+  },
+  {
+    "word": "Blue-green",
+    "meanings": [
+      "두 환경을 두고 한 번에 전환하는 배포",
+      "Blue-Green Deployment"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "블루그린 배포"
+    ],
+    "level": 2,
+    "aliases": [
+      "Blue-green",
+      "Blue-Green Deployment"
+    ],
+    "confusable": [
+      "Canary release",
+      "Feature flag",
+      "Rollback"
+    ]
+  },
+  {
+    "word": "Feature flag",
+    "meanings": [
+      "코드 배포 없이 기능을 켜고 끄는 스위치",
+      "Feature Flag"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "기능 플래그",
+      "피처 토글"
+    ],
+    "level": 2,
+    "aliases": [
+      "Feature flag",
+      "Feature Flag"
+    ],
+    "confusable": [
+      "Canary release",
+      "Blue-green",
+      "Rollback"
+    ]
+  },
+  {
+    "word": "IaC",
+    "meanings": [
+      "인프라 구성을 코드로 관리하는 것",
+      "Infrastructure as Code"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "코드형 인프라"
+    ],
+    "level": 2,
+    "aliases": [
+      "IaC",
+      "Infrastructure as Code"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Observability",
+    "meanings": [
+      "로그·지표·추적으로 시스템 내부 상태를 보는 능력",
+      "Observability"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "관측성",
+      "옵저버빌리티"
+    ],
+    "level": 3,
+    "aliases": [
+      "Observability"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SLA",
+    "meanings": [
+      "서비스 수준 약정(지키기로 한 응답·가용 수준)",
+      "Service Level Agreement"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "서비스 수준 협약"
+    ],
+    "level": 3,
+    "aliases": [
+      "SLA",
+      "Service Level Agreement"
+    ],
+    "confusable": [
+      "SLO",
+      "SLI"
+    ]
+  },
+  {
+    "word": "SLO",
+    "meanings": [
+      "내부적으로 정한 서비스 수준 목표치",
+      "Service Level Objective"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "서비스 수준 목표"
+    ],
+    "level": 3,
+    "aliases": [
+      "SLO",
+      "Service Level Objective"
+    ],
+    "confusable": [
+      "SLA",
+      "SLI"
+    ]
+  },
+  {
+    "word": "SLI",
+    "meanings": [
+      "서비스 수준을 재는 실제 지표(응답시간 등)",
+      "Service Level Indicator"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "서비스 수준 지표"
+    ],
+    "level": 2,
+    "aliases": [
+      "SLI",
+      "Service Level Indicator"
+    ],
+    "confusable": [
+      "SLA",
+      "SLO"
+    ]
+  },
+  {
+    "word": "MTTR",
+    "meanings": [
+      "장애부터 복구까지 평균 시간",
+      "Mean Time To Recovery"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "평균 복구 시간"
+    ],
+    "level": 3,
+    "aliases": [
+      "MTTR",
+      "Mean Time To Recovery"
+    ],
+    "confusable": [
+      "Incident",
+      "Postmortem",
+      "Runbook"
+    ]
+  },
+  {
+    "word": "Incident",
+    "meanings": [
+      "서비스에 영향을 준 장애·사고",
+      "Incident"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "인시던트",
+      "장애"
+    ],
+    "level": 2,
+    "aliases": [
+      "Incident"
+    ],
+    "confusable": [
+      "Postmortem",
+      "Runbook",
+      "MTTR"
+    ]
+  },
+  {
+    "word": "Postmortem",
+    "meanings": [
+      "장애 후 원인·재발방지를 정리하는 회고",
+      "Postmortem"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "포스트모템",
+      "사후 분석"
+    ],
+    "level": 3,
+    "aliases": [
+      "Postmortem"
+    ],
+    "confusable": [
+      "Incident",
+      "Runbook",
+      "MTTR"
+    ]
+  },
+  {
+    "word": "Runbook",
+    "meanings": [
+      "상황별 대응 절차를 적어 둔 운영 매뉴얼",
+      "Runbook"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "런북",
+      "운영 절차서"
+    ],
+    "level": 3,
+    "aliases": [
+      "Runbook"
+    ],
+    "confusable": [
+      "Incident",
+      "Postmortem",
+      "MTTR"
+    ]
+  },
+  {
+    "word": "Idempotency",
+    "meanings": [
+      "같은 요청을 여러 번 해도 결과가 한 번과 같은 성질",
+      "Idempotency"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "멱등성"
+    ],
+    "level": 3,
+    "aliases": [
+      "Idempotency"
+    ],
+    "confusable": [
+      "At-least-once",
+      "Retry / Backoff",
+      "Reproducibility",
+      "Temperature"
+    ]
+  },
+  {
+    "word": "Retry / Backoff",
+    "meanings": [
+      "실패 시 간격을 늘려 가며 다시 시도하는 것",
+      "Retry with Exponential Backoff"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "재시도",
+      "지수 백오프"
+    ],
+    "level": 3,
+    "aliases": [
+      "Retry / Backoff",
+      "Retry with Exponential Backoff",
+      "Retry",
+      "Backoff",
+      "Exponential backoff"
+    ],
+    "confusable": [
+      "At-least-once",
+      "Idempotency"
+    ]
+  },
+  {
+    "word": "Rate limit",
+    "meanings": [
+      "일정 시간당 요청 수를 제한하는 것",
+      "Rate Limiting"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "속도 제한",
+      "호출 제한"
+    ],
+    "level": 2,
+    "aliases": [
+      "Rate limit",
+      "Rate Limiting"
+    ],
+    "confusable": [
+      "429 / Retry-After",
+      "Backpressure"
+    ]
+  },
+  {
+    "word": "Circuit breaker",
+    "meanings": [
+      "실패가 이어지면 호출을 잠시 끊어 전체 장애를 막는 패턴",
+      "Circuit Breaker"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "서킷 브레이커"
+    ],
+    "level": 2,
+    "aliases": [
+      "Circuit breaker",
+      "Circuit Breaker"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Cron",
+    "meanings": [
+      "정해진 시각에 작업을 자동 실행하는 스케줄러",
+      "Cron"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "크론",
+      "예약 실행"
+    ],
+    "level": 2,
+    "aliases": [
+      "Cron"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Daemon",
+    "meanings": [
+      "뒤에서 계속 돌며 일하는 프로그램",
+      "Daemon"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "데몬",
+      "백그라운드 프로세스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Daemon"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "API",
+    "meanings": [
+      "프로그램끼리 기능을 주고받는 약속된 창구",
+      "Application Programming Interface"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "응용 프로그래밍 인터페이스"
+    ],
+    "level": 3,
+    "aliases": [
+      "API",
+      "Application Programming Interface"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "REST",
+    "meanings": [
+      "HTTP 자원 중심으로 API를 설계하는 방식",
+      "Representational State Transfer"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "레스트",
+      "RESTful"
+    ],
+    "level": 2,
+    "aliases": [
+      "REST",
+      "Representational State Transfer"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Webhook",
+    "meanings": [
+      "일이 생기면 상대 서버로 알려 주는 역방향 호출",
+      "Webhook"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "웹훅"
+    ],
+    "level": 3,
+    "aliases": [
+      "Webhook"
+    ],
+    "confusable": [
+      "Queue",
+      "Pub/Sub",
+      "Event-driven",
+      "SSE",
+      "Streaming"
+    ]
+  },
+  {
+    "word": "Batch",
+    "meanings": [
+      "모아 두었다 한꺼번에 처리하는 방식",
+      "Batch Processing"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "배치",
+      "일괄 처리"
+    ],
+    "level": 3,
+    "aliases": [
+      "Batch",
+      "Batch Processing"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Queue",
+    "meanings": [
+      "작업을 줄 세워 두고 순서대로 처리하게 하는 장치",
+      "Message Queue"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "메시지 큐",
+      "대기열"
+    ],
+    "level": 3,
+    "aliases": [
+      "Queue",
+      "Message Queue"
+    ],
+    "confusable": [
+      "Pub/Sub",
+      "Webhook",
+      "Event-driven"
+    ]
+  },
+  {
+    "word": "Event-driven",
+    "meanings": [
+      "사건(이벤트) 발생에 반응해 동작하는 구조",
+      "Event-driven Architecture"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "이벤트 기반"
+    ],
+    "level": 2,
+    "aliases": [
+      "Event-driven",
+      "Event-driven Architecture"
+    ],
+    "confusable": [
+      "Queue",
+      "Pub/Sub",
+      "Webhook"
+    ]
+  },
+  {
+    "word": "Pub/Sub",
+    "meanings": [
+      "발행자가 보내면 구독자들이 받는 메시지 방식",
+      "Publish / Subscribe"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "발행 구독"
+    ],
+    "level": 2,
+    "aliases": [
+      "Pub/Sub",
+      "Publish / Subscribe",
+      "PubSub",
+      "Pub Sub"
+    ],
+    "confusable": [
+      "Queue",
+      "Webhook",
+      "Event-driven"
+    ]
+  },
+  {
+    "word": "MSA",
+    "meanings": [
+      "기능을 작은 서비스 여럿으로 나눈 구조",
+      "Microservice Architecture"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "마이크로서비스"
+    ],
+    "level": 2,
+    "aliases": [
+      "MSA",
+      "Microservice Architecture"
+    ],
+    "confusable": [
+      "Monolith",
+      "Serverless"
+    ]
+  },
+  {
+    "word": "Monolith",
+    "meanings": [
+      "하나로 뭉친 단일 애플리케이션 구조",
+      "Monolithic Architecture"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "모놀리식",
+      "단일 구조"
+    ],
+    "level": 2,
+    "aliases": [
+      "Monolith",
+      "Monolithic Architecture"
+    ],
+    "confusable": [
+      "MSA",
+      "Serverless"
+    ]
+  },
+  {
+    "word": "Cache",
+    "meanings": [
+      "자주 쓰는 데이터를 가까이 임시 저장하는 것",
+      "Cache"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "캐시"
+    ],
+    "level": 2,
+    "aliases": [
+      "Cache"
+    ],
+    "confusable": [
+      "CDN",
+      "Proxy"
+    ]
+  },
+  {
+    "word": "CDN",
+    "meanings": [
+      "콘텐츠를 가까운 서버에서 내려주는 전송망",
+      "Content Delivery Network"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "콘텐츠 전송 네트워크"
+    ],
+    "level": 2,
+    "aliases": [
+      "CDN",
+      "Content Delivery Network"
+    ],
+    "confusable": [
+      "Cache",
+      "Proxy"
+    ]
+  },
+  {
+    "word": "Transaction",
+    "meanings": [
+      "전부 성공하거나 전부 취소되는 작업 묶음",
+      "Transaction"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "트랜잭션"
+    ],
+    "level": 3,
+    "aliases": [
+      "Transaction"
+    ],
+    "confusable": [
+      "ACID",
+      "Eventual consistency"
+    ]
+  },
+  {
+    "word": "ACID",
+    "meanings": [
+      "트랜잭션이 지켜야 할 네 가지 성질",
+      "Atomicity, Consistency, Isolation, Durability"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "원자성 일관성 고립성 지속성"
+    ],
+    "level": 2,
+    "aliases": [
+      "ACID",
+      "Atomicity, Consistency, Isolation, Durability"
+    ],
+    "confusable": [
+      "Transaction",
+      "Eventual consistency"
+    ]
+  },
+  {
+    "word": "Eventual consistency",
+    "meanings": [
+      "시간이 지나면 결국 데이터가 맞춰지는 일관성",
+      "Eventual Consistency"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "최종적 일관성"
+    ],
+    "level": 2,
+    "aliases": [
+      "Eventual consistency",
+      "Eventual Consistency"
+    ],
+    "confusable": [
+      "Transaction",
+      "ACID"
+    ]
+  },
+  {
+    "word": "ETL",
+    "meanings": [
+      "데이터를 뽑아 바꿔서 적재하는 과정",
+      "Extract, Transform, Load"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "추출 변환 적재"
+    ],
+    "level": 2,
+    "aliases": [
+      "ETL",
+      "Extract, Transform, Load"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "NFR",
+    "meanings": [
+      "성능·보안·가용성처럼 기능 외 요구사항",
+      "Non-Functional Requirement"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "비기능 요구사항"
+    ],
+    "level": 3,
+    "aliases": [
+      "NFR",
+      "Non-Functional Requirement"
+    ],
+    "confusable": [
+      "FR",
+      "BR"
+    ]
+  },
+  {
+    "word": "FR",
+    "meanings": [
+      "시스템이 해야 할 기능 요구사항",
+      "Functional Requirement"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "기능 요구사항"
+    ],
+    "level": 3,
+    "aliases": [
+      "FR",
+      "Functional Requirement"
+    ],
+    "confusable": [
+      "NFR",
+      "BR"
+    ]
+  },
+  {
+    "word": "BR",
+    "meanings": [
+      "업무상 반드시 지켜야 할 규칙",
+      "Business Rule"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "비즈니스 규칙",
+      "업무 규칙"
+    ],
+    "level": 3,
+    "aliases": [
+      "BR",
+      "Business Rule"
+    ],
+    "confusable": [
+      "FR",
+      "NFR"
+    ]
+  },
+  {
+    "word": "RBAC",
+    "meanings": [
+      "역할에 따라 권한을 주는 접근 제어",
+      "Role-Based Access Control"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "역할 기반 접근 제어"
+    ],
+    "level": 3,
+    "aliases": [
+      "RBAC",
+      "Role-Based Access Control"
+    ],
+    "confusable": [
+      "ABAC",
+      "Least privilege",
+      "SoD"
+    ]
+  },
+  {
+    "word": "ABAC",
+    "meanings": [
+      "속성(부서·시간 등) 조건으로 권한을 주는 방식",
+      "Attribute-Based Access Control"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "속성 기반 접근 제어"
+    ],
+    "level": 2,
+    "aliases": [
+      "ABAC",
+      "Attribute-Based Access Control"
+    ],
+    "confusable": [
+      "RBAC",
+      "Least privilege",
+      "SoD"
+    ]
+  },
+  {
+    "word": "Least privilege",
+    "meanings": [
+      "필요한 최소한의 권한만 주는 원칙",
+      "Principle of Least Privilege"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "최소 권한 원칙"
+    ],
+    "level": 3,
+    "aliases": [
+      "Least privilege",
+      "Principle of Least Privilege"
+    ],
+    "confusable": [
+      "RBAC",
+      "ABAC",
+      "SoD"
+    ]
+  },
+  {
+    "word": "AuthN",
+    "meanings": [
+      "누구인지 확인하는 것(로그인)",
+      "Authentication"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "인증"
+    ],
+    "level": 3,
+    "aliases": [
+      "AuthN",
+      "Authentication"
+    ],
+    "confusable": [
+      "AuthZ",
+      "SSO",
+      "MFA"
+    ]
+  },
+  {
+    "word": "AuthZ",
+    "meanings": [
+      "무엇을 할 수 있는지 허락하는 것",
+      "Authorization"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "인가",
+      "권한 부여"
+    ],
+    "level": 3,
+    "aliases": [
+      "AuthZ",
+      "Authorization"
+    ],
+    "confusable": [
+      "AuthN",
+      "SSO",
+      "MFA"
+    ]
+  },
+  {
+    "word": "SoD",
+    "meanings": [
+      "한 사람이 요청과 승인을 함께 못 하게 나누는 것",
+      "Separation of Duties"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "직무 분리"
+    ],
+    "level": 3,
+    "aliases": [
+      "SoD",
+      "Separation of Duties"
+    ],
+    "confusable": [
+      "RBAC",
+      "ABAC",
+      "Least privilege"
+    ]
+  },
+  {
+    "word": "Audit log",
+    "meanings": [
+      "누가 언제 무엇을 했는지 남기는 기록",
+      "Audit Log"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "감사 로그"
+    ],
+    "level": 3,
+    "aliases": [
+      "Audit log",
+      "Audit Log"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Approval gate",
+    "meanings": [
+      "실행 전 사람 승인을 받아야 넘어가는 관문",
+      "Approval Gate"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "승인 게이트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Approval gate",
+      "Approval Gate"
+    ],
+    "confusable": [
+      "HITL",
+      "Escalation"
+    ]
+  },
+  {
+    "word": "OAuth",
+    "meanings": [
+      "비밀번호 없이 다른 서비스 권한을 위임받는 표준",
+      "Open Authorization"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "오어스"
+    ],
+    "level": 2,
+    "aliases": [
+      "OAuth",
+      "Open Authorization"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SSO",
+    "meanings": [
+      "한 번 로그인으로 여러 서비스를 쓰는 것",
+      "Single Sign-On"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "통합 로그인",
+      "싱글 사인온"
+    ],
+    "level": 2,
+    "aliases": [
+      "SSO",
+      "Single Sign-On"
+    ],
+    "confusable": [
+      "AuthN",
+      "AuthZ",
+      "MFA"
+    ]
+  },
+  {
+    "word": "JWT",
+    "meanings": [
+      "서명된 인증 정보를 담은 토큰",
+      "JSON Web Token"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "제이더블유티"
+    ],
+    "level": 2,
+    "aliases": [
+      "JWT",
+      "JSON Web Token"
+    ],
+    "confusable": [
+      "Session",
+      "Cookie"
+    ]
+  },
+  {
+    "word": "MFA",
+    "meanings": [
+      "두 가지 이상 수단으로 확인하는 인증",
+      "Multi-Factor Authentication"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "다중 인증",
+      "2단계 인증"
+    ],
+    "level": 2,
+    "aliases": [
+      "MFA",
+      "Multi-Factor Authentication"
+    ],
+    "confusable": [
+      "AuthN",
+      "AuthZ",
+      "SSO"
+    ]
+  },
+  {
+    "word": "PII",
+    "meanings": [
+      "개인을 알아볼 수 있는 정보",
+      "Personally Identifiable Information"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "개인식별정보",
+      "개인정보"
+    ],
+    "level": 3,
+    "aliases": [
+      "PII",
+      "Personally Identifiable Information"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Zero trust",
+    "meanings": [
+      "내부라도 믿지 않고 매번 검증하는 보안 모델",
+      "Zero Trust"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "제로 트러스트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Zero trust",
+      "Zero Trust"
+    ],
+    "confusable": [
+      "Firewall",
+      "VPN",
+      "Air gap"
+    ]
+  },
+  {
+    "word": "Air gap",
+    "meanings": [
+      "외부망과 물리적으로 끊은 폐쇄망",
+      "Air-gapped Network"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "폐쇄망",
+      "망분리",
+      "에어갭"
+    ],
+    "level": 2,
+    "aliases": [
+      "Air gap",
+      "Air-gapped Network"
+    ],
+    "confusable": [
+      "Firewall",
+      "VPN",
+      "Zero trust"
+    ]
+  },
+  {
+    "word": "SKU",
+    "meanings": [
+      "재고 관리 최소 단위(상품·옵션별 코드)",
+      "Stock Keeping Unit"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "재고 관리 단위",
+      "품목 코드"
+    ],
+    "level": 3,
+    "aliases": [
+      "SKU",
+      "Stock Keeping Unit"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "ERP",
+    "meanings": [
+      "재무·재고·구매 등을 통합 관리하는 전사 시스템",
+      "Enterprise Resource Planning"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "전사적 자원 관리"
+    ],
+    "level": 3,
+    "aliases": [
+      "ERP",
+      "Enterprise Resource Planning"
+    ],
+    "confusable": [
+      "OMS",
+      "WMS",
+      "MES",
+      "SCM"
+    ]
+  },
+  {
+    "word": "OMS",
+    "meanings": [
+      "주문 접수부터 처리까지 관리하는 시스템",
+      "Order Management System"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "주문 관리 시스템"
+    ],
+    "level": 3,
+    "aliases": [
+      "OMS",
+      "Order Management System"
+    ],
+    "confusable": [
+      "ERP",
+      "WMS"
+    ]
+  },
+  {
+    "word": "WMS",
+    "meanings": [
+      "창고 입출고·재고 위치를 관리하는 시스템",
+      "Warehouse Management System"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "창고 관리 시스템"
+    ],
+    "level": 2,
+    "aliases": [
+      "WMS",
+      "Warehouse Management System"
+    ],
+    "confusable": [
+      "ERP",
+      "OMS",
+      "Location",
+      "Putaway"
+    ]
+  },
+  {
+    "word": "CS",
+    "meanings": [
+      "고객 문의·클레임 응대",
+      "Customer Service"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "고객 서비스",
+      "고객 응대"
+    ],
+    "level": 3,
+    "aliases": [
+      "CS",
+      "Customer Service"
+    ],
+    "confusable": [
+      "CX",
+      "CSAT"
+    ]
+  },
+  {
+    "word": "PO",
+    "meanings": [
+      "공급처에 내는 발주서",
+      "Purchase Order"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "발주서",
+      "구매 주문"
+    ],
+    "level": 3,
+    "aliases": [
+      "PO",
+      "Purchase Order"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "B2C",
+    "meanings": [
+      "기업이 소비자에게 파는 거래",
+      "Business to Consumer"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "기업 소비자 간"
+    ],
+    "level": 2,
+    "aliases": [
+      "B2C",
+      "Business to Consumer"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "B2B",
+    "meanings": [
+      "기업끼리의 거래",
+      "Business to Business"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "기업 간"
+    ],
+    "level": 2,
+    "aliases": [
+      "B2B",
+      "Business to Business"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Safety stock",
+    "meanings": [
+      "품절을 막으려 늘 남겨 두는 재고",
+      "Safety Stock"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "안전 재고",
+      "안전선"
+    ],
+    "level": 3,
+    "aliases": [
+      "Safety stock",
+      "Safety Stock"
+    ],
+    "confusable": [
+      "Backorder",
+      "Fulfillment"
+    ]
+  },
+  {
+    "word": "Backorder",
+    "meanings": [
+      "재고가 없어 나중에 보내기로 한 주문",
+      "Backorder"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "이월 주문",
+      "백오더"
+    ],
+    "level": 2,
+    "aliases": [
+      "Backorder"
+    ],
+    "confusable": [
+      "Safety stock",
+      "Fulfillment"
+    ]
+  },
+  {
+    "word": "Fulfillment",
+    "meanings": [
+      "주문 후 포장·출고·배송까지의 처리",
+      "Fulfillment"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "풀필먼트",
+      "주문 이행"
+    ],
+    "level": 2,
+    "aliases": [
+      "Fulfillment"
+    ],
+    "confusable": [
+      "Safety stock",
+      "Backorder"
+    ]
+  },
+  {
+    "word": "3PL",
+    "meanings": [
+      "물류를 외부 전문업체에 맡기는 것",
+      "Third-Party Logistics"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "삼자 물류"
+    ],
+    "level": 2,
+    "aliases": [
+      "3PL",
+      "Third-Party Logistics"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "RMA",
+    "meanings": [
+      "반품 승인 절차·번호",
+      "Return Merchandise Authorization"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "반품 승인"
+    ],
+    "level": 2,
+    "aliases": [
+      "RMA",
+      "Return Merchandise Authorization"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Chargeback",
+    "meanings": [
+      "카드사를 통한 결제 취소·환불 요구",
+      "Chargeback"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "차지백",
+      "지불 거절"
+    ],
+    "level": 2,
+    "aliases": [
+      "Chargeback"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "KPI",
+    "meanings": [
+      "핵심 성과 지표",
+      "Key Performance Indicator"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "핵심 성과 지표"
+    ],
+    "level": 3,
+    "aliases": [
+      "KPI",
+      "Key Performance Indicator"
+    ],
+    "confusable": [
+      "CSAT",
+      "ROI"
+    ]
+  },
+  {
+    "word": "ROI",
+    "meanings": [
+      "투자 대비 수익률",
+      "Return on Investment"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "투자 수익률"
+    ],
+    "level": 3,
+    "aliases": [
+      "ROI",
+      "Return on Investment"
+    ],
+    "confusable": [
+      "CSAT",
+      "KPI"
+    ]
+  },
+  {
+    "word": "CSAT",
+    "meanings": [
+      "고객 만족도 점수",
+      "Customer Satisfaction Score"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "고객 만족도"
+    ],
+    "level": 2,
+    "aliases": [
+      "CSAT",
+      "Customer Satisfaction Score"
+    ],
+    "confusable": [
+      "KPI",
+      "ROI",
+      "TA",
+      "VOC",
+      "CX",
+      "CS"
+    ]
+  },
+  {
+    "word": "React Native",
+    "meanings": [
+      "React로 iOS·안드로이드 앱을 함께 만드는 프레임워크",
+      "React Native"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "리액트 네이티브",
+      "RN"
+    ],
+    "level": 3,
+    "aliases": [
+      "React Native"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Expo",
+    "meanings": [
+      "React Native 앱 개발·빌드를 쉽게 해 주는 도구",
+      "Expo"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "엑스포"
+    ],
+    "level": 2,
+    "aliases": [
+      "Expo"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SPA",
+    "meanings": [
+      "한 페이지에서 화면만 바꿔 가는 웹앱",
+      "Single Page Application"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "단일 페이지 애플리케이션"
+    ],
+    "level": 2,
+    "aliases": [
+      "SPA",
+      "Single Page Application"
+    ],
+    "confusable": [
+      "SSR",
+      "CSR",
+      "PWA"
+    ]
+  },
+  {
+    "word": "SSR",
+    "meanings": [
+      "서버에서 화면을 그려 보내는 방식",
+      "Server-Side Rendering"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "서버 사이드 렌더링"
+    ],
+    "level": 2,
+    "aliases": [
+      "SSR",
+      "Server-Side Rendering"
+    ],
+    "confusable": [
+      "CSR",
+      "SPA",
+      "PWA"
+    ]
+  },
+  {
+    "word": "CSR",
+    "meanings": [
+      "브라우저에서 화면을 그리는 방식",
+      "Client-Side Rendering"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "클라이언트 사이드 렌더링"
+    ],
+    "level": 2,
+    "aliases": [
+      "CSR",
+      "Client-Side Rendering"
+    ],
+    "confusable": [
+      "SSR",
+      "SPA",
+      "PWA"
+    ]
+  },
+  {
+    "word": "PWA",
+    "meanings": [
+      "앱처럼 설치해 쓰는 웹앱",
+      "Progressive Web App"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "프로그레시브 웹 앱"
+    ],
+    "level": 2,
+    "aliases": [
+      "PWA",
+      "Progressive Web App"
+    ],
+    "confusable": [
+      "SSR",
+      "CSR",
+      "SPA"
+    ]
+  },
+  {
+    "word": "Deep link",
+    "meanings": [
+      "앱의 특정 화면으로 바로 여는 링크",
+      "Deep Link"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "딥링크"
+    ],
+    "level": 2,
+    "aliases": [
+      "Deep link",
+      "Deep Link"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "KeyboardAvoidingView",
+    "meanings": [
+      "키보드가 올라올 때 입력창이 가려지지 않게 밀어 올리는 RN 컴포넌트",
+      "KeyboardAvoidingView"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "키보드 회피",
+      "키보드 밀림 처리"
+    ],
+    "level": 2,
+    "aliases": [
+      "KeyboardAvoidingView"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Responsive",
+    "meanings": [
+      "화면 크기에 맞춰 배치가 바뀌는 설계",
+      "Responsive Design"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "반응형"
+    ],
+    "level": 2,
+    "aliases": [
+      "Responsive",
+      "Responsive Design"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Hybrid search",
+    "meanings": [
+      "키워드 검색과 벡터 검색을 함께 써 결과를 합치는 방식",
+      "Hybrid Search"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "하이브리드 검색",
+      "다중 검색"
+    ],
+    "level": 3,
+    "aliases": [
+      "Hybrid search",
+      "Hybrid Search"
+    ],
+    "confusable": [
+      "BM25",
+      "Reranker",
+      "RRF"
+    ]
+  },
+  {
+    "word": "BM25",
+    "meanings": [
+      "단어 빈도·희소성으로 문서 점수를 매기는 키워드 검색 알고리즘",
+      "Best Matching 25"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "비엠25",
+      "키워드 검색 점수"
+    ],
+    "level": 3,
+    "aliases": [
+      "BM25",
+      "Best Matching 25"
+    ],
+    "confusable": [
+      "Hybrid search",
+      "Reranker",
+      "Elasticsearch",
+      "Apache Solr"
+    ]
+  },
+  {
+    "word": "Reranker",
+    "meanings": [
+      "1차로 뽑은 후보를 질문과 다시 견줘 순위를 매기는 2차 모델",
+      "Reranker (Cross-encoder)"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "재랭킹",
+      "리랭커",
+      "재순위화"
+    ],
+    "level": 3,
+    "aliases": [
+      "Reranker",
+      "Reranker (Cross-encoder)"
+    ],
+    "confusable": [
+      "Hybrid search",
+      "BM25",
+      "RRF"
+    ]
+  },
+  {
+    "word": "Chunking",
+    "meanings": [
+      "긴 문서를 검색·임베딩 단위로 잘게 나누는 것",
+      "Chunking"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "청킹",
+      "문서 분할"
+    ],
+    "level": 3,
+    "aliases": [
+      "Chunking"
+    ],
+    "confusable": [
+      "Top-k",
+      "Embedding"
+    ]
+  },
+  {
+    "word": "Top-k",
+    "meanings": [
+      "검색 결과 중 상위 k개만 추려 모델에 넘기는 것",
+      "Top-k Retrieval"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "상위 k개",
+      "탑케이"
+    ],
+    "level": 2,
+    "aliases": [
+      "Top-k",
+      "Top-k Retrieval",
+      "Topk",
+      "Top k"
+    ],
+    "confusable": [
+      "Chunking",
+      "Embedding",
+      "Cosine similarity"
+    ]
+  },
+  {
+    "word": "Faithfulness",
+    "meanings": [
+      "생성한 답이 근거 문서에 얼마나 충실한지의 척도",
+      "Faithfulness"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "충실도",
+      "근거 일치도"
+    ],
+    "level": 2,
+    "aliases": [
+      "Faithfulness"
+    ],
+    "confusable": [
+      "RAGAS",
+      "Golden set",
+      "Eval"
+    ]
+  },
+  {
+    "word": "Golden set",
+    "meanings": [
+      "정답을 미리 정해 둔 평가용 질문 묶음",
+      "Golden Set"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "골든셋",
+      "정답셋",
+      "평가셋"
+    ],
+    "level": 2,
+    "aliases": [
+      "Golden set",
+      "Golden Set"
+    ],
+    "confusable": [
+      "RAGAS",
+      "Faithfulness",
+      "Eval",
+      "Ground truth",
+      "Data leakage",
+      "LLM-as-judge"
+    ]
+  },
+  {
+    "word": "RAGAS",
+    "meanings": [
+      "RAG 품질을 자동 지표로 재는 평가 프레임워크",
+      "RAG Assessment"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "라가스",
+      "RAG 평가"
+    ],
+    "level": 2,
+    "aliases": [
+      "RAGAS",
+      "RAG Assessment"
+    ],
+    "confusable": [
+      "Faithfulness",
+      "Golden set",
+      "Eval",
+      "promptfoo",
+      "DeepEval"
+    ]
+  },
+  {
+    "word": "pgvector",
+    "meanings": [
+      "PostgreSQL에 벡터 검색을 더해 주는 확장",
+      "pgvector"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "피지벡터"
+    ],
+    "level": 2,
+    "aliases": [
+      "pgvector"
+    ],
+    "confusable": [
+      "Milvus",
+      "Qdrant",
+      "Vector DB"
+    ]
+  },
+  {
+    "word": "Elasticsearch",
+    "meanings": [
+      "역색인 기반의 대표적인 검색·분석 엔진",
+      "Elasticsearch"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "엘라스틱서치",
+      "ES"
+    ],
+    "level": 2,
+    "aliases": [
+      "Elasticsearch",
+      "ES"
+    ],
+    "confusable": [
+      "Apache Solr",
+      "BM25"
+    ]
+  },
+  {
+    "word": "Apache Solr",
+    "meanings": [
+      "Lucene 기반의 오픈소스 검색 플랫폼",
+      "Apache Solr"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "솔라",
+      "솔라 검색엔진"
+    ],
+    "level": 2,
+    "aliases": [
+      "Apache Solr",
+      "Solr"
+    ],
+    "confusable": [
+      "Elasticsearch",
+      "BM25"
+    ]
+  },
+  {
+    "word": "Milvus",
+    "meanings": [
+      "대규모 벡터 검색에 쓰는 오픈소스 벡터 DB",
+      "Milvus"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "밀버스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Milvus"
+    ],
+    "confusable": [
+      "pgvector",
+      "Qdrant",
+      "Vector DB"
+    ]
+  },
+  {
+    "word": "Qdrant",
+    "meanings": [
+      "필터링에 강한 오픈소스 벡터 DB",
+      "Qdrant"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "큐드란트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Qdrant"
+    ],
+    "confusable": [
+      "pgvector",
+      "Milvus",
+      "Vector DB"
+    ]
+  },
+  {
+    "word": "Quantization",
+    "meanings": [
+      "가중치 정밀도를 낮춰(4·8비트) 모델을 가볍고 빠르게 만드는 것",
+      "Quantization"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "양자화",
+      "경량화"
+    ],
+    "level": 3,
+    "aliases": [
+      "Quantization"
+    ],
+    "confusable": [
+      "LoRA",
+      "Fine-tuning"
+    ]
+  },
+  {
+    "word": "LoRA",
+    "meanings": [
+      "전체가 아닌 작은 행렬만 학습하는 경량 파인튜닝 기법",
+      "Low-Rank Adaptation"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "로라",
+      "경량 파인튜닝"
+    ],
+    "level": 3,
+    "aliases": [
+      "LoRA",
+      "Low-Rank Adaptation"
+    ],
+    "confusable": [
+      "Quantization",
+      "Fine-tuning"
+    ]
+  },
+  {
+    "word": "Streaming",
+    "meanings": [
+      "생성되는 토큰을 기다리지 않고 바로바로 내보내는 것",
+      "Token Streaming"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "스트리밍",
+      "실시간 출력"
+    ],
+    "level": 3,
+    "aliases": [
+      "Streaming",
+      "Token Streaming"
+    ],
+    "confusable": [
+      "TTFT",
+      "Latency",
+      "SSE",
+      "Webhook"
+    ]
+  },
+  {
+    "word": "TTFT",
+    "meanings": [
+      "요청부터 첫 토큰이 나올 때까지 걸리는 시간",
+      "Time To First Token"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "첫 토큰 지연",
+      "티티에프티"
+    ],
+    "level": 2,
+    "aliases": [
+      "TTFT",
+      "Time To First Token"
+    ],
+    "confusable": [
+      "Latency",
+      "Streaming"
+    ]
+  },
+  {
+    "word": "vLLM",
+    "meanings": [
+      "묶음 처리·메모리 최적화로 LLM을 빠르게 서빙하는 엔진",
+      "vLLM"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "브이엘엘엠"
+    ],
+    "level": 2,
+    "aliases": [
+      "vLLM"
+    ],
+    "confusable": [
+      "Gemma",
+      "Open-weight model"
+    ]
+  },
+  {
+    "word": "Open-weight model",
+    "meanings": [
+      "가중치를 공개해 내려받아 쓸 수 있는 모델",
+      "Open-weight Model"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "오픈웨이트",
+      "가중치 공개 모델"
+    ],
+    "level": 2,
+    "aliases": [
+      "Open-weight model",
+      "Open-weight Model",
+      "Open weight",
+      "오픈웨이트"
+    ],
+    "confusable": [
+      "vLLM",
+      "Gemma"
+    ]
+  },
+  {
+    "word": "Gemma",
+    "meanings": [
+      "구글이 공개한 경량 오픈웨이트 모델(Gemini 계열)",
+      "Gemma"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "젬마"
+    ],
+    "level": 2,
+    "aliases": [
+      "Gemma"
+    ],
+    "confusable": [
+      "vLLM",
+      "Open-weight model"
+    ]
+  },
+  {
+    "word": "Intent classification",
+    "meanings": [
+      "사용자 발화가 어떤 용건인지 분류하는 것",
+      "Intent Classification"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "의도 분류",
+      "인텐트 분류"
+    ],
+    "level": 3,
+    "aliases": [
+      "Intent classification",
+      "Intent Classification"
+    ],
+    "confusable": [
+      "Slot filling",
+      "NER"
+    ]
+  },
+  {
+    "word": "Slot filling",
+    "meanings": [
+      "예약처럼 필요한 항목을 대화로 하나씩 채워 가는 방식",
+      "Slot Filling"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "슬롯 필링",
+      "항목 채우기"
+    ],
+    "level": 3,
+    "aliases": [
+      "Slot filling",
+      "Slot Filling"
+    ],
+    "confusable": [
+      "Intent classification",
+      "NER"
+    ]
+  },
+  {
+    "word": "NER",
+    "meanings": [
+      "문장에서 이름·날짜·금액 같은 개체를 뽑아내는 것",
+      "Named Entity Recognition"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "개체명 인식",
+      "엔티티 추출"
+    ],
+    "level": 2,
+    "aliases": [
+      "NER",
+      "Named Entity Recognition",
+      "Entity extraction",
+      "개체명 추출"
+    ],
+    "confusable": [
+      "Intent classification",
+      "Slot filling"
+    ]
+  },
+  {
+    "word": "NLU",
+    "meanings": [
+      "말의 의도와 내용을 이해하는 단계",
+      "Natural Language Understanding"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "자연어 이해"
+    ],
+    "level": 2,
+    "aliases": [
+      "NLU",
+      "Natural Language Understanding"
+    ],
+    "confusable": [
+      "STT",
+      "TTS",
+      "NLP",
+      "Rule-based"
+    ]
+  },
+  {
+    "word": "NLP",
+    "meanings": [
+      "사람 말을 컴퓨터가 다루는 기술 전반",
+      "Natural Language Processing"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "자연어 처리"
+    ],
+    "level": 2,
+    "aliases": [
+      "NLP",
+      "Natural Language Processing"
+    ],
+    "confusable": [
+      "NLU",
+      "Rule-based"
+    ]
+  },
+  {
+    "word": "Rule-based",
+    "meanings": [
+      "미리 정한 규칙대로 동작하게 만드는 방식",
+      "Rule-based System"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "룰베이스",
+      "규칙 기반"
+    ],
+    "level": 2,
+    "aliases": [
+      "Rule-based",
+      "Rule-based System",
+      "Rule base",
+      "룰베이스"
+    ],
+    "confusable": [
+      "NLP",
+      "NLU"
+    ]
+  },
+  {
+    "word": "Chatbot",
+    "meanings": [
+      "글로 대화하며 응대하는 봇",
+      "Chatbot"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "챗봇"
+    ],
+    "level": 2,
+    "aliases": [
+      "Chatbot"
+    ],
+    "confusable": [
+      "Callbot",
+      "Agent assist"
+    ]
+  },
+  {
+    "word": "Callbot",
+    "meanings": [
+      "전화 통화로 음성 응대하는 봇",
+      "Callbot"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "콜봇",
+      "음성봇"
+    ],
+    "level": 2,
+    "aliases": [
+      "Callbot"
+    ],
+    "confusable": [
+      "Chatbot",
+      "Agent assist"
+    ]
+  },
+  {
+    "word": "AICC",
+    "meanings": [
+      "AI를 접목해 상담을 자동화·보조하는 컨택센터",
+      "AI Contact Center"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "에이아이씨씨",
+      "AI 컨택센터"
+    ],
+    "level": 3,
+    "aliases": [
+      "AICC",
+      "AI Contact Center"
+    ],
+    "confusable": [
+      "IPCC",
+      "IVR"
+    ]
+  },
+  {
+    "word": "IPCC",
+    "meanings": [
+      "인터넷전화(VoIP) 기반으로 구축한 콜센터 시스템",
+      "IP Contact Center"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "아이피씨씨"
+    ],
+    "level": 3,
+    "aliases": [
+      "IPCC",
+      "IP Contact Center"
+    ],
+    "confusable": [
+      "AICC",
+      "IVR"
+    ]
+  },
+  {
+    "word": "STT",
+    "meanings": [
+      "음성을 글자로 받아 적는 음성인식",
+      "Speech-to-Text"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "음성인식",
+      "에스티티"
+    ],
+    "level": 3,
+    "aliases": [
+      "STT",
+      "Speech-to-Text"
+    ],
+    "confusable": [
+      "TTS",
+      "NLU",
+      "OCR",
+      "Annotation"
+    ]
+  },
+  {
+    "word": "KMS",
+    "meanings": [
+      "상담에 쓸 지식·문서를 모아 관리·검색하는 시스템",
+      "Knowledge Management System"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "지식관리시스템",
+      "케이엠에스"
+    ],
+    "level": 3,
+    "aliases": [
+      "KMS",
+      "Knowledge Management System"
+    ],
+    "confusable": [
+      "CRM",
+      "VOC",
+      "Groupware",
+      "EP"
+    ]
+  },
+  {
+    "word": "Agent assist",
+    "meanings": [
+      "통화 중 상담원에게 답변·지식을 실시간 추천하는 기능",
+      "Agent Assist"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "상담어시스트",
+      "상담원 보조"
+    ],
+    "level": 3,
+    "aliases": [
+      "Agent assist",
+      "Agent Assist",
+      "상담어시스트",
+      "Agent Assistant"
+    ],
+    "confusable": [
+      "Chatbot",
+      "Callbot"
+    ]
+  },
+  {
+    "word": "TTS",
+    "meanings": [
+      "글자를 사람 목소리로 읽어 주는 음성합성",
+      "Text-to-Speech"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "음성합성",
+      "티티에스"
+    ],
+    "level": 2,
+    "aliases": [
+      "TTS",
+      "Text-to-Speech"
+    ],
+    "confusable": [
+      "STT",
+      "NLU"
+    ]
+  },
+  {
+    "word": "TA",
+    "meanings": [
+      "상담 녹취를 텍스트로 바꿔 유형·불만을 분석하는 것",
+      "Text Analytics"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "텍스트 분석",
+      "녹취 분석"
+    ],
+    "level": 2,
+    "aliases": [
+      "TA",
+      "Text Analytics"
+    ],
+    "confusable": [
+      "VOC",
+      "CSAT"
+    ]
+  },
+  {
+    "word": "VOC",
+    "meanings": [
+      "고객이 남긴 의견·불만을 모아 개선에 쓰는 것",
+      "Voice of Customer"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "고객의 소리",
+      "브이오씨"
+    ],
+    "level": 2,
+    "aliases": [
+      "VOC",
+      "Voice of Customer"
+    ],
+    "confusable": [
+      "KMS",
+      "CRM",
+      "TA",
+      "CSAT"
+    ]
+  },
+  {
+    "word": "IVR",
+    "meanings": [
+      "전화에서 안내 음성으로 메뉴를 고르게 하는 자동응답",
+      "Interactive Voice Response"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "자동응답",
+      "아이브이알",
+      "보이는 ARS"
+    ],
+    "level": 2,
+    "aliases": [
+      "IVR",
+      "Interactive Voice Response",
+      "Visual ARS",
+      "보이는 ARS",
+      "ARS"
+    ],
+    "confusable": [
+      "AICC",
+      "IPCC"
+    ]
+  },
+  {
+    "word": "CRM",
+    "meanings": [
+      "고객 정보·이력을 모아 관계를 관리하는 시스템",
+      "Customer Relationship Management"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "고객관계관리",
+      "씨알엠"
+    ],
+    "level": 2,
+    "aliases": [
+      "CRM",
+      "Customer Relationship Management"
+    ],
+    "confusable": [
+      "KMS",
+      "VOC"
+    ]
+  },
+  {
+    "word": "CX",
+    "meanings": [
+      "고객이 겪는 경험 전체의 질",
+      "Customer Experience"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "고객 경험",
+      "씨엑스"
+    ],
+    "level": 2,
+    "aliases": [
+      "CX",
+      "Customer Experience"
+    ],
+    "confusable": [
+      "CSAT",
+      "CS"
+    ]
+  },
+  {
+    "word": "MES",
+    "meanings": [
+      "공장 현장의 생산 지시·실적·품질을 관리하는 제조실행시스템",
+      "Manufacturing Execution System"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "제조실행시스템",
+      "생산관리시스템"
+    ],
+    "level": 3,
+    "aliases": [
+      "MES",
+      "Manufacturing Execution System"
+    ],
+    "confusable": [
+      "ERP",
+      "SCM"
+    ]
+  },
+  {
+    "word": "SAP",
+    "meanings": [
+      "대기업 기간계에서 사실상 표준인 독일 ERP 제품군",
+      "SAP ERP"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "SAP ERP",
+      "S/4HANA"
+    ],
+    "level": 3,
+    "aliases": [
+      "SAP",
+      "SAP ERP",
+      "S/4HANA"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SCM",
+    "meanings": [
+      "원자재 조달부터 생산·배송까지 공급망 전체를 관리",
+      "Supply Chain Management"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "공급망 관리"
+    ],
+    "level": 2,
+    "aliases": [
+      "SCM",
+      "Supply Chain Management"
+    ],
+    "confusable": [
+      "MES",
+      "ERP"
+    ]
+  },
+  {
+    "word": "PLC",
+    "meanings": [
+      "설비를 제어하는 산업용 컴퓨터",
+      "Programmable Logic Controller"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "설비 제어기",
+      "시퀀서"
+    ],
+    "level": 2,
+    "aliases": [
+      "PLC",
+      "Programmable Logic Controller"
+    ],
+    "confusable": [
+      "SCADA",
+      "HMI"
+    ]
+  },
+  {
+    "word": "SCADA",
+    "meanings": [
+      "여러 설비 데이터를 모아 원격으로 감시·제어하는 시스템",
+      "Supervisory Control and Data Acquisition"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "원격 감시 제어"
+    ],
+    "level": 2,
+    "aliases": [
+      "SCADA",
+      "Supervisory Control and Data Acquisition"
+    ],
+    "confusable": [
+      "HMI",
+      "PLC"
+    ]
+  },
+  {
+    "word": "HMI",
+    "meanings": [
+      "작업자가 설비를 보고 조작하는 화면",
+      "Human Machine Interface"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "설비 조작 화면",
+      "사람-기계 인터페이스"
+    ],
+    "level": 2,
+    "aliases": [
+      "HMI",
+      "Human Machine Interface"
+    ],
+    "confusable": [
+      "SCADA",
+      "PLC"
+    ]
+  },
+  {
+    "word": "OPC UA",
+    "meanings": [
+      "제조사가 달라도 설비 데이터를 주고받게 하는 산업 표준 통신 규격",
+      "OPC Unified Architecture"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "산업 통신 표준"
+    ],
+    "level": 2,
+    "aliases": [
+      "OPC UA",
+      "OPC Unified Architecture",
+      "OPCUA",
+      "OPC-UA"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Modbus",
+    "meanings": [
+      "오래되고 단순해 지금도 널리 쓰는 산업용 통신 프로토콜",
+      "Modbus"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "산업용 프로토콜"
+    ],
+    "level": 2,
+    "aliases": [
+      "Modbus"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "IIoT",
+    "meanings": [
+      "공장 설비·센서를 네트워크에 연결해 데이터를 모으는 산업용 사물인터넷",
+      "Industrial Internet of Things"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "산업용 IoT"
+    ],
+    "level": 2,
+    "aliases": [
+      "IIoT",
+      "Industrial Internet of Things"
+    ],
+    "confusable": [
+      "Digital twin",
+      "Edge inference"
+    ]
+  },
+  {
+    "word": "Digital twin",
+    "meanings": [
+      "현실의 설비·공정을 가상 공간에 똑같이 복제한 모델",
+      "Digital Twin"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "디지털 트윈",
+      "가상 복제"
+    ],
+    "level": 2,
+    "aliases": [
+      "Digital twin",
+      "Digital Twin"
+    ],
+    "confusable": [
+      "IIoT",
+      "Edge inference"
+    ]
+  },
+  {
+    "word": "OEE",
+    "meanings": [
+      "가동률×성능×품질로 계산하는 설비종합효율",
+      "Overall Equipment Effectiveness"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "설비종합효율"
+    ],
+    "level": 2,
+    "aliases": [
+      "OEE",
+      "Overall Equipment Effectiveness"
+    ],
+    "confusable": [
+      "Lot",
+      "BOM"
+    ]
+  },
+  {
+    "word": "BOM",
+    "meanings": [
+      "제품 하나를 만드는 데 필요한 부품·자재 목록",
+      "Bill of Materials"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "자재명세서"
+    ],
+    "level": 2,
+    "aliases": [
+      "BOM",
+      "Bill of Materials"
+    ],
+    "confusable": [
+      "OEE",
+      "Lot"
+    ]
+  },
+  {
+    "word": "Lot",
+    "meanings": [
+      "같은 조건으로 생산·입고된 묶음 단위. 추적·리콜의 기준",
+      "Lot"
+    ],
+    "partOfSpeech": "제조·스마트팩토리",
+    "near": [
+      "로트",
+      "배치 번호"
+    ],
+    "level": 2,
+    "aliases": [
+      "Lot"
+    ],
+    "confusable": [
+      "OEE",
+      "BOM"
+    ]
+  },
+  {
+    "word": "Putaway",
+    "meanings": [
+      "입고된 물건을 정해진 보관 위치에 놓는 적치 작업",
+      "Putaway"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "적치"
+    ],
+    "level": 2,
+    "aliases": [
+      "Putaway"
+    ],
+    "confusable": [
+      "Picking",
+      "Cycle count",
+      "WMS",
+      "Location"
+    ]
+  },
+  {
+    "word": "Picking",
+    "meanings": [
+      "출고할 물건을 보관 위치에서 꺼내는 작업",
+      "Picking"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "피킹",
+      "집품"
+    ],
+    "level": 2,
+    "aliases": [
+      "Picking"
+    ],
+    "confusable": [
+      "Putaway",
+      "Cycle count"
+    ]
+  },
+  {
+    "word": "Cycle count",
+    "meanings": [
+      "창고 전체를 멈추지 않고 구역별로 돌아가며 하는 순환 재고조사",
+      "Cycle Count"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "순환 재고조사",
+      "재고 실사"
+    ],
+    "level": 3,
+    "aliases": [
+      "Cycle count",
+      "Cycle Count"
+    ],
+    "confusable": [
+      "Putaway",
+      "Picking"
+    ]
+  },
+  {
+    "word": "ASN",
+    "meanings": [
+      "물건이 도착하기 전에 보내는 사전 출하 통지",
+      "Advanced Shipping Notice"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "사전 출하 통지"
+    ],
+    "level": 2,
+    "aliases": [
+      "ASN",
+      "Advanced Shipping Notice"
+    ],
+    "confusable": [
+      "RFID",
+      "PDA"
+    ]
+  },
+  {
+    "word": "RFID",
+    "meanings": [
+      "무선 태그로 물건을 접촉 없이 인식하는 기술",
+      "Radio Frequency Identification"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "무선 태그",
+      "전자 태그"
+    ],
+    "level": 2,
+    "aliases": [
+      "RFID",
+      "Radio Frequency Identification"
+    ],
+    "confusable": [
+      "PDA",
+      "ASN"
+    ]
+  },
+  {
+    "word": "PDA",
+    "meanings": [
+      "현장 작업자가 바코드를 찍고 입력하는 휴대 단말",
+      "Personal Digital Assistant"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "핸디 터미널",
+      "바코드 스캐너"
+    ],
+    "level": 2,
+    "aliases": [
+      "PDA",
+      "Personal Digital Assistant"
+    ],
+    "confusable": [
+      "RFID",
+      "ASN"
+    ]
+  },
+  {
+    "word": "Location",
+    "meanings": [
+      "창고 안 보관 위치 주소(구역-랙-단-칸)",
+      "Storage Location"
+    ],
+    "partOfSpeech": "물류 현장",
+    "near": [
+      "로케이션",
+      "보관 위치"
+    ],
+    "level": 2,
+    "aliases": [
+      "Location",
+      "Storage Location"
+    ],
+    "confusable": [
+      "WMS",
+      "Putaway"
+    ]
+  },
+  {
+    "word": "Object detection",
+    "meanings": [
+      "이미지에서 물체의 위치와 종류를 찾는 작업",
+      "Object Detection"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "객체 탐지",
+      "물체 인식"
+    ],
+    "level": 3,
+    "aliases": [
+      "Object detection",
+      "Object Detection",
+      "Detection",
+      "객체탐지"
+    ],
+    "confusable": [
+      "MOT",
+      "Re-ID"
+    ]
+  },
+  {
+    "word": "Bounding box",
+    "meanings": [
+      "탐지된 물체를 둘러싼 사각형 좌표",
+      "Bounding Box"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "경계 상자",
+      "바운딩 박스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Bounding box",
+      "Bounding Box"
+    ],
+    "confusable": [
+      "IoU",
+      "mAP"
+    ]
+  },
+  {
+    "word": "MOT",
+    "meanings": [
+      "영상에서 여러 물체를 프레임마다 이어서 추적",
+      "Multi-Object Tracking"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "다중 객체 추적",
+      "트래킹"
+    ],
+    "level": 3,
+    "aliases": [
+      "MOT",
+      "Multi-Object Tracking"
+    ],
+    "confusable": [
+      "Object detection",
+      "Re-ID"
+    ]
+  },
+  {
+    "word": "Re-ID",
+    "meanings": [
+      "카메라가 바뀌어도 같은 사람·물체임을 다시 알아보는 기술",
+      "Re-Identification"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "재식별"
+    ],
+    "level": 3,
+    "aliases": [
+      "Re-ID",
+      "Re-Identification",
+      "ReID",
+      "Re ID",
+      "Reidentification"
+    ],
+    "confusable": [
+      "Object detection",
+      "MOT"
+    ]
+  },
+  {
+    "word": "OCR",
+    "meanings": [
+      "이미지 속 글자를 텍스트로 읽어내는 기술",
+      "Optical Character Recognition"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "광학 문자 인식",
+      "문자 인식"
+    ],
+    "level": 2,
+    "aliases": [
+      "OCR",
+      "Optical Character Recognition"
+    ],
+    "confusable": [
+      "STT",
+      "Annotation",
+      "HTR"
+    ]
+  },
+  {
+    "word": "IoU",
+    "meanings": [
+      "예측 박스와 정답 박스가 겹치는 비율",
+      "Intersection over Union"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "겹침 비율"
+    ],
+    "level": 2,
+    "aliases": [
+      "IoU",
+      "Intersection over Union"
+    ],
+    "confusable": [
+      "mAP",
+      "Bounding box"
+    ]
+  },
+  {
+    "word": "mAP",
+    "meanings": [
+      "객체 탐지 정확도를 나타내는 대표 지표",
+      "mean Average Precision"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "평균 정밀도"
+    ],
+    "level": 2,
+    "aliases": [
+      "mAP",
+      "mean Average Precision",
+      "MAP",
+      "mean AP"
+    ],
+    "confusable": [
+      "IoU",
+      "Bounding box"
+    ]
+  },
+  {
+    "word": "Annotation",
+    "meanings": [
+      "학습용 데이터에 정답을 표시하는 작업",
+      "Annotation"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "라벨링",
+      "어노테이션"
+    ],
+    "level": 2,
+    "aliases": [
+      "Annotation"
+    ],
+    "confusable": [
+      "OCR",
+      "STT",
+      "HTR"
+    ]
+  },
+  {
+    "word": "Edge inference",
+    "meanings": [
+      "클라우드로 보내지 않고 현장 장비에서 바로 추론",
+      "Edge Inference"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "엣지 추론",
+      "엣지 AI"
+    ],
+    "level": 3,
+    "aliases": [
+      "Edge inference",
+      "Edge Inference",
+      "Edge AI",
+      "엣지 추론"
+    ],
+    "confusable": [
+      "Digital twin",
+      "IIoT"
+    ]
+  },
+  {
+    "word": "RTSP",
+    "meanings": [
+      "CCTV 영상을 실시간으로 받아오는 표준 프로토콜",
+      "Real Time Streaming Protocol"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "영상 스트리밍 프로토콜"
+    ],
+    "level": 2,
+    "aliases": [
+      "RTSP",
+      "Real Time Streaming Protocol"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "NVR",
+    "meanings": [
+      "IP 카메라 영상을 저장하는 네트워크 녹화기",
+      "Network Video Recorder"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "영상 녹화기"
+    ],
+    "level": 2,
+    "aliases": [
+      "NVR",
+      "Network Video Recorder"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Data drift",
+    "meanings": [
+      "현장 환경이 바뀌어 입력 데이터가 달라지고 모델 정확도가 떨어지는 현상",
+      "Data Drift"
+    ],
+    "partOfSpeech": "Vision AI",
+    "near": [
+      "데이터 드리프트",
+      "분포 변화"
+    ],
+    "level": 3,
+    "aliases": [
+      "Data drift",
+      "Data Drift"
+    ],
+    "confusable": [
+      "Fine-tuning",
+      "Eval"
+    ]
+  },
+  {
+    "word": "EAI",
+    "meanings": [
+      "기업 내 여러 시스템을 하나로 연결하는 통합 방식",
+      "Enterprise Application Integration"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "시스템 통합"
+    ],
+    "level": 2,
+    "aliases": [
+      "EAI",
+      "Enterprise Application Integration"
+    ],
+    "confusable": [
+      "ESB",
+      "Gateway"
+    ]
+  },
+  {
+    "word": "ESB",
+    "meanings": [
+      "시스템 사이 메시지를 중계하는 공용 버스",
+      "Enterprise Service Bus"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "서비스 버스"
+    ],
+    "level": 2,
+    "aliases": [
+      "ESB",
+      "Enterprise Service Bus"
+    ],
+    "confusable": [
+      "EAI",
+      "Gateway"
+    ]
+  },
+  {
+    "word": "RFC / BAPI",
+    "meanings": [
+      "외부에서 SAP 기능을 호출하는 함수 인터페이스",
+      "Remote Function Call / Business API"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "SAP 함수 호출"
+    ],
+    "level": 3,
+    "aliases": [
+      "RFC / BAPI",
+      "Remote Function Call / Business API",
+      "RFC",
+      "BAPI"
+    ],
+    "confusable": [
+      "IDoc",
+      "OData"
+    ]
+  },
+  {
+    "word": "IDoc",
+    "meanings": [
+      "SAP가 다른 시스템과 주고받는 표준 전자문서 형식",
+      "Intermediate Document"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "SAP 전자문서"
+    ],
+    "level": 2,
+    "aliases": [
+      "IDoc",
+      "Intermediate Document"
+    ],
+    "confusable": [
+      "RFC / BAPI",
+      "OData"
+    ]
+  },
+  {
+    "word": "OData",
+    "meanings": [
+      "REST 방식으로 데이터를 조회·수정하는 표준. SAP가 많이 씀",
+      "Open Data Protocol"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "오데이터"
+    ],
+    "level": 2,
+    "aliases": [
+      "OData",
+      "Open Data Protocol"
+    ],
+    "confusable": [
+      "RFC / BAPI",
+      "IDoc"
+    ]
+  },
+  {
+    "word": "Gateway",
+    "meanings": [
+      "외부와 내부 시스템 사이의 출입구. 인증·변환·중계를 맡음",
+      "Gateway"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "게이트웨이",
+      "API Gateway"
+    ],
+    "level": 2,
+    "aliases": [
+      "Gateway"
+    ],
+    "confusable": [
+      "EAI",
+      "ESB"
+    ]
+  },
+  {
+    "word": "Groupware",
+    "meanings": [
+      "메일·전자결재·게시판 같은 사내 협업 시스템",
+      "Groupware"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "그룹웨어",
+      "전자결재"
+    ],
+    "level": 2,
+    "aliases": [
+      "Groupware"
+    ],
+    "confusable": [
+      "EP",
+      "KMS"
+    ]
+  },
+  {
+    "word": "EP",
+    "meanings": [
+      "여러 사내 시스템을 한 화면에서 쓰게 묶은 기업 포털",
+      "Enterprise Portal"
+    ],
+    "partOfSpeech": "기간계 연동",
+    "near": [
+      "기업 포털"
+    ],
+    "level": 2,
+    "aliases": [
+      "EP",
+      "Enterprise Portal"
+    ],
+    "confusable": [
+      "Groupware",
+      "KMS"
+    ]
+  },
+  {
+    "word": "SI",
+    "meanings": [
+      "고객 요구에 맞춰 시스템을 새로 구축하는 사업",
+      "System Integration"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "시스템 구축"
+    ],
+    "level": 3,
+    "aliases": [
+      "SI",
+      "System Integration"
+    ],
+    "confusable": [
+      "SM",
+      "ITO"
+    ]
+  },
+  {
+    "word": "SM",
+    "meanings": [
+      "구축된 시스템을 운영·유지보수하는 사업",
+      "System Management"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "운영 유지보수"
+    ],
+    "level": 3,
+    "aliases": [
+      "SM",
+      "System Management"
+    ],
+    "confusable": [
+      "SI",
+      "ITO"
+    ]
+  },
+  {
+    "word": "ITO",
+    "meanings": [
+      "기업의 IT 운영 전체를 외부에 맡기는 것",
+      "IT Outsourcing"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "IT 아웃소싱"
+    ],
+    "level": 2,
+    "aliases": [
+      "ITO",
+      "IT Outsourcing"
+    ],
+    "confusable": [
+      "SI",
+      "SM"
+    ]
+  },
+  {
+    "word": "FDE",
+    "meanings": [
+      "고객 현장에 들어가 제품을 맞춰 붙이고 요구를 개발팀에 전달하는 엔지니어",
+      "Forward Deployed Engineer"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "현장 투입 엔지니어"
+    ],
+    "level": 3,
+    "aliases": [
+      "FDE",
+      "Forward Deployed Engineer"
+    ],
+    "confusable": [
+      "PL",
+      "PM"
+    ]
+  },
+  {
+    "word": "PL",
+    "meanings": [
+      "개발 파트를 이끄는 실무 리더",
+      "Project Leader"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "프로젝트 리더",
+      "파트 리더"
+    ],
+    "level": 3,
+    "aliases": [
+      "PL",
+      "Project Leader"
+    ],
+    "confusable": [
+      "PM",
+      "FDE"
+    ]
+  },
+  {
+    "word": "PM",
+    "meanings": [
+      "일정·예산·범위·인력을 책임지는 프로젝트 관리자",
+      "Project Manager"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "프로젝트 매니저"
+    ],
+    "level": 3,
+    "aliases": [
+      "PM",
+      "Project Manager"
+    ],
+    "confusable": [
+      "PL",
+      "FDE"
+    ]
+  },
+  {
+    "word": "RFP",
+    "meanings": [
+      "발주처가 원하는 내용을 적어 제안을 요청하는 문서",
+      "Request for Proposal"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "제안요청서"
+    ],
+    "level": 3,
+    "aliases": [
+      "RFP",
+      "Request for Proposal"
+    ],
+    "confusable": [
+      "SOW",
+      "WBS"
+    ]
+  },
+  {
+    "word": "SOW",
+    "meanings": [
+      "무엇을 어디까지 할지 적은 과업 범위 기술서",
+      "Statement of Work"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "과업지시서",
+      "과업 범위"
+    ],
+    "level": 2,
+    "aliases": [
+      "SOW",
+      "Statement of Work"
+    ],
+    "confusable": [
+      "RFP",
+      "WBS"
+    ]
+  },
+  {
+    "word": "WBS",
+    "meanings": [
+      "전체 작업을 관리 가능한 단위로 쪼갠 구조",
+      "Work Breakdown Structure"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "작업 분해 구조"
+    ],
+    "level": 2,
+    "aliases": [
+      "WBS",
+      "Work Breakdown Structure"
+    ],
+    "confusable": [
+      "RFP",
+      "SOW"
+    ]
+  },
+  {
+    "word": "As-Is / To-Be",
+    "meanings": [
+      "현재 업무 모습과 목표 업무 모습. 차이가 곧 개발 범위",
+      "As-Is / To-Be"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "현행 / 목표 모델"
+    ],
+    "level": 2,
+    "aliases": [
+      "As-Is / To-Be",
+      "As-Is",
+      "To-Be",
+      "AsIs ToBe",
+      "As Is To Be"
+    ],
+    "confusable": [
+      "Change request",
+      "Scope creep"
+    ]
+  },
+  {
+    "word": "Change request",
+    "meanings": [
+      "계약 후 범위·사양을 바꾸자는 공식 요청",
+      "Change Request"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "변경 요청",
+      "CR"
+    ],
+    "level": 3,
+    "aliases": [
+      "Change request",
+      "Change Request",
+      "CR",
+      "변경요청"
+    ],
+    "confusable": [
+      "Scope creep",
+      "As-Is / To-Be"
+    ]
+  },
+  {
+    "word": "Scope creep",
+    "meanings": [
+      "합의 없이 요구가 조금씩 늘어나 범위가 커지는 현상",
+      "Scope Creep"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "범위 확산"
+    ],
+    "level": 3,
+    "aliases": [
+      "Scope creep",
+      "Scope Creep"
+    ],
+    "confusable": [
+      "Change request",
+      "As-Is / To-Be"
+    ]
+  },
+  {
+    "word": "Stakeholder",
+    "meanings": [
+      "프로젝트 결과에 이해관계가 있는 사람·조직",
+      "Stakeholder"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "이해관계자"
+    ],
+    "level": 2,
+    "aliases": [
+      "Stakeholder"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Consortium",
+    "meanings": [
+      "여러 기관이 역할을 나눠 함께 수행하는 과제 구조",
+      "Consortium"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "컨소시엄",
+      "공동 수행"
+    ],
+    "level": 2,
+    "aliases": [
+      "Consortium"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Customization",
+    "meanings": [
+      "제품을 고객별 요구에 맞춰 고쳐 붙이는 개발",
+      "Customization"
+    ],
+    "partOfSpeech": "SI·프로젝트",
+    "near": [
+      "커스터마이징",
+      "맞춤 개발"
+    ],
+    "level": 3,
+    "aliases": [
+      "Customization"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Pod",
+    "meanings": [
+      "쿠버네티스가 배포·확장하는 최소 단위(컨테이너 1개 이상 묶음)",
+      "Kubernetes Pod"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "파드",
+      "포드"
+    ],
+    "level": 3,
+    "aliases": [
+      "Pod",
+      "Kubernetes Pod"
+    ],
+    "confusable": [
+      "Node",
+      "Deployment",
+      "Namespace"
+    ]
+  },
+  {
+    "word": "Namespace",
+    "meanings": [
+      "클러스터 안을 나누는 논리 구역(테넌트·용도별 격리 단위)",
+      "Kubernetes Namespace"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "네임스페이스"
+    ],
+    "level": 3,
+    "aliases": [
+      "Namespace",
+      "Kubernetes Namespace"
+    ],
+    "confusable": [
+      "Pod",
+      "Node",
+      "Deployment",
+      "Multi-tenancy",
+      "Service mesh"
+    ]
+  },
+  {
+    "word": "Node",
+    "meanings": [
+      "Pod가 실제로 올라가 도는 서버(물리·가상 머신)",
+      "Kubernetes Node"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "노드",
+      "워커 노드"
+    ],
+    "level": 2,
+    "aliases": [
+      "Node",
+      "Kubernetes Node"
+    ],
+    "confusable": [
+      "Pod",
+      "Deployment",
+      "Namespace"
+    ]
+  },
+  {
+    "word": "Deployment",
+    "meanings": [
+      "Pod 개수·버전·교체 방식을 선언해 관리하는 객체",
+      "Kubernetes Deployment"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "디플로이먼트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Deployment",
+      "Kubernetes Deployment"
+    ],
+    "confusable": [
+      "Pod",
+      "Node",
+      "Namespace"
+    ]
+  },
+  {
+    "word": "Headless Service",
+    "meanings": [
+      "IP 하나로 묶지 않고 Pod 각각의 주소를 DNS로 돌려주는 서비스",
+      "Headless Service"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "헤드리스 서비스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Headless Service"
+    ],
+    "confusable": [
+      "k3s",
+      "containerd"
+    ]
+  },
+  {
+    "word": "NetworkPolicy",
+    "meanings": [
+      "Pod 사이·외부와의 통신을 허용 목록으로 제한하는 규칙",
+      "Kubernetes NetworkPolicy"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "네트워크 정책",
+      "넷폴"
+    ],
+    "level": 3,
+    "aliases": [
+      "NetworkPolicy",
+      "Kubernetes NetworkPolicy"
+    ],
+    "confusable": [
+      "Default deny",
+      "Egress / Ingress"
+    ]
+  },
+  {
+    "word": "Default deny",
+    "meanings": [
+      "모든 통신을 먼저 막고 필요한 것만 여는 방식",
+      "Default Deny"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "기본 차단",
+      "디폴트 디나이"
+    ],
+    "level": 3,
+    "aliases": [
+      "Default deny",
+      "Default Deny"
+    ],
+    "confusable": [
+      "NetworkPolicy",
+      "Egress / Ingress"
+    ]
+  },
+  {
+    "word": "Egress / Ingress",
+    "meanings": [
+      "밖으로 나가는 통신 / 안으로 들어오는 통신",
+      "Egress / Ingress"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "이그레스",
+      "인그레스",
+      "송신 수신"
+    ],
+    "level": 2,
+    "aliases": [
+      "Egress / Ingress"
+    ],
+    "confusable": [
+      "NetworkPolicy",
+      "Default deny"
+    ]
+  },
+  {
+    "word": "ResourceQuota",
+    "meanings": [
+      "네임스페이스가 쓸 수 있는 CPU·메모리 총량 한도",
+      "Kubernetes ResourceQuota"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "리소스 쿼터",
+      "자원 할당량"
+    ],
+    "level": 3,
+    "aliases": [
+      "ResourceQuota",
+      "Kubernetes ResourceQuota"
+    ],
+    "confusable": [
+      "Requests / Limits",
+      "LimitRange"
+    ]
+  },
+  {
+    "word": "LimitRange",
+    "meanings": [
+      "Pod 하나의 기본·최대 자원 값을 정하는 규칙",
+      "Kubernetes LimitRange"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "리밋 레인지"
+    ],
+    "level": 2,
+    "aliases": [
+      "LimitRange",
+      "Kubernetes LimitRange"
+    ],
+    "confusable": [
+      "Requests / Limits",
+      "ResourceQuota"
+    ]
+  },
+  {
+    "word": "Requests / Limits",
+    "meanings": [
+      "스케줄링 때 예약하는 자원 / 넘으면 제한·종료되는 상한",
+      "Resource Requests / Limits"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "리퀘스트 리밋",
+      "요청량 상한"
+    ],
+    "level": 3,
+    "aliases": [
+      "Requests / Limits",
+      "Resource Requests / Limits"
+    ],
+    "confusable": [
+      "ResourceQuota",
+      "LimitRange"
+    ]
+  },
+  {
+    "word": "OOMKilled",
+    "meanings": [
+      "메모리 상한을 넘어 컨테이너가 강제 종료된 상태",
+      "Out-Of-Memory Killed"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "메모리 초과 종료",
+      "OOM"
+    ],
+    "level": 2,
+    "aliases": [
+      "OOMKilled",
+      "Out-Of-Memory Killed"
+    ],
+    "confusable": [
+      "CrashLoopBackOff",
+      "Overprovisioning"
+    ]
+  },
+  {
+    "word": "CrashLoopBackOff",
+    "meanings": [
+      "컨테이너가 시작하자마자 계속 죽어 재시작 간격이 늘어나는 상태",
+      "CrashLoopBackOff"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "크래시루프"
+    ],
+    "level": 2,
+    "aliases": [
+      "CrashLoopBackOff"
+    ],
+    "confusable": [
+      "OOMKilled",
+      "Overprovisioning"
+    ]
+  },
+  {
+    "word": "Readiness probe",
+    "meanings": [
+      "준비된 Pod에만 트래픽을 보내도록 상태를 묻는 검사",
+      "Readiness Probe"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "레디니스 프로브",
+      "준비 상태 검사"
+    ],
+    "level": 3,
+    "aliases": [
+      "Readiness probe",
+      "Readiness Probe"
+    ],
+    "confusable": [
+      "Liveness probe",
+      "Graceful shutdown"
+    ]
+  },
+  {
+    "word": "Liveness probe",
+    "meanings": [
+      "멈춘 컨테이너를 찾아 재시작시키는 검사",
+      "Liveness Probe"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "라이브니스 프로브",
+      "생존 검사"
+    ],
+    "level": 2,
+    "aliases": [
+      "Liveness probe",
+      "Liveness Probe"
+    ],
+    "confusable": [
+      "Readiness probe",
+      "Graceful shutdown"
+    ]
+  },
+  {
+    "word": "Graceful shutdown",
+    "meanings": [
+      "종료 신호 후 하던 일을 마치고 내려가게 하는 것(preStop·유예 시간)",
+      "Graceful Shutdown (preStop)"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "우아한 종료",
+      "그레이스풀 셧다운"
+    ],
+    "level": 3,
+    "aliases": [
+      "Graceful shutdown",
+      "Graceful Shutdown (preStop)"
+    ],
+    "confusable": [
+      "Readiness probe",
+      "Liveness probe"
+    ]
+  },
+  {
+    "word": "HPA",
+    "meanings": [
+      "CPU 등 지표에 따라 Pod 개수를 자동으로 늘리고 줄이는 기능",
+      "Horizontal Pod Autoscaler"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "수평 오토스케일러",
+      "파드 오토스케일링"
+    ],
+    "level": 3,
+    "aliases": [
+      "HPA",
+      "Horizontal Pod Autoscaler"
+    ],
+    "confusable": [
+      "Cluster Autoscaler",
+      "KEDA",
+      "Karpenter"
+    ]
+  },
+  {
+    "word": "KEDA",
+    "meanings": [
+      "대기열 길이 같은 외부 이벤트로 Pod 수를 조절(0개까지)하는 도구",
+      "Kubernetes Event-Driven Autoscaling"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "케다",
+      "이벤트 기반 오토스케일링"
+    ],
+    "level": 3,
+    "aliases": [
+      "KEDA",
+      "Kubernetes Event-Driven Autoscaling"
+    ],
+    "confusable": [
+      "HPA",
+      "Cluster Autoscaler",
+      "Karpenter"
+    ]
+  },
+  {
+    "word": "Cluster Autoscaler",
+    "meanings": [
+      "Pod가 들어갈 자리가 없으면 노드(서버) 자체를 늘리는 기능",
+      "Cluster Autoscaler"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "클러스터 오토스케일러",
+      "노드 오토스케일링"
+    ],
+    "level": 3,
+    "aliases": [
+      "Cluster Autoscaler"
+    ],
+    "confusable": [
+      "HPA",
+      "KEDA",
+      "Karpenter"
+    ]
+  },
+  {
+    "word": "Karpenter",
+    "meanings": [
+      "AWS용 노드 자동 확장 도구(필요한 사양의 노드를 바로 띄움)",
+      "Karpenter"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "카펜터"
+    ],
+    "level": 2,
+    "aliases": [
+      "Karpenter"
+    ],
+    "confusable": [
+      "HPA",
+      "Cluster Autoscaler",
+      "KEDA"
+    ]
+  },
+  {
+    "word": "Overprovisioning",
+    "meanings": [
+      "빈 자리를 미리 잡아 둬 확장 대기 시간을 줄이는 것",
+      "Overprovisioning"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "오버프로비저닝",
+      "여유 자원 확보"
+    ],
+    "level": 2,
+    "aliases": [
+      "Overprovisioning"
+    ],
+    "confusable": [
+      "OOMKilled",
+      "CrashLoopBackOff"
+    ]
+  },
+  {
+    "word": "PVC",
+    "meanings": [
+      "Pod가 재시작돼도 남는 저장공간을 요청하는 객체",
+      "PersistentVolumeClaim"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "퍼시스턴트 볼륨 클레임",
+      "영구 볼륨"
+    ],
+    "level": 2,
+    "aliases": [
+      "PVC",
+      "PersistentVolumeClaim"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "ServiceAccount",
+    "meanings": [
+      "Pod(프로그램)에 주는 쿠버네티스 신원",
+      "Kubernetes ServiceAccount"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "서비스 어카운트",
+      "서비스 계정"
+    ],
+    "level": 3,
+    "aliases": [
+      "ServiceAccount",
+      "Kubernetes ServiceAccount"
+    ],
+    "confusable": [
+      "TokenReview",
+      "Projected token"
+    ]
+  },
+  {
+    "word": "TokenReview",
+    "meanings": [
+      "받은 토큰이 진짜인지 API 서버에 물어 확인하는 API",
+      "Kubernetes TokenReview"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "토큰 리뷰",
+      "토큰 검증"
+    ],
+    "level": 3,
+    "aliases": [
+      "TokenReview",
+      "Kubernetes TokenReview"
+    ],
+    "confusable": [
+      "ServiceAccount",
+      "Projected token"
+    ]
+  },
+  {
+    "word": "Projected token",
+    "meanings": [
+      "용도(audience)와 만료가 정해진 짧은 수명 토큰을 Pod에 넣어 주는 것",
+      "Projected ServiceAccount Token"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "바운드 토큰",
+      "프로젝티드 토큰"
+    ],
+    "level": 2,
+    "aliases": [
+      "Projected token",
+      "Projected ServiceAccount Token"
+    ],
+    "confusable": [
+      "ServiceAccount",
+      "TokenReview"
+    ]
+  },
+  {
+    "word": "port-forward",
+    "meanings": [
+      "내 PC 포트를 클러스터 안 Pod로 잇는 임시 통로(네트워크 정책을 우회)",
+      "kubectl port-forward"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "포트포워드",
+      "포트 포워딩"
+    ],
+    "level": 2,
+    "aliases": [
+      "port-forward",
+      "kubectl port-forward"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "k3s",
+    "meanings": [
+      "가벼운 쿠버네티스 배포판(단일 바이너리, 개발·엣지용)",
+      "k3s"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "케이쓰리에스",
+      "경량 쿠버네티스"
+    ],
+    "level": 2,
+    "aliases": [
+      "k3s"
+    ],
+    "confusable": [
+      "containerd",
+      "Headless Service"
+    ]
+  },
+  {
+    "word": "containerd",
+    "meanings": [
+      "도커 밑에서 실제로 컨테이너를 실행하는 런타임(k8s 기본)",
+      "containerd"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "컨테이너디",
+      "컨테이너 런타임"
+    ],
+    "level": 2,
+    "aliases": [
+      "containerd"
+    ],
+    "confusable": [
+      "k3s",
+      "Headless Service"
+    ]
+  },
+  {
+    "word": "Multi-tenancy",
+    "meanings": [
+      "한 시스템을 여러 고객(테넌트)이 서로 격리된 채 함께 쓰는 구조",
+      "Multi-tenancy"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "멀티테넌시",
+      "다중 테넌트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Multi-tenancy"
+    ],
+    "confusable": [
+      "Namespace",
+      "Service mesh"
+    ]
+  },
+  {
+    "word": "Service mesh",
+    "meanings": [
+      "서비스 간 통신에 암호화·인증·관측을 대신 붙여 주는 계층",
+      "Service Mesh (Istio·Linkerd)"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "서비스 메시",
+      "링커디",
+      "이스티오"
+    ],
+    "level": 3,
+    "aliases": [
+      "Service mesh",
+      "Service Mesh (Istio·Linkerd)"
+    ],
+    "confusable": [
+      "Multi-tenancy",
+      "Namespace"
+    ]
+  },
+  {
+    "word": "mTLS",
+    "meanings": [
+      "서버와 클라이언트가 서로 인증서로 신원을 확인하는 암호화 통신",
+      "Mutual TLS"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "상호 TLS",
+      "양방향 TLS"
+    ],
+    "level": 3,
+    "aliases": [
+      "mTLS",
+      "Mutual TLS"
+    ],
+    "confusable": [
+      "Bearer token",
+      "Proof-of-possession"
+    ]
+  },
+  {
+    "word": "Bearer token",
+    "meanings": [
+      "가진 사람이면 누구나 쓸 수 있는 토큰(가로채면 재사용 위험)",
+      "Bearer Token"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "베어러 토큰",
+      "소지자 토큰"
+    ],
+    "level": 3,
+    "aliases": [
+      "Bearer token",
+      "Bearer Token"
+    ],
+    "confusable": [
+      "mTLS",
+      "Proof-of-possession"
+    ]
+  },
+  {
+    "word": "Replay attack",
+    "meanings": [
+      "가로챈 요청·토큰을 그대로 다시 보내는 공격",
+      "Replay Attack"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "재전송 공격",
+      "리플레이 공격"
+    ],
+    "level": 2,
+    "aliases": [
+      "Replay attack",
+      "Replay Attack"
+    ],
+    "confusable": [
+      "Header spoofing",
+      "Prompt injection"
+    ]
+  },
+  {
+    "word": "Proof-of-possession",
+    "meanings": [
+      "토큰만이 아니라 개인키를 가졌음을 매번 증명하게 하는 방식",
+      "Proof-of-Possession"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "소유 증명",
+      "PoP"
+    ],
+    "level": 2,
+    "aliases": [
+      "Proof-of-possession",
+      "Proof-of-Possession"
+    ],
+    "confusable": [
+      "mTLS",
+      "Bearer token"
+    ]
+  },
+  {
+    "word": "Header spoofing",
+    "meanings": [
+      "신원 헤더(X-Bank 등)를 위조해 다른 사용자인 척하는 것",
+      "Header Spoofing"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "헤더 위조",
+      "헤더 스푸핑"
+    ],
+    "level": 3,
+    "aliases": [
+      "Header spoofing",
+      "Header Spoofing"
+    ],
+    "confusable": [
+      "Replay attack",
+      "Prompt injection"
+    ]
+  },
+  {
+    "word": "AES-GCM",
+    "meanings": [
+      "암호화와 위변조 검사를 함께 하는 대칭키 암호 방식",
+      "AES Galois/Counter Mode"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "에이이에스 지씨엠",
+      "인증 암호화"
+    ],
+    "level": 2,
+    "aliases": [
+      "AES-GCM",
+      "AES Galois/Counter Mode"
+    ],
+    "confusable": [
+      "PII masking",
+      "Luhn check"
+    ]
+  },
+  {
+    "word": "PII masking",
+    "meanings": [
+      "개인정보를 외부로 보내기 전 자리표시자로 가리는 것",
+      "PII Masking"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "개인정보 마스킹",
+      "비식별화"
+    ],
+    "level": 3,
+    "aliases": [
+      "PII masking",
+      "PII Masking"
+    ],
+    "confusable": [
+      "AES-GCM",
+      "Luhn check"
+    ]
+  },
+  {
+    "word": "Luhn check",
+    "meanings": [
+      "카드번호가 형식상 유효한지 검사하는 체크섬",
+      "Luhn Algorithm"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "룬 알고리즘",
+      "카드번호 검증"
+    ],
+    "level": 2,
+    "aliases": [
+      "Luhn check",
+      "Luhn Algorithm"
+    ],
+    "confusable": [
+      "PII masking",
+      "AES-GCM"
+    ]
+  },
+  {
+    "word": "LLM gateway",
+    "meanings": [
+      "여러 LLM 앞에서 라우팅·한도·비용·마스킹을 한곳에서 처리하는 관문",
+      "LLM Gateway"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "LLM 게이트웨이",
+      "모델 게이트웨이"
+    ],
+    "level": 3,
+    "aliases": [
+      "LLM gateway",
+      "LLM Gateway"
+    ],
+    "confusable": [
+      "Model routing",
+      "Budget cap"
+    ]
+  },
+  {
+    "word": "Model routing",
+    "meanings": [
+      "요청 종류·정책에 따라 어느 모델(사내 sLLM/외부 GPT)로 보낼지 정하는 것",
+      "Model Routing"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "모델 라우팅"
+    ],
+    "level": 3,
+    "aliases": [
+      "Model routing",
+      "Model Routing"
+    ],
+    "confusable": [
+      "LLM gateway",
+      "Budget cap"
+    ]
+  },
+  {
+    "word": "Token bucket",
+    "meanings": [
+      "일정 속도로 채워지는 토큰만큼만 요청을 보내는 속도 제한 방식",
+      "Token Bucket"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "토큰 버킷"
+    ],
+    "level": 3,
+    "aliases": [
+      "Token bucket",
+      "Token Bucket"
+    ],
+    "confusable": [
+      "Weighted round robin",
+      "Load shedding"
+    ]
+  },
+  {
+    "word": "Weighted round robin",
+    "meanings": [
+      "가중치 비율대로 돌아가며 차례를 주는 공정 분배 방식",
+      "Weighted Round Robin"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "가중 라운드 로빈",
+      "WRR"
+    ],
+    "level": 2,
+    "aliases": [
+      "Weighted round robin",
+      "Weighted Round Robin"
+    ],
+    "confusable": [
+      "Token bucket",
+      "Load shedding"
+    ]
+  },
+  {
+    "word": "Backpressure",
+    "meanings": [
+      "뒤가 밀리면 앞에서 받는 양을 줄이게 하는 흐름 제어",
+      "Backpressure"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "배압",
+      "백프레셔"
+    ],
+    "level": 3,
+    "aliases": [
+      "Backpressure"
+    ],
+    "confusable": [
+      "Bulkhead",
+      "Deadline",
+      "429 / Retry-After",
+      "Rate limit"
+    ]
+  },
+  {
+    "word": "Load shedding",
+    "meanings": [
+      "과부하 때 일부 요청을 일찍 거절해 전체를 지키는 것",
+      "Load Shedding"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "부하 차단",
+      "로드 셰딩"
+    ],
+    "level": 2,
+    "aliases": [
+      "Load shedding",
+      "Load Shedding"
+    ],
+    "confusable": [
+      "Token bucket",
+      "Weighted round robin"
+    ]
+  },
+  {
+    "word": "Bulkhead",
+    "meanings": [
+      "자원을 칸막이처럼 나눠 한쪽 장애가 번지지 않게 하는 패턴",
+      "Bulkhead Pattern"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "벌크헤드",
+      "격벽 패턴"
+    ],
+    "level": 2,
+    "aliases": [
+      "Bulkhead",
+      "Bulkhead Pattern"
+    ],
+    "confusable": [
+      "Backpressure",
+      "Deadline"
+    ]
+  },
+  {
+    "word": "Budget cap",
+    "meanings": [
+      "하루·테넌트별 LLM 사용 금액 한도(예약 후 실제 비용으로 정산)",
+      "Budget Cap"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "예산 한도",
+      "비용 상한"
+    ],
+    "level": 3,
+    "aliases": [
+      "Budget cap",
+      "Budget Cap"
+    ],
+    "confusable": [
+      "LLM gateway",
+      "Model routing"
+    ]
+  },
+  {
+    "word": "429 / Retry-After",
+    "meanings": [
+      "한도 초과 응답과, 얼마 뒤 다시 보내라는 대기 시간 헤더",
+      "HTTP 429 Too Many Requests"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "투머치리퀘스트",
+      "재시도 대기"
+    ],
+    "level": 2,
+    "aliases": [
+      "429 / Retry-After",
+      "HTTP 429 Too Many Requests"
+    ],
+    "confusable": [
+      "Rate limit",
+      "Backpressure"
+    ]
+  },
+  {
+    "word": "Deadline",
+    "meanings": [
+      "이 시각이 지나면 처리하지 않고 버리는 요청 마감 시간",
+      "Request Deadline"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "데드라인",
+      "처리 마감"
+    ],
+    "level": 2,
+    "aliases": [
+      "Deadline",
+      "Request Deadline"
+    ],
+    "confusable": [
+      "Backpressure",
+      "Bulkhead"
+    ]
+  },
+  {
+    "word": "Redis Streams",
+    "meanings": [
+      "Redis의 추가 전용 로그형 메시지 대기열(소비자 그룹·재처리 지원)",
+      "Redis Streams"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "레디스 스트림"
+    ],
+    "level": 3,
+    "aliases": [
+      "Redis Streams"
+    ],
+    "confusable": [
+      "Consumer group",
+      "Pending reclaim"
+    ]
+  },
+  {
+    "word": "Consumer group",
+    "meanings": [
+      "여러 소비자가 대기열 메시지를 나눠 받고 처리 완료를 표시하는 묶음",
+      "Consumer Group"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "컨슈머 그룹",
+      "소비자 그룹"
+    ],
+    "level": 3,
+    "aliases": [
+      "Consumer group",
+      "Consumer Group"
+    ],
+    "confusable": [
+      "Redis Streams",
+      "Pending reclaim"
+    ]
+  },
+  {
+    "word": "Pending reclaim",
+    "meanings": [
+      "받아 놓고 처리 못 한 메시지를 다른 소비자가 가져가 다시 처리",
+      "Pending Entries Reclaim (XPENDING/XCLAIM)"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "재할당",
+      "미처리 메시지 회수"
+    ],
+    "level": 2,
+    "aliases": [
+      "Pending reclaim",
+      "Pending Entries Reclaim (XPENDING/XCLAIM)"
+    ],
+    "confusable": [
+      "Redis Streams",
+      "Consumer group"
+    ]
+  },
+  {
+    "word": "At-least-once",
+    "meanings": [
+      "메시지가 최소 한 번은 처리됨을 보장(중복 가능 → 멱등 처리 필요)",
+      "At-least-once Delivery"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "최소 한 번 전달"
+    ],
+    "level": 2,
+    "aliases": [
+      "At-least-once",
+      "At-least-once Delivery"
+    ],
+    "confusable": [
+      "Idempotency",
+      "Retry / Backoff"
+    ]
+  },
+  {
+    "word": "Virtual thread",
+    "meanings": [
+      "JVM이 가볍게 만드는 스레드(대기 많은 I/O 작업을 수만 개 동시 처리)",
+      "Java Virtual Thread"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "가상 스레드",
+      "버추얼 스레드"
+    ],
+    "level": 3,
+    "aliases": [
+      "Virtual thread",
+      "Java Virtual Thread"
+    ],
+    "confusable": [
+      "DI",
+      "Prefix cache"
+    ]
+  },
+  {
+    "word": "DI",
+    "meanings": [
+      "객체가 쓸 의존 객체를 밖에서 넣어 주는 설계(스프링 핵심)",
+      "Dependency Injection"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "의존성 주입"
+    ],
+    "level": 2,
+    "aliases": [
+      "DI",
+      "Dependency Injection"
+    ],
+    "confusable": [
+      "Virtual thread",
+      "Prefix cache"
+    ]
+  },
+  {
+    "word": "Prefix cache",
+    "meanings": [
+      "같은 앞부분 지시문의 계산 결과를 재사용해 추론을 빠르게 하는 것",
+      "Prompt Prefix (KV) Cache"
+    ],
+    "partOfSpeech": "LLM 게이트웨이",
+    "near": [
+      "프리픽스 캐시",
+      "KV 캐시"
+    ],
+    "level": 2,
+    "aliases": [
+      "Prefix cache",
+      "Prompt Prefix (KV) Cache"
+    ],
+    "confusable": [
+      "Virtual thread",
+      "DI"
+    ]
+  },
+  {
+    "word": "LangGraph",
+    "meanings": [
+      "LLM 작업을 상태를 가진 그래프(노드·엣지·순환)로 짜는 라이브러리",
+      "LangGraph"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "랭그래프"
+    ],
+    "level": 3,
+    "aliases": [
+      "LangGraph"
+    ],
+    "confusable": [
+      "StateGraph",
+      "Subgraph"
+    ]
+  },
+  {
+    "word": "StateGraph",
+    "meanings": [
+      "공유 상태(State)를 노드들이 읽고 고쳐 가는 그래프 정의",
+      "LangGraph StateGraph"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "스테이트 그래프",
+      "상태 그래프"
+    ],
+    "level": 3,
+    "aliases": [
+      "StateGraph",
+      "LangGraph StateGraph"
+    ],
+    "confusable": [
+      "LangGraph",
+      "Subgraph"
+    ]
+  },
+  {
+    "word": "Conditional edge",
+    "meanings": [
+      "상태를 보고 다음 노드를 고르는 분기 엣지",
+      "Conditional Edge"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "조건부 엣지",
+      "분기"
+    ],
+    "level": 3,
+    "aliases": [
+      "Conditional edge",
+      "Conditional Edge"
+    ],
+    "confusable": [
+      "Send",
+      "Reducer"
+    ]
+  },
+  {
+    "word": "Checkpointer",
+    "meanings": [
+      "노드가 끝날 때마다 상태를 DB에 저장해 멈춤·재개·복구를 가능하게 하는 것",
+      "LangGraph Checkpointer"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "체크포인터",
+      "체크포인트 저장"
+    ],
+    "level": 3,
+    "aliases": [
+      "Checkpointer",
+      "LangGraph Checkpointer"
+    ],
+    "confusable": [
+      "Thread ID",
+      "Durable execution"
+    ]
+  },
+  {
+    "word": "Thread ID",
+    "meanings": [
+      "체크포인트를 묶는 실행 단위 식별자(대화·작업 1건)",
+      "LangGraph thread_id"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "스레드 아이디",
+      "실행 ID"
+    ],
+    "level": 2,
+    "aliases": [
+      "Thread ID",
+      "LangGraph thread_id"
+    ],
+    "confusable": [
+      "Checkpointer",
+      "Durable execution"
+    ]
+  },
+  {
+    "word": "interrupt",
+    "meanings": [
+      "흐름을 멈추고 사람 입력을 기다렸다가 그 값으로 이어 가는 기능",
+      "LangGraph interrupt() / Command(resume)"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "인터럽트",
+      "일시정지 재개"
+    ],
+    "level": 3,
+    "aliases": [
+      "interrupt",
+      "LangGraph interrupt() / Command(resume)"
+    ],
+    "confusable": [
+      "HITL",
+      "Review flag"
+    ]
+  },
+  {
+    "word": "Send",
+    "meanings": [
+      "항목마다 같은 노드를 병렬로 실행하는 팬아웃(map-reduce)",
+      "LangGraph Send API"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "센드",
+      "팬아웃",
+      "맵리듀스"
+    ],
+    "level": 3,
+    "aliases": [
+      "Send",
+      "LangGraph Send API"
+    ],
+    "confusable": [
+      "Conditional edge",
+      "Reducer"
+    ]
+  },
+  {
+    "word": "Reducer",
+    "meanings": [
+      "병렬 노드 결과를 상태에 합치는 규칙 함수",
+      "State Reducer"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "리듀서",
+      "병합 함수"
+    ],
+    "level": 2,
+    "aliases": [
+      "Reducer",
+      "State Reducer"
+    ],
+    "confusable": [
+      "Conditional edge",
+      "Send"
+    ]
+  },
+  {
+    "word": "Subgraph",
+    "meanings": [
+      "그래프 안에 노드로 넣은 또 하나의 그래프",
+      "Subgraph"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "서브그래프",
+      "하위 그래프"
+    ],
+    "level": 2,
+    "aliases": [
+      "Subgraph"
+    ],
+    "confusable": [
+      "LangGraph",
+      "StateGraph"
+    ]
+  },
+  {
+    "word": "Durable execution",
+    "meanings": [
+      "중간에 죽어도 저장된 지점부터 이어서 실행되는 성질",
+      "Durable Execution"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "내구 실행",
+      "듀러블 실행"
+    ],
+    "level": 2,
+    "aliases": [
+      "Durable execution",
+      "Durable Execution"
+    ],
+    "confusable": [
+      "Checkpointer",
+      "Thread ID"
+    ]
+  },
+  {
+    "word": "PaddleOCR",
+    "meanings": [
+      "바이두의 오픈소스 OCR(글자 상자 검출 + 인식, 한국어 지원, 로컬 실행)",
+      "PaddleOCR"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "패들OCR"
+    ],
+    "level": 3,
+    "aliases": [
+      "PaddleOCR"
+    ],
+    "confusable": [
+      "TrOCR",
+      "VLM"
+    ]
+  },
+  {
+    "word": "Text detection / recognition",
+    "meanings": [
+      "OCR 2단계: 글자 영역 찾기 / 그 영역의 글자 읽기",
+      "Text Detection / Text Recognition"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "텍스트 검출 인식",
+      "디텍션 레코그니션"
+    ],
+    "level": 2,
+    "aliases": [
+      "Text detection / recognition",
+      "Text Detection / Text Recognition"
+    ],
+    "confusable": [
+      "KIE",
+      "Document splitting"
+    ]
+  },
+  {
+    "word": "CER",
+    "meanings": [
+      "정답 글자 대비 틀린 글자 비율(OCR 품질 지표, 낮을수록 좋음)",
+      "Character Error Rate"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "글자 오류율"
+    ],
+    "level": 3,
+    "aliases": [
+      "CER",
+      "Character Error Rate"
+    ],
+    "confusable": [
+      "Precision / Recall",
+      "STP"
+    ]
+  },
+  {
+    "word": "HTR",
+    "meanings": [
+      "손글씨 인식(인쇄체 OCR보다 어려움)",
+      "Handwritten Text Recognition"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "손글씨 인식",
+      "필기 인식"
+    ],
+    "level": 3,
+    "aliases": [
+      "HTR",
+      "Handwritten Text Recognition"
+    ],
+    "confusable": [
+      "OCR",
+      "Annotation"
+    ]
+  },
+  {
+    "word": "TrOCR",
+    "meanings": [
+      "이미지 인코더 + 글자 디코더로 된 트랜스포머 OCR 모델",
+      "Transformer-based OCR"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "트로커",
+      "손글씨 OCR 모델"
+    ],
+    "level": 2,
+    "aliases": [
+      "TrOCR",
+      "Transformer-based OCR"
+    ],
+    "confusable": [
+      "PaddleOCR",
+      "VLM"
+    ]
+  },
+  {
+    "word": "VLM",
+    "meanings": [
+      "이미지와 글을 함께 이해하는 모델(GPT 비전 등)",
+      "Vision-Language Model"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "비전 언어 모델",
+      "비전 LLM"
+    ],
+    "level": 3,
+    "aliases": [
+      "VLM",
+      "Vision-Language Model"
+    ],
+    "confusable": [
+      "PaddleOCR",
+      "TrOCR"
+    ]
+  },
+  {
+    "word": "KIE",
+    "meanings": [
+      "문서에서 정해진 칸(번호·날짜·수신·제목 등) 값을 뽑는 작업",
+      "Key Information Extraction"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "핵심 정보 추출",
+      "필드 추출"
+    ],
+    "level": 3,
+    "aliases": [
+      "KIE",
+      "Key Information Extraction"
+    ],
+    "confusable": [
+      "Text detection / recognition",
+      "Document splitting"
+    ]
+  },
+  {
+    "word": "Document splitting",
+    "meanings": [
+      "스캔 묶음에서 문서가 새로 시작하는 쪽을 찾아 나누는 것",
+      "Document Boundary Detection"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "문서 경계 판별",
+      "문서 분할"
+    ],
+    "level": 3,
+    "aliases": [
+      "Document splitting",
+      "Document Boundary Detection"
+    ],
+    "confusable": [
+      "Text detection / recognition",
+      "KIE"
+    ]
+  },
+  {
+    "word": "Logprobs",
+    "meanings": [
+      "모델이 낸 토큰마다의 확률(로그값). 확신도 계산에 사용",
+      "Token Log Probabilities"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "로그 확률",
+      "토큰 확률"
+    ],
+    "level": 3,
+    "aliases": [
+      "Logprobs",
+      "Token Log Probabilities"
+    ],
+    "confusable": [
+      "Calibration",
+      "Confidence"
+    ]
+  },
+  {
+    "word": "Calibration",
+    "meanings": [
+      "확신도가 실제 정답률과 맞도록 기준을 맞추는 것(높은 확신도의 오답 문제)",
+      "Confidence Calibration"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "보정",
+      "캘리브레이션"
+    ],
+    "level": 3,
+    "aliases": [
+      "Calibration",
+      "Confidence Calibration"
+    ],
+    "confusable": [
+      "Logprobs",
+      "Confidence"
+    ]
+  },
+  {
+    "word": "STP",
+    "meanings": [
+      "사람 손을 거치지 않고 끝까지 자동 처리되는 비율(금융·보험 핵심 지표)",
+      "Straight-Through Processing"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "자동 처리율",
+      "무인 처리"
+    ],
+    "level": 3,
+    "aliases": [
+      "STP",
+      "Straight-Through Processing"
+    ],
+    "confusable": [
+      "CER",
+      "Precision / Recall"
+    ]
+  },
+  {
+    "word": "Review flag",
+    "meanings": [
+      "자신 없는 칸에 '검토 필요'를 달아 사람이 그 칸만 보게 하는 것",
+      "Human Review Flag"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "검토 필요 표시",
+      "검토 플래그"
+    ],
+    "level": 3,
+    "aliases": [
+      "Review flag",
+      "Human Review Flag"
+    ],
+    "confusable": [
+      "interrupt",
+      "HITL"
+    ]
+  },
+  {
+    "word": "Precision / Recall",
+    "meanings": [
+      "짚은 것 중 맞은 비율 / 실제 정답 중 찾아낸 비율",
+      "Precision / Recall"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "정밀도 재현율"
+    ],
+    "level": 3,
+    "aliases": [
+      "Precision / Recall"
+    ],
+    "confusable": [
+      "CER",
+      "STP"
+    ]
+  },
+  {
+    "word": "Ground truth",
+    "meanings": [
+      "채점 기준이 되는 사람이 확인한 정답",
+      "Ground Truth"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "정답셋",
+      "그라운드 트루스"
+    ],
+    "level": 3,
+    "aliases": [
+      "Ground truth",
+      "Ground Truth"
+    ],
+    "confusable": [
+      "Data leakage",
+      "Golden set"
+    ]
+  },
+  {
+    "word": "Data leakage",
+    "meanings": [
+      "평가 데이터가 모델 학습에 들어가 점수가 부풀려지는 것",
+      "Train/Test Data Leakage"
+    ],
+    "partOfSpeech": "문서 AI·LangGraph",
+    "near": [
+      "데이터 누출",
+      "데이터 누수"
+    ],
+    "level": 3,
+    "aliases": [
+      "Data leakage",
+      "Train/Test Data Leakage"
+    ],
+    "confusable": [
+      "Ground truth",
+      "Golden set"
+    ]
+  },
+  {
+    "word": "RRF",
+    "meanings": [
+      "여러 검색 결과를 순위의 역수 합으로 섞는 방법(벡터 + 키워드 합치기)",
+      "Reciprocal Rank Fusion"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "상호 순위 융합"
+    ],
+    "level": 3,
+    "aliases": [
+      "RRF",
+      "Reciprocal Rank Fusion"
+    ],
+    "confusable": [
+      "Hybrid search",
+      "Reranker"
+    ]
+  },
+  {
+    "word": "Cosine similarity",
+    "meanings": [
+      "두 벡터의 방향이 얼마나 같은지로 의미 유사도를 재는 값",
+      "Cosine Similarity"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "코사인 유사도"
+    ],
+    "level": 2,
+    "aliases": [
+      "Cosine similarity",
+      "Cosine Similarity"
+    ],
+    "confusable": [
+      "Embedding",
+      "Top-k"
+    ]
+  },
+  {
+    "word": "Metadata filtering",
+    "meanings": [
+      "벡터 검색 때 연도·테넌트 같은 속성으로 먼저 걸러 내는 것",
+      "Metadata (Payload) Filtering"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "메타데이터 필터",
+      "페이로드 필터"
+    ],
+    "level": 3,
+    "aliases": [
+      "Metadata filtering",
+      "Metadata (Payload) Filtering"
+    ],
+    "confusable": [
+      "Upsert",
+      "Citation"
+    ]
+  },
+  {
+    "word": "Upsert",
+    "meanings": [
+      "있으면 고치고 없으면 넣는 저장 방식",
+      "Update + Insert"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "업서트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Upsert",
+      "Update + Insert"
+    ],
+    "confusable": [
+      "Metadata filtering",
+      "Citation"
+    ]
+  },
+  {
+    "word": "Citation",
+    "meanings": [
+      "답변에 근거 문서를 표시하는 것(환각 확인용)",
+      "Source Citation"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "출처 표시",
+      "인용"
+    ],
+    "level": 3,
+    "aliases": [
+      "Citation",
+      "Source Citation"
+    ],
+    "confusable": [
+      "Metadata filtering",
+      "Upsert"
+    ]
+  },
+  {
+    "word": "Next.js",
+    "meanings": [
+      "React 기반 풀스택 웹 프레임워크(라우팅·서버 렌더링 포함)",
+      "Next.js"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "넥스트JS",
+      "넥스트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Next.js"
+    ],
+    "confusable": [
+      "App Router",
+      "RSC"
+    ]
+  },
+  {
+    "word": "App Router",
+    "meanings": [
+      "폴더 구조로 화면 경로를 정하는 Next.js 라우팅 방식",
+      "Next.js App Router"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "앱 라우터"
+    ],
+    "level": 2,
+    "aliases": [
+      "App Router",
+      "Next.js App Router"
+    ],
+    "confusable": [
+      "Next.js",
+      "RSC"
+    ]
+  },
+  {
+    "word": "RSC",
+    "meanings": [
+      "서버에서만 렌더링되어 JS를 보내지 않는 React 컴포넌트",
+      "React Server Components"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "리액트 서버 컴포넌트",
+      "서버 컴포넌트"
+    ],
+    "level": 3,
+    "aliases": [
+      "RSC",
+      "React Server Components"
+    ],
+    "confusable": [
+      "Next.js",
+      "App Router"
+    ]
+  },
+  {
+    "word": "Rewrites",
+    "meanings": [
+      "주소는 그대로 두고 요청만 다른 서버로 넘기는 설정",
+      "Next.js Rewrites"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "리라이트",
+      "프록시",
+      "CORS 회피 프록시"
+    ],
+    "level": 2,
+    "aliases": [
+      "Rewrites",
+      "Next.js Rewrites"
+    ],
+    "confusable": [
+      "CORS",
+      "Proxy"
+    ]
+  },
+  {
+    "word": "CORS",
+    "meanings": [
+      "다른 출처의 API를 브라우저가 부를 수 있게 허용하는 규칙",
+      "Cross-Origin Resource Sharing"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "교차 출처 리소스 공유",
+      "코스"
+    ],
+    "level": 3,
+    "aliases": [
+      "CORS",
+      "Cross-Origin Resource Sharing"
+    ],
+    "confusable": [
+      "Rewrites",
+      "Proxy"
+    ]
+  },
+  {
+    "word": "Monorepo",
+    "meanings": [
+      "여러 패키지·앱을 저장소 하나에서 함께 관리하는 방식",
+      "Monorepo"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "모노레포",
+      "단일 저장소"
+    ],
+    "level": 2,
+    "aliases": [
+      "Monorepo"
+    ],
+    "confusable": [
+      "Turborepo",
+      "Nx"
+    ]
+  },
+  {
+    "word": "Turborepo",
+    "meanings": [
+      "바뀐 패키지만 골라 빌드하고 결과를 캐시하는 모노레포 태스크 러너",
+      "Turborepo"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "터보레포"
+    ],
+    "level": 3,
+    "aliases": [
+      "Turborepo"
+    ],
+    "confusable": [
+      "Nx",
+      "Monorepo",
+      "pnpm",
+      "uv"
+    ]
+  },
+  {
+    "word": "pnpm",
+    "meanings": [
+      "패키지를 한 곳에 두고 링크해 쓰는 빠르고 가벼운 JS 패키지 매니저",
+      "performant npm"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "피엔피엠"
+    ],
+    "level": 3,
+    "aliases": [
+      "pnpm",
+      "performant npm"
+    ],
+    "confusable": [
+      "uv",
+      "Turborepo"
+    ]
+  },
+  {
+    "word": "Biome",
+    "meanings": [
+      "Rust 로 만든 JS·TS 린터 겸 포매터",
+      "Biome"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "바이옴",
+      "ESLint 대체",
+      "Prettier 대체"
+    ],
+    "level": 2,
+    "aliases": [
+      "Biome"
+    ],
+    "confusable": [
+      "ruff",
+      "uv"
+    ]
+  },
+  {
+    "word": "Nx",
+    "meanings": [
+      "기능이 많고 무거운 편인 모노레포 빌드 도구",
+      "Nx"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "엔엑스"
+    ],
+    "level": 2,
+    "aliases": [
+      "Nx"
+    ],
+    "confusable": [
+      "Turborepo",
+      "Monorepo"
+    ]
+  },
+  {
+    "word": "uv",
+    "meanings": [
+      "Rust 로 만든 파이썬 패키지·프로젝트 관리자",
+      "uv"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "유브이",
+      "pip 대체",
+      "poetry 대체"
+    ],
+    "level": 2,
+    "aliases": [
+      "uv"
+    ],
+    "confusable": [
+      "pnpm",
+      "Turborepo",
+      "Biome",
+      "ruff"
+    ]
+  },
+  {
+    "word": "ruff",
+    "meanings": [
+      "Rust 로 만든 파이썬 린터 겸 포매터(flake8·black·isort 대체)",
+      "ruff"
+    ],
+    "partOfSpeech": "빌드·패키지",
+    "near": [
+      "러프"
+    ],
+    "level": 2,
+    "aliases": [
+      "ruff"
+    ],
+    "confusable": [
+      "Biome",
+      "uv"
+    ]
+  },
+  {
+    "word": "tRPC",
+    "meanings": [
+      "서버 코드의 타입이 그대로 계약이 되어 코드 생성 없이 타입이 이어지는 RPC",
+      "TypeScript Remote Procedure Call"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "티알피씨"
+    ],
+    "level": 3,
+    "aliases": [
+      "tRPC",
+      "TypeScript Remote Procedure Call"
+    ],
+    "confusable": [
+      "ts-rest",
+      "OpenAPI"
+    ]
+  },
+  {
+    "word": "ts-rest",
+    "meanings": [
+      "REST 주소 구조를 유지하면서 타입 계약을 맞추는 도구",
+      "ts-rest"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "티에스 레스트"
+    ],
+    "level": 2,
+    "aliases": [
+      "ts-rest"
+    ],
+    "confusable": [
+      "tRPC",
+      "OpenAPI"
+    ]
+  },
+  {
+    "word": "zod",
+    "meanings": [
+      "스키마 하나로 타입 선언과 실행 중 값 검증을 함께 하는 라이브러리",
+      "zod"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "조드"
+    ],
+    "level": 3,
+    "aliases": [
+      "zod"
+    ],
+    "confusable": [
+      "OpenAPI",
+      "openapi-typescript"
+    ]
+  },
+  {
+    "word": "OpenAPI",
+    "meanings": [
+      "REST API 를 기계가 읽는 형식으로 적어 둔 명세 표준(옛 Swagger)",
+      "OpenAPI Specification"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "오픈API",
+      "스웨거"
+    ],
+    "level": 2,
+    "aliases": [
+      "OpenAPI",
+      "OpenAPI Specification"
+    ],
+    "confusable": [
+      "tRPC",
+      "ts-rest",
+      "zod",
+      "openapi-typescript"
+    ]
+  },
+  {
+    "word": "openapi-typescript",
+    "meanings": [
+      "OpenAPI 명세에서 타입스크립트 타입을 뽑아내는 도구",
+      "openapi-typescript"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "오픈API 타입스크립트"
+    ],
+    "level": 2,
+    "aliases": [
+      "openapi-typescript"
+    ],
+    "confusable": [
+      "zod",
+      "OpenAPI"
+    ]
+  },
+  {
+    "word": "TanStack Query",
+    "meanings": [
+      "서버에서 가져온 데이터의 캐시·재검증·재시도를 맡아 주는 라이브러리",
+      "TanStack Query (React Query)"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "탠스택 쿼리",
+      "리액트 쿼리"
+    ],
+    "level": 3,
+    "aliases": [
+      "TanStack Query",
+      "TanStack Query (React Query)"
+    ],
+    "confusable": [
+      "stale-while-revalidate",
+      "invalidateQueries"
+    ]
+  },
+  {
+    "word": "stale-while-revalidate",
+    "meanings": [
+      "캐시를 먼저 보여 주고 뒤에서 새 데이터를 받아 바꾸는 전략",
+      "stale-while-revalidate"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "스테일 와일 리밸리데이트",
+      "캐시 먼저 보여주기"
+    ],
+    "level": 2,
+    "aliases": [
+      "stale-while-revalidate"
+    ],
+    "confusable": [
+      "TanStack Query",
+      "invalidateQueries"
+    ]
+  },
+  {
+    "word": "invalidateQueries",
+    "meanings": [
+      "데이터를 바꾼 뒤 관련 캐시를 무효로 만들어 다시 받아오게 하는 호출",
+      "invalidateQueries"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "캐시 무효화",
+      "쿼리 무효화"
+    ],
+    "level": 2,
+    "aliases": [
+      "invalidateQueries"
+    ],
+    "confusable": [
+      "TanStack Query",
+      "stale-while-revalidate"
+    ]
+  },
+  {
+    "word": "RxJS",
+    "meanings": [
+      "시간에 걸쳐 여러 번 오는 값을 흐름으로 다루고 가공·취소하는 라이브러리",
+      "Reactive Extensions for JavaScript"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "알엑스제이에스",
+      "리액티브 익스텐션"
+    ],
+    "level": 3,
+    "aliases": [
+      "RxJS",
+      "Reactive Extensions for JavaScript"
+    ],
+    "confusable": [
+      "Observable",
+      "SSE"
+    ]
+  },
+  {
+    "word": "Observable",
+    "meanings": [
+      "여러 값을 시간에 걸쳐 내보내는 흐름. 구독해야 돌고 구독을 끊으면 멈춘다",
+      "Observable"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "옵저버블",
+      "관찰 가능 흐름"
+    ],
+    "level": 2,
+    "aliases": [
+      "Observable"
+    ],
+    "confusable": [
+      "RxJS",
+      "SSE"
+    ]
+  },
+  {
+    "word": "switchMap",
+    "meanings": [
+      "새 값이 오면 앞서 보낸 요청을 취소하고 가장 최근 것만 따르는 연산자",
+      "switchMap"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "스위치맵"
+    ],
+    "level": 3,
+    "aliases": [
+      "switchMap"
+    ],
+    "confusable": [
+      "Race condition",
+      "Marble Testing"
+    ]
+  },
+  {
+    "word": "Marble Testing",
+    "meanings": [
+      "스트림의 타이밍을 문자열 그림으로 적어 가상 시간에서 검사하는 방법",
+      "Marble Testing"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "마블 테스트",
+      "구슬 테스트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Marble Testing"
+    ],
+    "confusable": [
+      "switchMap",
+      "Race condition"
+    ]
+  },
+  {
+    "word": "SSE",
+    "meanings": [
+      "서버에서 브라우저로만 흐르는 단방향 이벤트 스트림(토큰 스트리밍에 쓴다)",
+      "Server-Sent Events"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "서버 전송 이벤트",
+      "에스에스이"
+    ],
+    "level": 2,
+    "aliases": [
+      "SSE",
+      "Server-Sent Events"
+    ],
+    "confusable": [
+      "RxJS",
+      "Observable",
+      "Webhook",
+      "Streaming"
+    ]
+  },
+  {
+    "word": "Race condition",
+    "meanings": [
+      "끝나는 순서에 따라 결과가 달라지는 버그(늦게 온 응답이 최신 값을 덮는다)",
+      "Race Condition"
+    ],
+    "partOfSpeech": "서버 상태·스트림",
+    "near": [
+      "경쟁 상태",
+      "레이스 컨디션"
+    ],
+    "level": 3,
+    "aliases": [
+      "Race condition",
+      "Race Condition"
+    ],
+    "confusable": [
+      "switchMap",
+      "Marble Testing"
+    ]
+  },
+  {
+    "word": "Prisma",
+    "meanings": [
+      "스키마 파일을 적어 두면 타입까지 만들어 주는 타입스크립트 ORM",
+      "Prisma"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "프리즈마"
+    ],
+    "level": 2,
+    "aliases": [
+      "Prisma"
+    ],
+    "confusable": [
+      "Drizzle",
+      "ORM",
+      "Multi-DB driver"
+    ]
+  },
+  {
+    "word": "Drizzle",
+    "meanings": [
+      "SQL 에 가깝게 쓰는 가벼운 타입스크립트 ORM 겸 쿼리 빌더",
+      "Drizzle ORM"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "드리즐"
+    ],
+    "level": 2,
+    "aliases": [
+      "Drizzle",
+      "Drizzle ORM"
+    ],
+    "confusable": [
+      "Prisma",
+      "ORM",
+      "Multi-DB driver"
+    ]
+  },
+  {
+    "word": "Multi-DB driver",
+    "meanings": [
+      "같은 코드로 여러 종류의 DB 에 붙게 해 주는 접속 계층",
+      "Multi-Database Driver"
+    ],
+    "partOfSpeech": "타입 계약",
+    "near": [
+      "멀티DB 드라이버",
+      "다중 DB 접속"
+    ],
+    "level": 2,
+    "aliases": [
+      "Multi-DB driver",
+      "Multi-Database Driver"
+    ],
+    "confusable": [
+      "Prisma",
+      "Drizzle",
+      "ORM"
+    ]
+  },
+  {
+    "word": "promptfoo",
+    "meanings": [
+      "프롬프트·모델을 YAML 로 견줘 보고 공격까지 시험하는 평가 도구",
+      "promptfoo"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "프롬프트푸"
+    ],
+    "level": 3,
+    "aliases": [
+      "promptfoo"
+    ],
+    "confusable": [
+      "DeepEval",
+      "RAGAS"
+    ]
+  },
+  {
+    "word": "DeepEval",
+    "meanings": [
+      "환각·관련성 같은 지표를 테스트 기준으로 거는 LLM 용 테스트 도구",
+      "DeepEval"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "딥이밸"
+    ],
+    "level": 2,
+    "aliases": [
+      "DeepEval"
+    ],
+    "confusable": [
+      "promptfoo",
+      "RAGAS"
+    ]
+  },
+  {
+    "word": "LangSmith",
+    "meanings": [
+      "LLM 앱의 실행 기록·실험·운영을 보는 랭체인의 상용 서비스",
+      "LangSmith"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "랭스미스"
+    ],
+    "level": 2,
+    "aliases": [
+      "LangSmith"
+    ],
+    "confusable": [
+      "Langfuse",
+      "Eval"
+    ]
+  },
+  {
+    "word": "Langfuse",
+    "meanings": [
+      "직접 설치해 쓸 수 있는 LLM 관측 도구(폐쇄망에 쓴다)",
+      "Langfuse"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "랭퓨즈"
+    ],
+    "level": 3,
+    "aliases": [
+      "Langfuse"
+    ],
+    "confusable": [
+      "LangSmith",
+      "Eval"
+    ]
+  },
+  {
+    "word": "LLM-as-judge",
+    "meanings": [
+      "채점 기준을 준 다른 LLM 에게 답변을 평가하게 하는 방식",
+      "LLM as a Judge"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "엘엘엠 저지",
+      "모델 채점"
+    ],
+    "level": 3,
+    "aliases": [
+      "LLM-as-judge",
+      "LLM as a Judge"
+    ],
+    "confusable": [
+      "Eval",
+      "Golden set"
+    ]
+  },
+  {
+    "word": "Reproducibility",
+    "meanings": [
+      "같은 입력에 같은 결과가 나오는 정도(temperature·seed 로 맞춘다)",
+      "Reproducibility"
+    ],
+    "partOfSpeech": "LLM 평가",
+    "near": [
+      "재현성",
+      "재현 가능성"
+    ],
+    "level": 3,
+    "aliases": [
+      "Reproducibility"
+    ],
+    "confusable": [
+      "Temperature",
+      "Idempotency"
+    ]
+  },
+  {
+    "word": "OWASP",
+    "meanings": [
+      "웹 보안 표준을 내는 비영리 단체(Top 10 으로 흔한 취약점을 정리한다)",
+      "Open Worldwide Application Security Project"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "오와스프"
+    ],
+    "level": 2,
+    "aliases": [
+      "OWASP",
+      "Open Worldwide Application Security Project"
+    ],
+    "confusable": [
+      "OWASP LLM Top 10",
+      "Red teaming"
+    ]
+  },
+  {
+    "word": "OWASP LLM Top 10",
+    "meanings": [
+      "프롬프트 인젝션·과도한 권한 위임 등 LLM 앱의 대표 취약점 목록",
+      "OWASP Top 10 for LLM Applications"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "LLM 취약점 목록",
+      "오와스프 LLM"
+    ],
+    "level": 3,
+    "aliases": [
+      "OWASP LLM Top 10",
+      "OWASP Top 10 for LLM Applications"
+    ],
+    "confusable": [
+      "OWASP",
+      "Red teaming"
+    ]
+  },
+  {
+    "word": "PDCA",
+    "meanings": [
+      "계획·실행·점검·개선을 돌리는 반복 개선 사이클(데밍 사이클)",
+      "Plan-Do-Check-Act"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "피디씨에이",
+      "데밍 사이클"
+    ],
+    "level": 3,
+    "aliases": [
+      "PDCA",
+      "Plan-Do-Check-Act"
+    ],
+    "confusable": [
+      "Agile",
+      "Scrum"
+    ]
+  },
+  {
+    "word": "Server",
+    "meanings": [
+      "요청을 받아 처리해 주는 컴퓨터·프로그램",
+      "Server"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "서버"
+    ],
+    "level": 1,
+    "aliases": [
+      "Server"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Client",
+    "meanings": [
+      "서버에 요청을 보내는 쪽",
+      "Client"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "클라이언트"
+    ],
+    "level": 1,
+    "aliases": [
+      "Client"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Frontend",
+    "meanings": [
+      "사용자가 보는 화면 쪽 개발",
+      "Frontend"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "프론트엔드",
+      "프런트엔드"
+    ],
+    "level": 1,
+    "aliases": [
+      "Frontend"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Backend",
+    "meanings": [
+      "서버·데이터 처리 쪽 개발",
+      "Backend"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "백엔드"
+    ],
+    "level": 1,
+    "aliases": [
+      "Backend"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Full-stack",
+    "meanings": [
+      "프론트와 백엔드를 모두 다루는 개발",
+      "Full-stack"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "풀스택"
+    ],
+    "level": 1,
+    "aliases": [
+      "Full-stack"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Load balancing",
+    "meanings": [
+      "요청을 여러 서버에 고르게 나눠 보내는 것",
+      "Load Balancing"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "로드밸런싱",
+      "부하 분산"
+    ],
+    "level": 1,
+    "aliases": [
+      "Load balancing",
+      "Load Balancing",
+      "Load balancer",
+      "LB",
+      "로드밸런서",
+      "부하분산"
+    ],
+    "confusable": [
+      "Scale-out",
+      "Scale-up",
+      "Failover"
+    ]
+  },
+  {
+    "word": "Scale-out",
+    "meanings": [
+      "서버 대수를 늘려 처리량을 키우는 것",
+      "Scale-out (Horizontal Scaling)"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "수평 확장",
+      "스케일 아웃"
+    ],
+    "level": 1,
+    "aliases": [
+      "Scale-out",
+      "Scale-out (Horizontal Scaling)"
+    ],
+    "confusable": [
+      "Scale-up",
+      "Load balancing",
+      "Failover"
+    ]
+  },
+  {
+    "word": "Scale-up",
+    "meanings": [
+      "서버 한 대의 성능을 키우는 것",
+      "Scale-up (Vertical Scaling)"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "수직 확장",
+      "스케일 업"
+    ],
+    "level": 1,
+    "aliases": [
+      "Scale-up",
+      "Scale-up (Vertical Scaling)"
+    ],
+    "confusable": [
+      "Scale-out",
+      "Load balancing",
+      "Failover"
+    ]
+  },
+  {
+    "word": "Availability",
+    "meanings": [
+      "서비스가 중단 없이 쓸 수 있는 정도",
+      "Availability"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "가용성"
+    ],
+    "level": 1,
+    "aliases": [
+      "Availability"
+    ],
+    "confusable": [
+      "Scalability",
+      "Redundancy"
+    ]
+  },
+  {
+    "word": "Failover",
+    "meanings": [
+      "장애 시 예비 시스템으로 자동 전환",
+      "Failover"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "장애 조치",
+      "페일오버"
+    ],
+    "level": 1,
+    "aliases": [
+      "Failover"
+    ],
+    "confusable": [
+      "Scale-out",
+      "Scale-up",
+      "Load balancing"
+    ]
+  },
+  {
+    "word": "Redundancy",
+    "meanings": [
+      "장애 대비로 같은 구성을 여러 벌 두는 것",
+      "Redundancy"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "이중화",
+      "중복 구성"
+    ],
+    "level": 1,
+    "aliases": [
+      "Redundancy"
+    ],
+    "confusable": [
+      "Availability",
+      "Scalability"
+    ]
+  },
+  {
+    "word": "Backup",
+    "meanings": [
+      "데이터를 따로 복사해 보관하는 것",
+      "Backup"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "백업"
+    ],
+    "level": 1,
+    "aliases": [
+      "Backup"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Latency",
+    "meanings": [
+      "요청부터 응답까지 걸리는 지연 시간",
+      "Latency"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "지연 시간",
+      "레이턴시"
+    ],
+    "level": 1,
+    "aliases": [
+      "Latency"
+    ],
+    "confusable": [
+      "Throughput",
+      "Bandwidth",
+      "TTFT",
+      "Streaming"
+    ]
+  },
+  {
+    "word": "Throughput",
+    "meanings": [
+      "단위 시간당 처리량",
+      "Throughput"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "처리량",
+      "스루풋"
+    ],
+    "level": 1,
+    "aliases": [
+      "Throughput"
+    ],
+    "confusable": [
+      "Latency",
+      "Bandwidth"
+    ]
+  },
+  {
+    "word": "Bandwidth",
+    "meanings": [
+      "한 번에 보낼 수 있는 데이터 양(통신 폭)",
+      "Bandwidth"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "대역폭"
+    ],
+    "level": 1,
+    "aliases": [
+      "Bandwidth"
+    ],
+    "confusable": [
+      "Latency",
+      "Throughput"
+    ]
+  },
+  {
+    "word": "Scalability",
+    "meanings": [
+      "사용량이 늘어도 감당하도록 늘릴 수 있는 성질",
+      "Scalability"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "확장성"
+    ],
+    "level": 1,
+    "aliases": [
+      "Scalability"
+    ],
+    "confusable": [
+      "Availability",
+      "Redundancy"
+    ]
+  },
+  {
+    "word": "DB",
+    "meanings": [
+      "데이터를 체계적으로 저장·조회하는 저장소",
+      "Database"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "데이터베이스"
+    ],
+    "level": 1,
+    "aliases": [
+      "DB",
+      "Database",
+      "데이터베이스"
+    ],
+    "confusable": [
+      "RDBMS",
+      "NoSQL"
+    ]
+  },
+  {
+    "word": "RDBMS",
+    "meanings": [
+      "표(테이블) 구조로 관리하는 관계형 DB",
+      "Relational Database Management System"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "관계형 데이터베이스"
+    ],
+    "level": 1,
+    "aliases": [
+      "RDBMS",
+      "Relational Database Management System"
+    ],
+    "confusable": [
+      "NoSQL",
+      "DB"
+    ]
+  },
+  {
+    "word": "NoSQL",
+    "meanings": [
+      "표 구조가 아닌 방식의 DB(문서·키값 등)",
+      "Not only SQL"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "노에스큐엘",
+      "비관계형 DB"
+    ],
+    "level": 1,
+    "aliases": [
+      "NoSQL",
+      "Not only SQL"
+    ],
+    "confusable": [
+      "RDBMS",
+      "DB"
+    ]
+  },
+  {
+    "word": "SQL",
+    "meanings": [
+      "DB에 조회·수정을 요청하는 언어",
+      "Structured Query Language"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "에스큐엘",
+      "구조화 질의어"
+    ],
+    "level": 1,
+    "aliases": [
+      "SQL",
+      "Structured Query Language"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Query",
+    "meanings": [
+      "DB에 보내는 조회·수정 요청문",
+      "Query"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "쿼리",
+      "질의"
+    ],
+    "level": 1,
+    "aliases": [
+      "Query"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Index",
+    "meanings": [
+      "조회를 빠르게 하려고 만든 색인",
+      "Database Index"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "인덱스",
+      "색인"
+    ],
+    "level": 1,
+    "aliases": [
+      "Index",
+      "Database Index"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Schema",
+    "meanings": [
+      "데이터 구조(테이블·필드)의 설계도",
+      "Schema"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "스키마"
+    ],
+    "level": 1,
+    "aliases": [
+      "Schema"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "CRUD",
+    "meanings": [
+      "생성·조회·수정·삭제 기본 동작",
+      "Create, Read, Update, Delete"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "크루드",
+      "생성 조회 수정 삭제"
+    ],
+    "level": 1,
+    "aliases": [
+      "CRUD",
+      "Create, Read, Update, Delete"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "ORM",
+    "meanings": [
+      "코드의 객체와 DB 테이블을 자동으로 이어 주는 도구",
+      "Object-Relational Mapping"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "객체 관계 매핑"
+    ],
+    "level": 1,
+    "aliases": [
+      "ORM",
+      "Object-Relational Mapping"
+    ],
+    "confusable": [
+      "Prisma",
+      "Drizzle",
+      "Multi-DB driver"
+    ]
+  },
+  {
+    "word": "HTTP",
+    "meanings": [
+      "웹에서 요청·응답을 주고받는 규약",
+      "HyperText Transfer Protocol"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "에이치티티피"
+    ],
+    "level": 1,
+    "aliases": [
+      "HTTP",
+      "HyperText Transfer Protocol"
+    ],
+    "confusable": [
+      "TCP",
+      "UDP",
+      "IP"
+    ]
+  },
+  {
+    "word": "HTTPS",
+    "meanings": [
+      "암호화된 HTTP",
+      "HTTP Secure"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "보안 HTTP"
+    ],
+    "level": 1,
+    "aliases": [
+      "HTTPS",
+      "HTTP Secure"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SSL/TLS",
+    "meanings": [
+      "통신을 암호화하는 보안 규약",
+      "Secure Sockets Layer / Transport Layer Security"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "보안 소켓 계층",
+      "전송 계층 보안"
+    ],
+    "level": 1,
+    "aliases": [
+      "SSL/TLS",
+      "Secure Sockets Layer / Transport Layer Security",
+      "SSL",
+      "TLS"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "DNS",
+    "meanings": [
+      "도메인 이름을 IP 주소로 바꿔 주는 체계",
+      "Domain Name System"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "도메인 네임 시스템"
+    ],
+    "level": 1,
+    "aliases": [
+      "DNS",
+      "Domain Name System"
+    ],
+    "confusable": [
+      "IP",
+      "URL"
+    ]
+  },
+  {
+    "word": "IP",
+    "meanings": [
+      "인터넷에서 장비를 찾아가는 주소 규약",
+      "Internet Protocol"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "인터넷 프로토콜",
+      "IP 주소"
+    ],
+    "level": 1,
+    "aliases": [
+      "IP",
+      "Internet Protocol"
+    ],
+    "confusable": [
+      "TCP",
+      "UDP",
+      "HTTP",
+      "DNS",
+      "URL"
+    ]
+  },
+  {
+    "word": "TCP",
+    "meanings": [
+      "순서·도착을 보장하는 신뢰성 통신 규약",
+      "Transmission Control Protocol"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "티씨피"
+    ],
+    "level": 1,
+    "aliases": [
+      "TCP",
+      "Transmission Control Protocol"
+    ],
+    "confusable": [
+      "UDP",
+      "HTTP",
+      "IP"
+    ]
+  },
+  {
+    "word": "UDP",
+    "meanings": [
+      "빠르지만 도착을 보장하지 않는 통신 규약",
+      "User Datagram Protocol"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "유디피"
+    ],
+    "level": 1,
+    "aliases": [
+      "UDP",
+      "User Datagram Protocol"
+    ],
+    "confusable": [
+      "TCP",
+      "HTTP",
+      "IP"
+    ]
+  },
+  {
+    "word": "Port",
+    "meanings": [
+      "한 서버 안에서 서비스를 구분하는 번호",
+      "Port"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "포트"
+    ],
+    "level": 1,
+    "aliases": [
+      "Port"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "URL",
+    "meanings": [
+      "웹 자원의 주소",
+      "Uniform Resource Locator"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "웹 주소",
+      "유알엘"
+    ],
+    "level": 1,
+    "aliases": [
+      "URL",
+      "Uniform Resource Locator"
+    ],
+    "confusable": [
+      "DNS",
+      "IP"
+    ]
+  },
+  {
+    "word": "Proxy",
+    "meanings": [
+      "요청을 대신 전달해 주는 중계 서버",
+      "Proxy"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "프록시",
+      "중계 서버"
+    ],
+    "level": 1,
+    "aliases": [
+      "Proxy"
+    ],
+    "confusable": [
+      "Cache",
+      "CDN",
+      "Rewrites",
+      "CORS"
+    ]
+  },
+  {
+    "word": "Firewall",
+    "meanings": [
+      "허용되지 않은 접근을 막는 보안 장치",
+      "Firewall"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "방화벽"
+    ],
+    "level": 1,
+    "aliases": [
+      "Firewall"
+    ],
+    "confusable": [
+      "VPN",
+      "Zero trust",
+      "Air gap"
+    ]
+  },
+  {
+    "word": "VPN",
+    "meanings": [
+      "공용망 위에 만든 암호화 전용 통신로",
+      "Virtual Private Network"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "가상 사설망"
+    ],
+    "level": 1,
+    "aliases": [
+      "VPN",
+      "Virtual Private Network"
+    ],
+    "confusable": [
+      "Firewall",
+      "Zero trust",
+      "Air gap"
+    ]
+  },
+  {
+    "word": "Session",
+    "meanings": [
+      "로그인 상태 등을 서버가 기억하는 것",
+      "Session"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "세션"
+    ],
+    "level": 1,
+    "aliases": [
+      "Session"
+    ],
+    "confusable": [
+      "Cookie",
+      "JWT"
+    ]
+  },
+  {
+    "word": "Cookie",
+    "meanings": [
+      "브라우저에 저장하는 작은 데이터",
+      "Cookie"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "쿠키"
+    ],
+    "level": 1,
+    "aliases": [
+      "Cookie"
+    ],
+    "confusable": [
+      "Session",
+      "JWT"
+    ]
+  },
+  {
+    "word": "JSON",
+    "meanings": [
+      "키-값 형태의 가벼운 데이터 형식",
+      "JavaScript Object Notation"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "제이슨"
+    ],
+    "level": 1,
+    "aliases": [
+      "JSON",
+      "JavaScript Object Notation"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "OS",
+    "meanings": [
+      "하드웨어를 관리하는 기본 소프트웨어",
+      "Operating System"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "운영체제"
+    ],
+    "level": 1,
+    "aliases": [
+      "OS",
+      "Operating System"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "CPU",
+    "meanings": [
+      "연산을 처리하는 중앙 처리 장치",
+      "Central Processing Unit"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "중앙처리장치"
+    ],
+    "level": 1,
+    "aliases": [
+      "CPU",
+      "Central Processing Unit"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "RAM",
+    "meanings": [
+      "실행 중 데이터를 두는 주기억장치",
+      "Random Access Memory"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "램",
+      "메모리"
+    ],
+    "level": 1,
+    "aliases": [
+      "RAM",
+      "Random Access Memory"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Process",
+    "meanings": [
+      "실행 중인 프로그램 하나",
+      "Process"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "프로세스"
+    ],
+    "level": 1,
+    "aliases": [
+      "Process"
+    ],
+    "confusable": [
+      "Thread"
+    ]
+  },
+  {
+    "word": "Thread",
+    "meanings": [
+      "프로세스 안에서 동시에 도는 실행 흐름",
+      "Thread"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "스레드",
+      "쓰레드"
+    ],
+    "level": 1,
+    "aliases": [
+      "Thread"
+    ],
+    "confusable": [
+      "Process"
+    ]
+  },
+  {
+    "word": "VM",
+    "meanings": [
+      "소프트웨어로 만든 가상 컴퓨터",
+      "Virtual Machine"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "가상 머신"
+    ],
+    "level": 1,
+    "aliases": [
+      "VM",
+      "Virtual Machine"
+    ],
+    "confusable": [
+      "Container",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "word": "Container",
+    "meanings": [
+      "앱과 실행환경을 묶어 어디서나 똑같이 돌리는 단위",
+      "Container"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "컨테이너"
+    ],
+    "level": 1,
+    "aliases": [
+      "Container"
+    ],
+    "confusable": [
+      "VM",
+      "Docker",
+      "Kubernetes"
+    ]
+  },
+  {
+    "word": "Docker",
+    "meanings": [
+      "컨테이너를 만들고 실행하는 대표 도구",
+      "Docker"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "도커"
+    ],
+    "level": 1,
+    "aliases": [
+      "Docker"
+    ],
+    "confusable": [
+      "VM",
+      "Container",
+      "Kubernetes"
+    ]
+  },
+  {
+    "word": "Kubernetes",
+    "meanings": [
+      "컨테이너 여러 개를 배치·관리하는 플랫폼",
+      "Kubernetes (K8s)"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "쿠버네티스",
+      "K8s"
+    ],
+    "level": 1,
+    "aliases": [
+      "Kubernetes",
+      "Kubernetes (K8s)",
+      "K8s",
+      "k8s",
+      "쿠버네티스"
+    ],
+    "confusable": [
+      "VM",
+      "Container",
+      "Docker"
+    ]
+  },
+  {
+    "word": "Cloud",
+    "meanings": [
+      "인터넷으로 빌려 쓰는 컴퓨팅 자원",
+      "Cloud Computing"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "클라우드"
+    ],
+    "level": 1,
+    "aliases": [
+      "Cloud",
+      "Cloud Computing"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "SaaS",
+    "meanings": [
+      "설치 없이 인터넷으로 쓰는 소프트웨어",
+      "Software as a Service"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "사스",
+      "서비스형 소프트웨어"
+    ],
+    "level": 1,
+    "aliases": [
+      "SaaS",
+      "Software as a Service"
+    ],
+    "confusable": [
+      "PaaS",
+      "IaaS"
+    ]
+  },
+  {
+    "word": "PaaS",
+    "meanings": [
+      "개발·실행 환경을 빌려 주는 서비스",
+      "Platform as a Service"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "파스",
+      "서비스형 플랫폼"
+    ],
+    "level": 1,
+    "aliases": [
+      "PaaS",
+      "Platform as a Service"
+    ],
+    "confusable": [
+      "SaaS",
+      "IaaS"
+    ]
+  },
+  {
+    "word": "IaaS",
+    "meanings": [
+      "서버·저장소 같은 인프라를 빌려 주는 서비스",
+      "Infrastructure as a Service"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "이아스",
+      "서비스형 인프라"
+    ],
+    "level": 1,
+    "aliases": [
+      "IaaS",
+      "Infrastructure as a Service"
+    ],
+    "confusable": [
+      "SaaS",
+      "PaaS"
+    ]
+  },
+  {
+    "word": "Serverless",
+    "meanings": [
+      "서버 관리 없이 코드만 올려 실행하는 방식",
+      "Serverless"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "서버리스"
+    ],
+    "level": 1,
+    "aliases": [
+      "Serverless"
+    ],
+    "confusable": [
+      "MSA",
+      "Monolith"
+    ]
+  },
+  {
+    "word": "Git",
+    "meanings": [
+      "코드 변경 이력을 관리하는 버전 관리 도구",
+      "Git"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "깃",
+      "버전 관리"
+    ],
+    "level": 1,
+    "aliases": [
+      "Git"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Repository",
+    "meanings": [
+      "코드와 이력을 모아 둔 저장소",
+      "Repository"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "저장소",
+      "레포",
+      "리포지토리"
+    ],
+    "level": 1,
+    "aliases": [
+      "Repository"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Commit",
+    "meanings": [
+      "변경 내용을 이력에 한 단위로 기록하는 것",
+      "Commit"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "커밋"
+    ],
+    "level": 1,
+    "aliases": [
+      "Commit"
+    ],
+    "confusable": [
+      "Branch",
+      "Merge",
+      "PR"
+    ]
+  },
+  {
+    "word": "Branch",
+    "meanings": [
+      "작업을 나눠 진행하는 코드 갈래",
+      "Branch"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "브랜치"
+    ],
+    "level": 1,
+    "aliases": [
+      "Branch"
+    ],
+    "confusable": [
+      "Commit",
+      "Merge",
+      "PR"
+    ]
+  },
+  {
+    "word": "Merge",
+    "meanings": [
+      "갈래(브랜치)를 하나로 합치는 것",
+      "Merge"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "병합",
+      "머지"
+    ],
+    "level": 1,
+    "aliases": [
+      "Merge"
+    ],
+    "confusable": [
+      "Commit",
+      "Branch",
+      "PR"
+    ]
+  },
+  {
+    "word": "Deploy",
+    "meanings": [
+      "만든 프로그램을 실제 서비스 환경에 올리는 것",
+      "Deployment"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "배포",
+      "디플로이"
+    ],
+    "level": 1,
+    "aliases": [
+      "Deploy",
+      "Deployment",
+      "배포"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Debugging",
+    "meanings": [
+      "버그를 찾아 고치는 작업",
+      "Debugging"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "디버깅"
+    ],
+    "level": 1,
+    "aliases": [
+      "Debugging"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Refactoring",
+    "meanings": [
+      "동작은 그대로 두고 코드 구조를 개선하는 것",
+      "Refactoring"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "리팩토링",
+      "리팩터링"
+    ],
+    "level": 1,
+    "aliases": [
+      "Refactoring"
+    ],
+    "confusable": [
+      "Technical debt",
+      "Legacy"
+    ]
+  },
+  {
+    "word": "Technical debt",
+    "meanings": [
+      "급하게 만든 탓에 나중에 치러야 할 개선 비용",
+      "Technical Debt"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "기술 부채"
+    ],
+    "level": 1,
+    "aliases": [
+      "Technical debt",
+      "Technical Debt"
+    ],
+    "confusable": [
+      "Refactoring",
+      "Legacy"
+    ]
+  },
+  {
+    "word": "Legacy",
+    "meanings": [
+      "오래되어 바꾸기 어려운 기존 시스템",
+      "Legacy System"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "레거시"
+    ],
+    "level": 1,
+    "aliases": [
+      "Legacy",
+      "Legacy System"
+    ],
+    "confusable": [
+      "Refactoring",
+      "Technical debt"
+    ]
+  },
+  {
+    "word": "Framework",
+    "meanings": [
+      "틀이 정해져 있어 그 안에 코드를 채우는 개발 뼈대",
+      "Framework"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "프레임워크"
+    ],
+    "level": 1,
+    "aliases": [
+      "Framework"
+    ],
+    "confusable": [
+      "Library",
+      "SDK"
+    ]
+  },
+  {
+    "word": "Library",
+    "meanings": [
+      "필요할 때 가져다 쓰는 코드 모음",
+      "Library"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "라이브러리"
+    ],
+    "level": 1,
+    "aliases": [
+      "Library"
+    ],
+    "confusable": [
+      "Framework",
+      "SDK"
+    ]
+  },
+  {
+    "word": "SDK",
+    "meanings": [
+      "특정 플랫폼 개발용 도구 모음",
+      "Software Development Kit"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "소프트웨어 개발 키트"
+    ],
+    "level": 1,
+    "aliases": [
+      "SDK",
+      "Software Development Kit"
+    ],
+    "confusable": [
+      "Framework",
+      "Library"
+    ]
+  },
+  {
+    "word": "IDE",
+    "meanings": [
+      "코드 작성·실행·디버깅을 한곳에서 하는 도구",
+      "Integrated Development Environment"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "통합 개발 환경"
+    ],
+    "level": 1,
+    "aliases": [
+      "IDE",
+      "Integrated Development Environment"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "CLI",
+    "meanings": [
+      "명령어로 조작하는 방식",
+      "Command Line Interface"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "명령줄 인터페이스"
+    ],
+    "level": 1,
+    "aliases": [
+      "CLI",
+      "Command Line Interface"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "GUI",
+    "meanings": [
+      "그림·버튼으로 조작하는 화면 방식",
+      "Graphical User Interface"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "그래픽 사용자 인터페이스"
+    ],
+    "level": 1,
+    "aliases": [
+      "GUI",
+      "Graphical User Interface"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "UI/UX",
+    "meanings": [
+      "화면 구성 / 사용 경험",
+      "User Interface / User Experience"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "사용자 인터페이스 사용자 경험"
+    ],
+    "level": 1,
+    "aliases": [
+      "UI/UX",
+      "User Interface / User Experience",
+      "UI UX"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Middleware",
+    "meanings": [
+      "프로그램 사이에서 연결·중계하는 소프트웨어",
+      "Middleware"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "미들웨어"
+    ],
+    "level": 1,
+    "aliases": [
+      "Middleware"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Open source",
+    "meanings": [
+      "소스코드가 공개되어 누구나 쓰고 고칠 수 있는 것",
+      "Open Source"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "오픈소스"
+    ],
+    "level": 1,
+    "aliases": [
+      "Open source",
+      "Open Source"
+    ],
+    "confusable": []
+  },
+  {
+    "word": "Agile",
+    "meanings": [
+      "짧게 나눠 만들고 자주 고치는 개발 방식",
+      "Agile"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "애자일"
+    ],
+    "level": 1,
+    "aliases": [
+      "Agile"
+    ],
+    "confusable": [
+      "Scrum",
+      "Sprint",
+      "PDCA"
+    ]
+  },
+  {
+    "word": "Scrum",
+    "meanings": [
+      "스프린트 단위로 일하는 애자일 방법",
+      "Scrum"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "스크럼"
+    ],
+    "level": 1,
+    "aliases": [
+      "Scrum"
+    ],
+    "confusable": [
+      "Agile",
+      "Sprint",
+      "PDCA"
+    ]
+  },
+  {
+    "word": "Sprint",
+    "meanings": [
+      "1~4주 단위의 짧은 개발 주기",
+      "Sprint"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "스프린트"
+    ],
+    "level": 1,
+    "aliases": [
+      "Sprint"
+    ],
+    "confusable": [
+      "Agile",
+      "Scrum"
+    ]
+  },
+  {
+    "word": "MVP",
+    "meanings": [
+      "핵심 기능만 담은 최소 제품",
+      "Minimum Viable Product"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "최소 기능 제품"
+    ],
+    "level": 1,
+    "aliases": [
+      "MVP",
+      "Minimum Viable Product"
+    ],
+    "confusable": [
+      "PoC",
+      "UAT"
+    ]
+  },
+  {
+    "word": "PoC",
+    "meanings": [
+      "개념이 실제로 되는지 확인하는 검증",
+      "Proof of Concept"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "개념 증명"
+    ],
+    "level": 1,
+    "aliases": [
+      "PoC",
+      "Proof of Concept"
+    ],
+    "confusable": [
+      "MVP",
+      "UAT"
+    ]
+  },
+  {
+    "word": "QA",
+    "meanings": [
+      "품질을 검증·보증하는 활동",
+      "Quality Assurance"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "품질 보증"
+    ],
+    "level": 1,
+    "aliases": [
+      "QA",
+      "Quality Assurance"
+    ],
+    "confusable": [
+      "UAT",
+      "Regression test",
+      "Smoke test",
+      "E2E test"
+    ]
+  },
+  {
+    "word": "UAT",
+    "meanings": [
+      "사용자가 직접 확인하는 인수 테스트",
+      "User Acceptance Test"
+    ],
+    "partOfSpeech": "기초",
+    "near": [
+      "사용자 인수 테스트"
+    ],
+    "level": 1,
+    "aliases": [
+      "UAT",
+      "User Acceptance Test"
+    ],
+    "confusable": [
+      "MVP",
+      "PoC",
+      "QA",
+      "Regression test",
+      "Smoke test",
+      "E2E test"
+    ]
+  }
+]
