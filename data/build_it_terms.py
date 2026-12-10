@@ -758,6 +758,15 @@ def main():
         assert ko not in first, f"첫 뜻 중복: {ko!r} — {first[ko]} / {w}"
         first[ko] = w
 
+    # 추가한 날짜. 앱이 최근 30일 안에 들어온 용어에 🆕 를 붙이고 '새 용어' 로 골라 풀게 한다.
+    # 원격 목록으로 용어를 더할 때마다 여기에 (날짜, 묶음) 을 한 줄씩 늘린다.
+    # 처음 424개는 날짜가 없다 — 새 용어가 아니다.
+    ADDED = [("2026-12-10", JD_1210)]
+    added = {}
+    for day, batch in ADDED:
+        for _, w, *_ in batch:
+            added[w] = day
+
     words = {r[1] for r in T}
     conf = {}
     for g in CONFUSABLE:
@@ -769,12 +778,15 @@ def main():
     deck = []
     for cat, w, full, ko, near, star in T:
         al = [w, full] + ALIASES.get(w, [])
-        deck.append({
+        item = {
             "word": w, "meanings": [ko, full], "partOfSpeech": cat, "near": near,
             "level": 1 if w in lv else (3 if star else 2),      # 1 기초 / 2 일반 / 3 면접 우선
             "aliases": list(dict.fromkeys(a for a in al if a)),  # 뜻→용어 채점 시 인정할 표기
             "confusable": conf.get(w, []),                       # 객관식 오답 1순위 후보
-        })
+        }
+        if w in added:
+            item["added"] = added[w]                             # 추가한 날 (YYYY-MM-DD)
+        deck.append(item)
     json.dump(deck, open(os.path.join(HERE, "it_terms.json"), "w", encoding="utf-8"),
               ensure_ascii=False, indent=2)
 

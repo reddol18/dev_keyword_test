@@ -48,6 +48,9 @@ export function parseTerms(raw: unknown): Word[] | null {
     for (const k of ['near', 'aliases', 'confusable'] as const) {
       if (r[k] != null && !isStrArr(r[k])) return null;
     }
+    if (r.added != null && !(typeof r.added === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(r.added))) {
+      return null;
+    }
     if (seen.has(r.word)) return null;
     seen.add(r.word);
 
@@ -56,6 +59,7 @@ export function parseTerms(raw: unknown): Word[] | null {
     if (r.near != null) w.near = r.near as string[];
     if (r.aliases != null) w.aliases = r.aliases as string[];
     if (r.confusable != null) w.confusable = r.confusable as string[];
+    if (r.added != null) w.added = r.added as string;
     out.push(w);
   }
   return out;

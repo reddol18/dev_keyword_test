@@ -99,15 +99,32 @@ export function levelsOf(deck: Deck): number[] {
   return [...seen].sort((a, b) => a - b);
 }
 
+/** 이 기간 안에 추가된 용어를 '새 용어' 로 본다 */
+export const NEW_DAYS = 30;
+
+/**
+ * 최근에 추가된 용어인가. `added` 가 없으면(처음부터 있던 용어) 아니다.
+ * 날짜는 기기 시계 기준이다. 시계가 틀리면 표시가 하루 이틀 어긋날 뿐이다.
+ */
+export function isRecent(w: Word, now: Date = new Date()): boolean {
+  if (!w.added) return false;
+  const t = Date.parse(`${w.added}T00:00:00`);
+  if (Number.isNaN(t)) return false;
+  return now.getTime() - t < NEW_DAYS * 24 * 60 * 60 * 1000;
+}
+
 export type Filter = {
   /** 비어 있으면 전체 */
   levels: number[];
   /** 비어 있으면 전체 */
   fields: string[];
+  /** true 면 최근 추가된 용어만 */
+  recentOnly?: boolean;
 };
 
-export function applyFilter(deck: Deck, filter: Filter): Word[] {
+export function applyFilter(deck: Deck, filter: Filter, now: Date = new Date()): Word[] {
   return deck.words.filter((w) => {
+    if (filter.recentOnly && !isRecent(w, now)) return false;
     if (filter.levels.length > 0) {
       if (w.level == null || !filter.levels.includes(w.level)) return false;
     }

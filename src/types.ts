@@ -14,6 +14,8 @@ export type Word = {
   aliases?: string[];
   /** 헷갈리는 용어 — 객관식 오답 보기의 1순위 후보 */
   confusable?: string[];
+  /** 덱에 추가한 날 (YYYY-MM-DD). 최근이면 🆕 를 붙인다. 처음부터 있던 용어는 없다 */
+  added?: string;
 };
 
 /**

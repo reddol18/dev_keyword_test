@@ -1,13 +1,13 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Pressable, ScrollView, Text, View } from 'react-native';
 import type { DeckId, Filter } from './decks';
-import { DECKS, applyFilter, fieldsOf, getDeck, levelsOf } from './decks';
+import { DECKS, NEW_DAYS, applyFilter, fieldsOf, getDeck, isRecent, levelsOf } from './decks';
 import type { QuizMode } from './types';
 import { MODE_LABEL } from './types';
 import type { Cards } from './srs';
 import { countDue, countNew, loadCards } from './srs';
 import type { ModelStatus } from './embedding';
-import { SECTION, SRS, deckIcon, fieldIcon, levelIcon } from './icons';
+import { NEW_MARK, SECTION, SRS, deckIcon, fieldIcon, levelIcon } from './icons';
 import { C, S } from './theme';
 
 const LEVEL_LABEL: Record<number, string> = {
@@ -37,6 +37,7 @@ export default function StartScreen({
   const [deckId, setDeckId] = useState<DeckId>('it-terms');
   const [levels, setLevels] = useState<number[]>([]);
   const [fields, setFields] = useState<string[]>([]);
+  const [recentOnly, setRecentOnly] = useState(false);
   // 기본값은 처음 덱이 지원하는 방식 전부
   const [modes, setModes] = useState<QuizMode[]>(DECKS[0].modes);
   const [count, setCount] = useState(10);
@@ -64,9 +65,12 @@ export default function StartScreen({
   const deck = getDeck(deckId);
   const availableLevels = useMemo(() => levelsOf(deck), [deck]);
   const availableFields = useMemo(() => fieldsOf(deck), [deck]);
+  const recentCount = useMemo(() => deck.words.filter((w) => isRecent(w)).length, [deck]);
+  // 원격 목록이 바뀌어 새 용어가 사라졌는데 켜 둔 채면 0개가 된다
+  const recentOn = recentOnly && recentCount > 0;
   const pool = useMemo(
-    () => applyFilter(deck, { levels, fields }),
-    [deck, levels, fields],
+    () => applyFilter(deck, { levels, fields, recentOnly: recentOn }),
+    [deck, levels, fields, recentOn],
   );
   const matched = pool.length;
 
@@ -85,6 +89,7 @@ export default function StartScreen({
     setDeckId(id);
     setLevels([]);
     setFields([]);
+    setRecentOnly(false);
     setModes(getDeck(id).modes);
   };
 
@@ -147,11 +152,32 @@ export default function StartScreen({
               <Text style={{ fontWeight: '400', color: C.faint }}>
                 {'  '}{d.words.length}개
               </Text>
+              {(() => {
+                const n = d.words.filter((w) => isRecent(w)).length;
+                return n > 0 ? (
+                  <Text style={{ fontWeight: '700', color: C.no, fontSize: 13 }}>
+                    {'  '}{NEW_MARK} 새 용어 {n}
+                  </Text>
+                ) : null;
+              })()}
             </Text>
             <Text style={S.sub}>{d.description}</Text>
           </Pressable>
         ))}
       </Section>
+
+      {/* 최근 추가된 용어가 있을 때만 보인다. 없을 때 빈 칩을 두면 고장으로 읽힌다. */}
+      {recentCount > 0 && (
+        <Section title="새 용어" hint={`최근 ${NEW_DAYS}일 안에 추가`} icon={NEW_MARK}>
+          <View style={S.chipRow}>
+            <Chip
+              on={recentOn}
+              label={`${NEW_MARK} 새 용어만 ${recentCount}개`}
+              onPress={() => setRecentOnly(!recentOnly)}
+            />
+          </View>
+        </Section>
+      )}
 
       {availableLevels.length > 0 && (
         <Section title="난이도" hint="안 고르면 전체" icon={SECTION.level}>
@@ -238,7 +264,7 @@ export default function StartScreen({
       <Pressable
         style={[S.button, !canStart && S.buttonOff]}
         disabled={!canStart}
-        onPress={() => onStart({ deckId, filter: { levels, fields }, modes, count })}
+        onPress={() => onStart({ deckId, filter: { levels, fields, recentOnly: recentOn }, modes, count })}
       >
         <Text style={S.buttonText}>시작</Text>
       </Pressable>

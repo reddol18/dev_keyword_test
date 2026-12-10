@@ -21,8 +21,13 @@ describe('parseTerms', () => {
     ['level 범위 밖', [{ word: 'A', meanings: ['a'], partOfSpeech: 'x', level: 4 }]],
     ['near 가 문자열', [{ word: 'A', meanings: ['a'], partOfSpeech: 'x', near: 'b' }]],
     ['용어 중복', [w('A'), w('A')]],
+    ['added 형식 틀림', [{ ...w('A'), added: '12/10' }]],
   ])('%s → 통째로 버린다', (_, raw) => {
     expect(parseTerms(raw)).toBeNull();
+  });
+
+  it('added 를 옮긴다', () => {
+    expect(parseTerms([{ ...w('A'), added: '2026-12-10' }])![0].added).toBe('2026-12-10');
   });
 
   it('모르는 필드는 버린다', () => {
