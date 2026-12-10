@@ -24,7 +24,7 @@ export const REMOTE_TERMS_URL =
 
 const CACHE_KEY = 'remote-terms-v1';
 const FETCH_TIMEOUT_MS = 8000;
-/** 이보다 큰 응답은 뭔가 잘못된 것이다. 지금 목록은 약 150KB 다. */
+/** 이보다 큰 응답은 뭔가 잘못된 것이다. 458개 목록이 약 180KB 다. */
 const MAX_BYTES = 2_000_000;
 
 const isStr = (v: unknown): v is string => typeof v === 'string' && v.trim() !== '';
