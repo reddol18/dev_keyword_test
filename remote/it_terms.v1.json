@@ -5662,7 +5662,8 @@
       "StateGraph",
       "Subgraph",
       "LangChain",
-      "LlamaIndex"
+      "LlamaIndex",
+      "Langflow"
     ]
   },
   {
@@ -7329,7 +7330,8 @@
     ],
     "confusable": [
       "LlamaIndex",
-      "LangGraph"
+      "LangGraph",
+      "Langflow"
     ],
     "added": "2026-12-10"
   },
@@ -7731,6 +7733,27 @@
     ],
     "confusable": [
       "KOLAS"
+    ],
+    "added": "2026-12-10"
+  },
+  {
+    "word": "Langflow",
+    "meanings": [
+      "블록을 끌어다 이어 LLM 앱·에이전트 흐름을 만드는 시각적(로우코드) 빌더",
+      "Langflow"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "랭플로우",
+      "랭플로"
+    ],
+    "level": 2,
+    "aliases": [
+      "Langflow"
+    ],
+    "confusable": [
+      "LangChain",
+      "LangGraph"
     ],
     "added": "2026-12-10"
   },

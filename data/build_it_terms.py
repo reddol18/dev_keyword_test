@@ -730,6 +730,7 @@ CONFUSABLE = [
     ["Knowledge distillation", "Quantization", "LoRA"],           # 작은 모델에 옮기기 / 정밀도 낮추기 / 일부만 학습
     ["TensorRT", "ONNX", "vLLM"],                                 # GPU 최적화 엔진 / 교환 형식 / LLM 서빙 엔진
     ["LangChain", "LlamaIndex", "LangGraph"],                     # 체인 / 색인·RAG / 상태 그래프
+    ["LangChain", "LangGraph", "Langflow"],                       # 체인 / 상태 그래프 / 끌어다 놓는 빌더
     ["Weak supervision", "Active learning", "Pre-labeling"],      # 약한 라벨 / 고를 데이터 / 초안 라벨
     ["MLflow", "W&B", "DVC"],                                     # 실험·모델 기록 / 실험 그래프 / 데이터 버전
     ["Diffusion model", "Stable Diffusion", "ControlNet"],        # 방식 / 모델 / 구도 고정 보조
@@ -739,10 +740,18 @@ CONFUSABLE = [
 ]
 
 
+# ── 원격 추가 1주차 (1.1.0 출시 뒤 원격 목록으로만 내보낸다) ─────────────────
+# 쇼츠 2편(LangChain · LangGraph · Langflow) 소재. 셋 다 이름이 Lang 으로 시작해 헷갈린다.
+# 공식 표기는 Langflow (f 소문자).
+WEEK_01 = [
+    ("AI·에이전트", "Langflow", "Langflow", "블록을 끌어다 이어 LLM 앱·에이전트 흐름을 만드는 시각적(로우코드) 빌더", ["랭플로우", "랭플로"], 0),
+]
+
+
 def main():
     global T
     # 기초는 level 1. Load balancer 는 기초의 Load balancing 과 겹치므로 아키텍처에서 뺀다.
-    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 \
+    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 + WEEK_01 \
         + [(c, w, f, k, n, 0) for c, w, f, k, n in BASIC]
     lv = {w: 1 for _, w, *_ in BASIC}
 
@@ -761,7 +770,7 @@ def main():
     # 추가한 날짜. 앱이 최근 30일 안에 들어온 용어에 🆕 를 붙이고 '새 용어' 로 골라 풀게 한다.
     # 원격 목록으로 용어를 더할 때마다 여기에 (날짜, 묶음) 을 한 줄씩 늘린다.
     # 처음 424개는 날짜가 없다 — 새 용어가 아니다.
-    ADDED = [("2026-12-10", JD_1210)]
+    ADDED = [("2026-12-10", JD_1210), ("2026-12-10", WEEK_01)]
     added = {}
     for day, batch in ADDED:
         for _, w, *_ in batch:

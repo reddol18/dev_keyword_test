@@ -38,7 +38,7 @@ describe('applyFilter recentOnly', () => {
 });
 
 describe('데이터의 added', () => {
-  it('12/10 에 넣은 34개에 날짜가 붙어 있다', () => {
-    expect((master as Word[]).filter((x) => x.added === '2026-12-10')).toHaveLength(34);
+  it('12/10 에 넣은 34개 + 원격 1주차 Langflow 에 날짜가 붙어 있다', () => {
+    expect((master as Word[]).filter((x) => x.added === '2026-12-10')).toHaveLength(35);
   });
 });
