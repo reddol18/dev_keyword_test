@@ -7,7 +7,8 @@ import { MODE_LABEL } from './types';
 import type { Cards } from './srs';
 import { countDue, countNew, loadCards } from './srs';
 import type { ModelStatus } from './embedding';
-import { NEW_MARK, SECTION, SRS, deckIcon, fieldIcon, levelIcon } from './icons';
+import { SECTION, SRS, deckIcon, fieldIcon, levelIcon } from './icons';
+import NewBadge from './NewBadge';
 import { C, S } from './theme';
 
 const LEVEL_LABEL: Record<number, string> = {
@@ -147,20 +148,18 @@ export default function StartScreen({
               },
             ]}
           >
-            <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>
-              {deckIcon(d.id)}  {d.name}
-              <Text style={{ fontWeight: '400', color: C.faint }}>
-                {'  '}{d.words.length}개
+            <View style={{ flexDirection: 'row', alignItems: 'center', gap: 8 }}>
+              <Text style={{ fontSize: 16, fontWeight: '700', color: C.text }}>
+                {deckIcon(d.id)}  {d.name}
+                <Text style={{ fontWeight: '400', color: C.faint }}>
+                  {'  '}{d.words.length}개
+                </Text>
               </Text>
               {(() => {
                 const n = d.words.filter((w) => isRecent(w)).length;
-                return n > 0 ? (
-                  <Text style={{ fontWeight: '700', color: C.no, fontSize: 13 }}>
-                    {'  '}{NEW_MARK} 새 용어 {n}
-                  </Text>
-                ) : null;
+                return n > 0 ? <NewBadge count={n} /> : null;
               })()}
-            </Text>
+            </View>
             <Text style={S.sub}>{d.description}</Text>
           </Pressable>
         ))}
@@ -168,13 +167,18 @@ export default function StartScreen({
 
       {/* 최근 추가된 용어가 있을 때만 보인다. 없을 때 빈 칩을 두면 고장으로 읽힌다. */}
       {recentCount > 0 && (
-        <Section title="새 용어" hint={`최근 ${NEW_DAYS}일 안에 추가`} icon={NEW_MARK}>
+        <Section title="새 용어" hint={`최근 ${NEW_DAYS}일 안에 추가`}>
           <View style={S.chipRow}>
-            <Chip
-              on={recentOn}
-              label={`${NEW_MARK} 새 용어만 ${recentCount}개`}
+            <Pressable
               onPress={() => setRecentOnly(!recentOnly)}
-            />
+              style={[S.chip, recentOn && S.chipOn,
+                { flexDirection: 'row', alignItems: 'center', gap: 6 }]}
+            >
+              <NewBadge small />
+              <Text style={[S.chipText, recentOn && S.chipTextOn]}>
+                새 용어만 {recentCount}개
+              </Text>
+            </Pressable>
           </View>
         </Section>
       )}

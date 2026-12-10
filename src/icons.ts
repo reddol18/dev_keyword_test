@@ -73,9 +73,6 @@ export const SECTION = {
   count: '🔢',
 } as const;
 
-/** 최근에 추가된 용어 (decks.ts 의 isRecent) */
-export const NEW_MARK = '🆕';
-
 /** 간격 반복 상태 — 복습할 것 / 처음 보는 것 */
 export const SRS = {
   due: '🔁',

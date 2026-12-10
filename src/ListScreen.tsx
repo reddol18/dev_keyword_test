@@ -7,7 +7,8 @@ import type { DeckId } from './decks';
 import { DECKS, fieldsOf, getDeck, isRecent, levelsOf } from './decks';
 import type { Word } from './types';
 import { buildExport, clearCards, loadCards } from './srs';
-import { NEW_MARK, deckIcon, fieldIcon, levelIcon } from './icons';
+import { deckIcon, fieldIcon, levelIcon } from './icons';
+import NewBadge from './NewBadge';
 import { C, S } from './theme';
 
 const LEVEL_LABEL: Record<number, string> = { 1: '기초', 2: '일반', 3: '면접 우선' };
@@ -403,7 +404,7 @@ export default function ListScreen({ onExit }: { onExit: () => void }) {
             <View style={l.wordRow}>
               <Text style={l.word} numberOfLines={1}>{item.word}</Text>
               {item.level === 3 && <Text style={l.star}>★</Text>}
-              {isRecent(item) && <Text style={l.star}>{NEW_MARK}</Text>}
+              {isRecent(item) && <NewBadge small />}
             </View>
             {/* 뜻은 최대 45자라 2줄이면 거의 다 들어간다. 높이를 고정하려고
                 줄 수를 묶되, 짧은 뜻도 두 줄 자리를 차지하게 해 간격을 맞춘다. */}
