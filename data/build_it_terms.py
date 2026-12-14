@@ -835,7 +835,7 @@ WEEK_03 = [
     ("아키텍처", "RabbitMQ", "RabbitMQ", "큐에 넣은 메시지를 소비자가 꺼내 처리하면 지우는 메시지 브로커(작업 분배·재시도에 강함)", ["래빗MQ", "래빗엠큐"], 0),
     ("개발·DevOps", "Distributed tracing", "Distributed Tracing", "요청 하나가 여러 서비스를 거친 경로와 구간별 소요 시간을 trace id 로 이어 보는 기법", ["분산 추적", "분산 트레이싱"], 0),
     ("보안·권한", "Secret management", "Secret Management", "API 키·DB 비밀번호를 코드에 두지 않고 전용 저장소(Vault 등)에서 권한별로 꺼내 쓰고 교체하는 관리", ["시크릿 관리", "비밀값 관리"], 0),
-    ("보안·권한", "간편인증", "Simple Authentication", "카카오·네이버·PASS 등 민간 인증서로 본인확인·전자서명을 하는 방식(공동인증서 대신 씀)", ["민간인증서 인증", "민간 간편인증"], 0),
+    ("보안·권한", "간편인증", "Simple Authentication", "카카오·네이버·PASS 등 민간 인증서로 본인확인·전자서명을 하는 방식(공동인증서 대신 씀)", [], 0),
     ("쿠버네티스·인프라", "Terraform", "HashiCorp Terraform", "클라우드 자원을 코드로 선언하고 plan 으로 변경을 미리 본 뒤 apply 로 반영하는 IaC 도구", ["테라폼"], 0),
     ("쿠버네티스·인프라", "Argo CD", "Argo CD", "Git 의 쿠버네티스 선언 파일과 클러스터 상태를 비교해 맞춰 주는 GitOps 배포 도구(차이를 화면으로 보여 줌)", ["아르고CD", "아르고 씨디"], 0),
     ("개발·DevOps", "NestJS", "NestJS", "모듈·의존성 주입(DI) 구조를 갖춘 TypeScript Node.js 백엔드 프레임워크(Spring 과 비슷한 구조)", ["네스트JS", "네스트제이에스"], 0),

@@ -8516,10 +8516,7 @@
       "Simple Authentication"
     ],
     "partOfSpeech": "보안·권한",
-    "near": [
-      "민간인증서 인증",
-      "민간 간편인증"
-    ],
+    "near": [],
     "level": 2,
     "aliases": [
       "간편인증",
