@@ -613,6 +613,8 @@ ALIASES = {
     "IoU": ["Intersection over Union"],
     "SAP": ["S/4HANA", "SAP ERP"],
     "Edge inference": ["Edge AI", "엣지 추론"],
+    # 원격 2주차 — 용어는 쉼표 파일(CSV)과 구분해 풀네임을 붙였고, 약어만 써도 정답으로 본다
+    "CSV (Computer System Validation)": ["CSV"],
 }
 
 # 헷갈리는 묶음 — 객관식 오답은 우선 여기서, 없으면 같은 분야에서 고른다.
@@ -752,7 +754,7 @@ CONFUSABLE = [
     ["JPA", "Prisma", "ORM"],                                     # 자바 표준 / TS 도구 / 개념
     ["Spring AI", "LangChain", "LlamaIndex"],                     # 자바 / 파이썬 체인 / 파이썬 RAG
     ["OpenSearch", "Elasticsearch", "Apache Solr"],               # 갈라진 오픈소스 / 원조 / 루씬 계열 다른 엔진
-    ["CSV", "KOLAS", "TTA"],                                      # 시스템 검증 절차 / 시험기관 인정 / 시험인증 기관
+    ["CSV (Computer System Validation)", "KOLAS", "TTA"],                                     # 시스템 검증 절차 / 시험기관 인정 / 시험인증 기관
     ["Flutter", "React Native", "WebView"],                       # Dart / JS·React / 웹페이지 띄우기
 ]
 
@@ -767,7 +769,8 @@ WEEK_01 = [
 
 # ── 원격 추가 2주차 (12/14) — 최근 채용공고 4곳에서 나온 용어 ──────────────
 # 제안 18개 중 Function calling 은 Tool calling 의 허용 표기(ALIASES)로 이미 있어 뺐다.
-# CSV 는 이 덱에 '쉼표로 구분된 값' 뜻이 없어 그대로 쓰되, 뜻에 검증 절차임을 밝혔다.
+# CSV 는 '쉼표로 구분된 값' 파일로 먼저 읽히므로 용어를 'CSV (Computer System Validation)' 으로 적고,
+# 약어 CSV 만 써도 정답이 되게 ALIASES 에 넣었다.
 # 제안의 근접어는 관련 용어였다 — near 에는 음차·번역어만 두고 관련 용어는 CONFUSABLE 로 옮겼다.
 WEEK_02 = [
     ("아키텍처", "CDC", "Change Data Capture", "DB 변경(삽입·수정·삭제)을 로그에서 읽어 다른 시스템에 이벤트로 흘려보내는 방식", ["변경 데이터 캡처", "변경 데이터 수집"], 1),
@@ -785,7 +788,7 @@ WEEK_02 = [
     ("개발·DevOps", "JPA", "Java Persistence API", "자바 객체와 DB 테이블을 잇는 자바 ORM 표준(대표 구현체 Hibernate)", ["자바 퍼시스턴스 API", "제이피에이"], 0),
     ("AI·에이전트", "Spring AI", "Spring AI", "Spring 에서 여러 LLM·벡터DB·도구 호출을 같은 인터페이스로 다루게 하는 프레임워크", ["스프링 AI", "스프링 에이아이"], 0),
     ("RAG·검색", "OpenSearch", "OpenSearch", "Elasticsearch 에서 갈라져 나온 오픈소스 검색 엔진(키워드·벡터 검색 지원)", ["오픈서치"], 0),
-    ("품질 인증", "CSV", "Computer System Validation", "제약·바이오 업무 시스템이 규정(GMP 등)대로 동작함을 문서로 입증하는 검증 절차", ["컴퓨터 시스템 밸리데이션", "컴퓨터 시스템 검증"], 0),
+    ("품질 인증", "CSV (Computer System Validation)", "Computer System Validation", "제약·바이오 업무 시스템이 규정(GMP 등)대로 동작함을 문서로 입증하는 검증 절차", ["컴퓨터 시스템 밸리데이션", "컴퓨터 시스템 검증"], 0),
     ("모바일·프론트", "Flutter", "Flutter", "Dart 한 코드로 안드로이드·iOS 앱을 만드는 구글의 크로스플랫폼 앱 프레임워크", ["플러터"], 0),
 ]
 

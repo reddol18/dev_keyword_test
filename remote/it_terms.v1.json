@@ -7758,7 +7758,7 @@
     ],
     "confusable": [
       "TTA",
-      "CSV"
+      "CSV (Computer System Validation)"
     ],
     "added": "2026-12-10"
   },
@@ -7779,7 +7779,7 @@
     ],
     "confusable": [
       "KOLAS",
-      "CSV"
+      "CSV (Computer System Validation)"
     ],
     "added": "2026-12-10"
   },
@@ -8131,7 +8131,7 @@
     "added": "2026-12-14"
   },
   {
-    "word": "CSV",
+    "word": "CSV (Computer System Validation)",
     "meanings": [
       "제약·바이오 업무 시스템이 규정(GMP 등)대로 동작함을 문서로 입증하는 검증 절차",
       "Computer System Validation"
@@ -8143,8 +8143,9 @@
     ],
     "level": 2,
     "aliases": [
-      "CSV",
-      "Computer System Validation"
+      "CSV (Computer System Validation)",
+      "Computer System Validation",
+      "CSV"
     ],
     "confusable": [
       "KOLAS",
