@@ -11,7 +11,7 @@ React Native (Expo prebuild) · TypeScript · ONNX Runtime
 > 이름은 단기기억을 관장하는 **해마**(hippocampus)에서 Hippo 를 따왔다.
 > IT 용어를 먹어 치우는 하마라는 뜻이다.
 
-<sub>최종 수정 2026-12-14 · 2026-09-18 시작 · [변경 이력](#변경-이력)</sub>
+<sub>최종 수정 2026-12-15 · 2026-09-18 시작 · [변경 이력](#변경-이력)</sub>
 
 ---
 
@@ -54,7 +54,7 @@ React Native (Expo prebuild) · TypeScript · ONNX Runtime
 
 | 단어장 | 수록 | 구성 |
 |---|---|---|
-| **IT 개발 용어** | 476개 | AI·에이전트 / 개발·DevOps / 아키텍처 / 보안·권한 / 커머스 운영 /<br>모바일·프론트 / RAG·검색 / LLM 서빙 / 대화형 AI / 컨택센터 /<br>제조·스마트팩토리 / 물류 현장 / Vision AI / 기간계 연동 / SI·프로젝트 /<br>쿠버네티스·인프라 / LLM 게이트웨이 / 문서 AI·LangGraph /<br>빌드·패키지 / 타입 계약 / 서버 상태·스트림 / LLM 평가 /<br>생성형 이미지 / 공간 데이터 / 품질 인증 / 기초 |
+| **IT 개발 용어** | 497개 | AI·에이전트 / 개발·DevOps / 아키텍처 / 보안·권한 / 커머스 운영 /<br>모바일·프론트 / RAG·검색 / LLM 서빙 / 대화형 AI / 컨택센터 /<br>제조·스마트팩토리 / 물류 현장 / Vision AI / 기간계 연동 / SI·프로젝트 /<br>쿠버네티스·인프라 / LLM 게이트웨이 / 문서 AI·LangGraph /<br>빌드·패키지 / 타입 계약 / 서버 상태·스트림 / LLM 평가 /<br>생성형 이미지 / 공간 데이터 / 품질 인증 / 기초 |
 | **IT 문서 영단어** | 80개 | 문서 읽기 / 에러·로그 / 리뷰·협업 / 릴리스·운영 |
 
 용어는 한국어 뜻과 영문 풀네임을 함께 담는다. 둘 다 정답으로 인정한다.
@@ -554,7 +554,7 @@ src/
   *.test.ts         순수 함수 테스트 4개 (→ 테스트)
 jest.setup.js       네이티브 모듈(ONNX·AsyncStorage) 가짜로 바꾸기
 data/
-  it_terms.json     IT 개발 용어 476개   ← build_it_terms.py 가 생성 (원본)
+  it_terms.json     IT 개발 용어 497개   ← build_it_terms.py 가 생성 (원본)
   it_terms.bundled.json  앱에 넣는 사본 424개 ← npm run bundle-terms (출시 때만)
   it_words.json     IT 문서 영단어 80개  ← build_it_words.py 가 생성
   quiz_cli.mjs      채점·출제 로직 CLI 점검용
@@ -717,6 +717,7 @@ y=   0  투자 대비 수익률                    ← 좌표가 0으로 튐
 
 | 날짜 | 한 일 |
 |---|---|
+| **2026-12-15** | **원격 목록으로 3주차 용어 21개 추가 (476 → 497)** — 최근 채용공고에서 나온 용어 중 덱에 없던 것. 음성 대화 제어(`Turn-taking`·`End-of-turn detection`·`Backchannel`), 메시징·전환(`Kafka`·`RabbitMQ`·`Strangler fig`), 통화(`WebRTC`·`SIP`), API·개발 방식(`GraphQL`·`NestJS`·`Upstream sync`·`Trunk-based development`), 관측·보안(`Distributed tracing`·`Secret management`·`간편인증`), 인프라(`Terraform`·`Argo CD`), 프론트(`Zustand`·`Design system`·`Web accessibility`), 데이터 모델(`Ontology`). 제안 22개 중 `Multi-tenancy` 는 쿠버네티스·인프라에 이미 있어 뺐다. 이번에도 `near` 에는 음차·번역어만 넣고, 다른 영문 표기(`Strangler pattern`·`a11y` 등)는 허용 표기로, 관련 용어는 헷갈림 묶음 18개로 옮겼다(`Kafka`/`RabbitMQ`/`Redis Streams`, `Terraform`/`IaC`/`Helm` 등). 앱 출시 없이 `remote/it_terms.v1.json` 갱신만으로 간다 |
 | **2026-12-14** | **원격 목록으로 2주차 용어 17개 추가 (459 → 476)** — 최근 채용공고 4곳에서 나온 용어 중 덱에 없던 것. 데이터 흐름(`CDC`·`Transactional outbox`·`Bounded context`), 배포·관측(`GitOps`·`Helm`·`Kustomize`·`OpenTelemetry`), LLM 개발(`Prompt engineering`·`Knowledge graph`·`Ollama`·`Spring AI`), 백엔드·모바일(`FastAPI`·`JPA`·`OpenSearch`·`Flutter`), 수요공급 계획(`S&OP`), 제약 시스템 검증(`CSV (Computer System Validation)`). 새 분야는 만들지 않고 기존 분야에 넣었다. 제안 18개 중 `Function calling` 은 `Tool calling` 의 허용 표기로 이미 있어 뺐다 — 따로 넣으면 같은 뜻에 정답이 둘이 된다. `CSV` 는 쉼표로 구분된 값 파일로 먼저 읽혀서 용어를 `CSV (Computer System Validation)` 으로 적고, 약어 `CSV` 만 써도 정답으로 인정한다. 이번에도 제안의 근접어는 관련 용어라 `near` 에는 음차·번역어만 넣고, 관련 용어는 헷갈림 묶음 16개로 옮겼다(`Helm`/`Kustomize`/`GitOps`, `CDC`/`Transactional outbox`/`Event-driven`, `Ollama`/`vLLM` 등). 앱 출시 없이 `remote/it_terms.v1.json` 갱신만으로 간다 |
 | **2026-12-10** | **용어 추가를 앱 출시와 떼었다** — 매주 용어를 더하고 쇼츠로 소개할 계획인데, 용어가 앱 안 JSON 에 들어 있어 10개를 넣을 때마다 빌드·심사가 필요했다. 앱이 켜질 때 공개 저장소의 `remote/it_terms.v1.json` 을 받아(`raw.githubusercontent.com`, 8초 제한) IT 용어 덱을 바꾼다. **데이터만** 받고 코드는 받지 않는다. 받은 목록은 필드 하나라도 틀리면 통째로 버리고, 내장 목록보다 용어가 적으면 쓰지 않는다 — 앱 업데이트로 내장 목록이 커졌는데 예전에 받아 둔 목록이 덮는 일을 막는다(그래서 용어 **삭제**는 여전히 출시가 필요하다). 마지막으로 받은 목록은 AsyncStorage 에 두어 오프라인에서도 쓴다. 배포 파일은 `npm run publish-terms` 로 `data/it_terms.json` 을 복사해서만 만들고, 테스트가 둘이 같은지 확인해 덱 규칙 검사가 배포 파일에도 걸리게 했다. 목록 화면의 "인터넷은 광고 표시에만" 문구도 고쳤다. 이 기능을 넣은 **1.1.0(버전 코드 3) 출시를 준비**했다 — 스토어 문안을 458개·26개 분야로 고치고, 개인정보처리방침의 "인터넷은 광고에만" 항목에 용어 목록 받기를 더했다. **이번 출시는 앱 안에 기존 424개만 넣고 새 34개는 원격으로 받게 했다** — 원격 기능이 첫 출시부터 실제로 쓰이는지 확인하기 위해서다. 앱에 넣는 목록을 원본과 떼어 `data/it_terms.bundled.json` 사본으로 두고, 원격 배포본이 사본의 용어를 하나도 빠뜨리지 않는지 테스트로 막았다. **새 용어 표시를 같은 출시에 넣었다** — 용어마다 추가한 날(`added`)을 두고, 30일 안에 들어온 용어에 빨간 「NEW」 배지를 붙인다(시작 화면 덱 카드의 「NEW 34」, 「새 용어만」 칩, 목록). 처음엔 이모지 🆕 를 썼는데 샤오미 기기에서 회색 네모로 나와 눈에 띄지 않아, 기기 글꼴에 맡기지 않고 직접 그리는 배지로 바꿨다. 1.1.0 의 원격 목록 검사는 모르는 필드를 버리게 되어 있어서, 이 필드를 지금 읽게 해 두지 않으면 1.1.0 사용자에게는 나중에 표시를 붙일 길이 없다. 이미 만든 AAB(버전 코드 3)는 올리지 않고 버전 코드를 4로 올렸다 · **IT 용어 34개 추가 (424 → 458)** — 최근 2주 채용공고(Vision AI·공간 AI·세무 AI)와 플레이 출시·GPU 작업에서 나온 용어 중 덱에 없던 것. 검출 모델(`YOLO`·`RT-DETR`·`Segmentation`), 라벨링 비용(`Active learning`·`Weak supervision`·`Pre-labeling`), 경량화·서빙(`Knowledge distillation`·`TensorRT`·`ONNX`), 실험 관리(`MLflow`·`W&B`·`DVC`) 등. 분야 3개(`생성형 이미지`·`공간 데이터`·`품질 인증`)를 새로 두고 화면 이모지를 붙였다. 제안된 36개 중 `Docker`·`Serverless` 는 기초에 이미 있어 뺐다. 제안의 '근접어'는 관련 용어였는데 덱의 `near` 는 **정답으로 인정하는 표현**이라 그대로 넣으면 `YOLO` 에 `RT-DETR` 라고 써도 맞게 된다. `near` 에는 음차·번역어만 넣고, 관련 용어는 헷갈림 묶음 11개로 옮겨 객관식 오답 후보로 쓴다 · **1.1.0(버전 코드 4) 플레이 스토어 공개** — 심사를 통과해 같은 날 공개됐다 · **원격 목록으로 첫 용어 추가 (458 → 459)** — 쇼츠 2편(LangChain·LangGraph·Langflow)에 맞춰 `Langflow` 를 넣고 셋을 헷갈림 묶음으로 묶었다. 앱 출시 없이 `remote/it_terms.v1.json` push 만으로 사용자에게 간다 — 이 기능을 만든 목적대로 처음 쓴 경우다 |
 | **2026-11-17** | **갤럭시 S8(안드로이드 9, RAM 3.6GB)에서 느린 기기 전용 두 건을 확인하고 닫았다** — 전날 고쳐 둔 코드를 릴리스 APK 로 올려 실제로 재현을 시도했다. [#22](https://github.com/reddol18/dev_keyword_test/issues/22): 주관식 채점(`확인`) 후 **120ms** 만에 하드웨어 뒤로가기를 넣었더니 그만두기 다이얼로그가 한 겹만 뜨고 문구가 "지금까지 푼 **2문제**"로 정확했다. 끝까지 풀어 본 오답노트도 `quota`→`limit`, `truncated`→`cut` 으로 각자 제 문제에 붙었고 답 안 한 문제에는 `모르겠어요` 배지가 달렸다 — 이슈가 경고한 "답한 적 없는 문제가 오답으로 기록된다"가 일어나지 않았다. 덤으로 **S8 에서 ONNX 추론이 1초 이내**임을 쟀다(`채점 중...` 이 +5ms 에 잡히고 +716ms 에는 이미 결과). 이슈가 가정한 2초보다 짧지만 스와이프를 붙이면 끼어들기 충분한 길이다. [#23](https://github.com/reddol18/dev_keyword_test/issues/23): 106MB 모델이 **로딩에 성공**해 `● AI 채점 준비됨` 이 떴다(Native Heap 168MB, crash 버퍼 비어 있음). 다만 **SWAP PSS 가 173MB** 라 메모리 압박은 실재한다 — `failed` 경로는 이 기기로 재현할 수 없어 더 낮은 사양이 생길 때까지 코드만 준비된 상태로 둔다 · **스토어 스크린샷을 1080px 로 다시 찍었다** — 720px 이던 4장을 **1080×1920 다섯 장**으로 교체(객관식 `pgvector` → 채점 정답 → 오답노트 → 시작(복습 8개) → 목록). S8 원본 1080×2220 은 콘솔의 9:16 조건에 안 맞아 상태 표시줄·내비게이션 바를 잘라냈다. 구글이 추천 노출 조건으로 드는 1080px 를 이제 충족한다. **광고 없는 결과 화면도 처음 찍었다** — 이전 기기는 무선 adb 라 네트워크를 끊으면 연결까지 끊겨 못 했는데, S8 은 USB 라 `svc wifi disable` 로 네트워크만 죽여도 adb 가 살아 있다(`settings put global airplane_mode_on 1` 은 값만 바뀌고 라디오는 안 꺼진다 — 브로드캐스트가 거부된다). `screencap` 결과물은 32bpp 라 `Format24bppRgb` 로 다시 그려 저장했다, 스토어가 스크린샷에 알파를 허용하지 않는다 · **구글 플레이 프로덕션에 제출했다 (검토 중)** — 첫 AAB 가 "16KB 메모리 페이지 크기 미지원" 오류로 막혔다. AAB 안의 64비트 `.so` 17개를 ELF 정렬로 검사하니 `libonnxruntimejsi.so` 하나만 4KB 였다. 이것만 `onnxruntime-react-native` 의 CMake 로 우리 빌드에서 컴파일되고 NDK r27b 기본값이 4KB 라서다. `scripts-postinstall.js` 에 `-Wl,-z,max-page-size=16384` 패치를 넣어 17개 모두 16KB 로 맞췄다. 막힌 AAB 가 버전 코드 1 을 차지해 2 로 올렸다. 과정은 `store/play-release-record.md` 에 화면에서 확인한 것과 못 한 것을 갈라 기록했다 |

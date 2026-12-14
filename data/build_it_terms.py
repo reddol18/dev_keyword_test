@@ -615,6 +615,11 @@ ALIASES = {
     "Edge inference": ["Edge AI", "엣지 추론"],
     # 원격 2주차 — 용어는 쉼표 파일(CSV)과 구분해 풀네임을 붙였고, 약어만 써도 정답으로 본다
     "CSV (Computer System Validation)": ["CSV"],
+    # 원격 3주차 — 같은 개념의 다른 영문 표기
+    "Strangler fig": ["Strangler pattern", "Strangler"],
+    "Secret management": ["Secrets management"],
+    "Trunk-based development": ["Trunk-based"],
+    "Web accessibility": ["Accessibility", "a11y"],
 }
 
 # 헷갈리는 묶음 — 객관식 오답은 우선 여기서, 없으면 같은 분야에서 고른다.
@@ -756,6 +761,25 @@ CONFUSABLE = [
     ["OpenSearch", "Elasticsearch", "Apache Solr"],               # 갈라진 오픈소스 / 원조 / 루씬 계열 다른 엔진
     ["CSV (Computer System Validation)", "KOLAS", "TTA"],                                     # 시스템 검증 절차 / 시험기관 인정 / 시험인증 기관
     ["Flutter", "React Native", "WebView"],                       # Dart / JS·React / 웹페이지 띄우기
+    # 원격 3주차 (12/15)
+    ["Turn-taking", "End-of-turn detection", "Backchannel"],      # 차례 제어 / 끝났는지 판단 / 차례를 안 가져가는 맞장구
+    ["Upstream sync", "Merge", "Branch"],                         # 원본 변경 받아 합치기 / 합치기 / 갈래
+    ["GraphQL", "REST", "tRPC"],                                  # 필드 골라 질의 / 자원별 URL / TS 함수 호출
+    ["Kafka", "RabbitMQ", "Redis Streams"],                       # 로그 보존·다시 읽기 / 꺼내면 삭제 / Redis 의 스트림
+    ["RabbitMQ", "Queue", "Pub/Sub"],                             # 브로커 제품 / 개념 / 개념
+    ["Strangler fig", "Canary release", "Blue-green"],            # 기능 단위로 옮기기 / 일부 사용자 먼저 / 한 번에 전환
+    ["Ontology", "Knowledge graph", "Bounded context"],           # 개념·관계 규칙 / 개체 데이터 / 단어 뜻이 통하는 경계
+    ["WebRTC", "SIP", "WebSocket"],                               # 브라우저 실시간 음성·영상 / 전화 신호 / 양방향 데이터
+    ["SIP", "IPCC", "IVR"],                                       # 신호 규약 / VoIP 콜센터 / 자동응답
+    ["Distributed tracing", "OpenTelemetry", "Observability"],    # 기법 / 계측 도구 / 개념
+    ["Secret management", "AES-GCM", "PII masking"],              # 비밀값 보관·교체 / 암호화 방식 / 개인정보 가리기
+    ["간편인증", "OAuth", "SSO", "MFA"],                          # 민간 인증서 본인확인 / 권한 위임 / 한 번 로그인 / 여러 요소
+    ["Terraform", "IaC", "Helm"],                                 # 도구 / 개념 / 쿠버네티스 패키지
+    ["Argo CD", "GitOps", "Helm"],                                # 도구 / 배포 방식 / 차트 패키지
+    ["NestJS", "FastAPI", "Next.js"],                             # TS 백엔드 / 파이썬 백엔드 / React 풀스택
+    ["Trunk-based development", "Feature flag", "CI/CD"],         # 브랜치 전략 / 기능 숨기기 / 자동화
+    ["Zustand", "TanStack Query", "RxJS"],                        # 클라이언트 상태 / 서버 상태 캐시 / 스트림
+    ["Design system", "Web accessibility", "UI/UX"],              # 규칙·컴포넌트 묶음 / 누구나 쓰게 / 화면·경험 설계
 ]
 
 
@@ -793,10 +817,39 @@ WEEK_02 = [
 ]
 
 
+# ── 원격 추가 3주차 (12/15) — 최근 채용공고에서 나온 용어 ────────────────────
+# 제안 22개 중 Multi-tenancy 는 쿠버네티스·인프라에 이미 있어 뺐다.
+# 제안의 근접어는 관련 용어였다 — near 에는 음차·번역어만 두고 관련 용어는 CONFUSABLE 로 옮겼다.
+# 다른 영문 표기(Strangler pattern, a11y 등)는 ALIASES 에 넣었다.
+WEEK_03 = [
+    ("대화형 AI", "Turn-taking", "Turn-taking", "음성 대화에서 사용자와 AI 가 말할 차례를 주고받는 제어(언제 말하고 언제 기다릴지)", ["턴테이킹", "말차례 교대"], 1),
+    ("대화형 AI", "End-of-turn detection", "End-of-Turn Detection", "사용자가 말을 끝냈는지 잠깐 쉰 것인지를 무음 길이·억양·문맥으로 판단하는 기능", ["발화 종료 감지", "턴 종료 감지"], 1),
+    ("대화형 AI", "Backchannel", "Backchannel", "상대가 말하는 도중 '네'·'음' 처럼 듣고 있음을 알리는 짧은 맞장구(차례를 가져가지 않는다)", ["백채널", "맞장구"], 1),
+    ("개발·DevOps", "Upstream sync", "Upstream Synchronization", "포크해 고쳐 쓰는 저장소에 원본(upstream)의 새 변경을 주기적으로 받아 합치는 작업", ["업스트림 동기화", "업스트림 싱크"], 1),
+    ("개발·DevOps", "GraphQL", "GraphQL", "클라이언트가 스키마에 정의된 필드 중 필요한 것만 골라 한 번에 요청하는 API 질의 언어", ["그래프QL", "그래프큐엘"], 1),
+    ("아키텍처", "Kafka", "Apache Kafka", "이벤트를 순서대로 로그에 쌓아 두고 소비자마다 자기 위치(offset)부터 읽어 가는 분산 스트리밍 플랫폼", ["카프카", "아파치 카프카"], 1),
+    ("아키텍처", "Strangler fig", "Strangler Fig Pattern", "레거시를 한 번에 갈아엎지 않고 기능 단위로 새 시스템에 옮기며 요청을 점점 새 쪽으로 돌리는 교체 방식", ["스트랭글러 피그", "스트랭글러 패턴", "교살자 무화과 패턴"], 1),
+    ("RAG·검색", "Ontology", "Ontology", "업무 개념(설비·공정·고객 등)과 그 관계·규칙을 정의해 데이터를 같은 뜻으로 묶는 공통 개념 모델", ["온톨로지"], 1),
+    ("컨택센터", "WebRTC", "Web Real-Time Communication", "브라우저·앱끼리 플러그인 없이 음성·영상을 실시간으로 주고받는 표준(저지연 음성봇·화상 상담)", ["웹RTC", "웹알티씨"], 0),
+    ("컨택센터", "SIP", "Session Initiation Protocol", "인터넷 전화(VoIP)에서 통화를 연결·종료하는 신호 규약(음성 자체는 RTP 로 흐른다)", ["세션 개시 프로토콜", "에스아이피"], 0),
+    ("아키텍처", "RabbitMQ", "RabbitMQ", "큐에 넣은 메시지를 소비자가 꺼내 처리하면 지우는 메시지 브로커(작업 분배·재시도에 강함)", ["래빗MQ", "래빗엠큐"], 0),
+    ("개발·DevOps", "Distributed tracing", "Distributed Tracing", "요청 하나가 여러 서비스를 거친 경로와 구간별 소요 시간을 trace id 로 이어 보는 기법", ["분산 추적", "분산 트레이싱"], 0),
+    ("보안·권한", "Secret management", "Secret Management", "API 키·DB 비밀번호를 코드에 두지 않고 전용 저장소(Vault 등)에서 권한별로 꺼내 쓰고 교체하는 관리", ["시크릿 관리", "비밀값 관리"], 0),
+    ("보안·권한", "간편인증", "Simple Authentication", "카카오·네이버·PASS 등 민간 인증서로 본인확인·전자서명을 하는 방식(공동인증서 대신 씀)", ["민간인증서 인증", "민간 간편인증"], 0),
+    ("쿠버네티스·인프라", "Terraform", "HashiCorp Terraform", "클라우드 자원을 코드로 선언하고 plan 으로 변경을 미리 본 뒤 apply 로 반영하는 IaC 도구", ["테라폼"], 0),
+    ("쿠버네티스·인프라", "Argo CD", "Argo CD", "Git 의 쿠버네티스 선언 파일과 클러스터 상태를 비교해 맞춰 주는 GitOps 배포 도구(차이를 화면으로 보여 줌)", ["아르고CD", "아르고 씨디"], 0),
+    ("개발·DevOps", "NestJS", "NestJS", "모듈·의존성 주입(DI) 구조를 갖춘 TypeScript Node.js 백엔드 프레임워크(Spring 과 비슷한 구조)", ["네스트JS", "네스트제이에스"], 0),
+    ("개발·DevOps", "Trunk-based development", "Trunk-Based Development", "긴 기능 브랜치 대신 main 에 작은 변경을 자주 합치고 미완성 기능은 플래그로 숨기는 브랜치 전략", ["트렁크 기반 개발"], 0),
+    ("모바일·프론트", "Zustand", "Zustand", "React 용 가벼운 클라이언트 상태 관리 라이브러리(서버 데이터는 TanStack Query 에 맡기는 조합이 흔함)", ["주스탄드", "주스탄트"], 0),
+    ("모바일·프론트", "Design system", "Design System", "색·글꼴·간격 규칙과 공통 UI 컴포넌트를 한 묶음으로 관리해 모든 화면을 같은 디자인 언어로 만드는 체계", ["디자인 시스템"], 0),
+    ("모바일·프론트", "Web accessibility", "Web Accessibility", "스크린리더·키보드 사용자도 쓸 수 있게 시맨틱 태그·대체 텍스트·포커스 순서를 지키는 것(기준 WCAG)", ["웹 접근성", "접근성"], 0),
+]
+
+
 def main():
     global T
     # 기초는 level 1. Load balancer 는 기초의 Load balancing 과 겹치므로 아키텍처에서 뺀다.
-    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 + WEEK_01 + WEEK_02 \
+    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 + WEEK_01 + WEEK_02 + WEEK_03 \
         + [(c, w, f, k, n, 0) for c, w, f, k, n in BASIC]
     lv = {w: 1 for _, w, *_ in BASIC}
 
@@ -815,7 +868,7 @@ def main():
     # 추가한 날짜. 앱이 최근 30일 안에 들어온 용어에 🆕 를 붙이고 '새 용어' 로 골라 풀게 한다.
     # 원격 목록으로 용어를 더할 때마다 여기에 (날짜, 묶음) 을 한 줄씩 늘린다.
     # 처음 424개는 날짜가 없다 — 새 용어가 아니다.
-    ADDED = [("2026-12-10", JD_1210), ("2026-12-10", WEEK_01), ("2026-12-14", WEEK_02)]
+    ADDED = [("2026-12-10", JD_1210), ("2026-12-10", WEEK_01), ("2026-12-14", WEEK_02), ("2026-12-15", WEEK_03)]
     added = {}
     for day, batch in ADDED:
         for _, w, *_ in batch:

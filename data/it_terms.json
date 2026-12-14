@@ -761,7 +761,9 @@
     ],
     "confusable": [
       "GitOps",
-      "IaC"
+      "IaC",
+      "Trunk-based development",
+      "Feature flag"
     ]
   },
   {
@@ -1038,7 +1040,8 @@
     "confusable": [
       "Blue-green",
       "Feature flag",
-      "Rollback"
+      "Rollback",
+      "Strangler fig"
     ]
   },
   {
@@ -1059,7 +1062,8 @@
     "confusable": [
       "Canary release",
       "Feature flag",
-      "Rollback"
+      "Rollback",
+      "Strangler fig"
     ]
   },
   {
@@ -1081,7 +1085,9 @@
     "confusable": [
       "Canary release",
       "Blue-green",
-      "Rollback"
+      "Rollback",
+      "Trunk-based development",
+      "CI/CD"
     ]
   },
   {
@@ -1101,7 +1107,9 @@
     ],
     "confusable": [
       "GitOps",
-      "CI/CD"
+      "CI/CD",
+      "Terraform",
+      "Helm"
     ]
   },
   {
@@ -1121,7 +1129,8 @@
     ],
     "confusable": [
       "OpenTelemetry",
-      "SLI"
+      "SLI",
+      "Distributed tracing"
     ]
   },
   {
@@ -1423,7 +1432,9 @@
     ],
     "confusable": [
       "FastAPI",
-      "OpenAPI"
+      "OpenAPI",
+      "GraphQL",
+      "tRPC"
     ]
   },
   {
@@ -1486,7 +1497,8 @@
     "confusable": [
       "Pub/Sub",
       "Webhook",
-      "Event-driven"
+      "Event-driven",
+      "RabbitMQ"
     ]
   },
   {
@@ -1532,7 +1544,8 @@
     "confusable": [
       "Queue",
       "Webhook",
-      "Event-driven"
+      "Event-driven",
+      "RabbitMQ"
     ]
   },
   {
@@ -1933,7 +1946,11 @@
       "OAuth",
       "Open Authorization"
     ],
-    "confusable": []
+    "confusable": [
+      "간편인증",
+      "SSO",
+      "MFA"
+    ]
   },
   {
     "word": "SSO",
@@ -1954,7 +1971,9 @@
     "confusable": [
       "AuthN",
       "AuthZ",
-      "MFA"
+      "MFA",
+      "간편인증",
+      "OAuth"
     ]
   },
   {
@@ -1996,7 +2015,9 @@
     "confusable": [
       "AuthN",
       "AuthZ",
-      "SSO"
+      "SSO",
+      "간편인증",
+      "OAuth"
     ]
   },
   {
@@ -3213,7 +3234,8 @@
     ],
     "confusable": [
       "AICC",
-      "IVR"
+      "IVR",
+      "SIP"
     ]
   },
   {
@@ -3372,7 +3394,8 @@
     ],
     "confusable": [
       "AICC",
-      "IPCC"
+      "IPCC",
+      "SIP"
     ]
   },
   {
@@ -5283,7 +5306,8 @@
     ],
     "confusable": [
       "PII masking",
-      "Luhn check"
+      "Luhn check",
+      "Secret management"
     ]
   },
   {
@@ -5304,7 +5328,8 @@
     ],
     "confusable": [
       "AES-GCM",
-      "Luhn check"
+      "Luhn check",
+      "Secret management"
     ]
   },
   {
@@ -5553,7 +5578,9 @@
     ],
     "confusable": [
       "Consumer group",
-      "Pending reclaim"
+      "Pending reclaim",
+      "Kafka",
+      "RabbitMQ"
     ]
   },
   {
@@ -6321,7 +6348,9 @@
     ],
     "confusable": [
       "App Router",
-      "RSC"
+      "RSC",
+      "NestJS",
+      "FastAPI"
     ]
   },
   {
@@ -6568,7 +6597,9 @@
     ],
     "confusable": [
       "ts-rest",
-      "OpenAPI"
+      "OpenAPI",
+      "GraphQL",
+      "REST"
     ]
   },
   {
@@ -6671,7 +6702,9 @@
     ],
     "confusable": [
       "stale-while-revalidate",
-      "invalidateQueries"
+      "invalidateQueries",
+      "Zustand",
+      "RxJS"
     ]
   },
   {
@@ -6732,7 +6765,9 @@
     ],
     "confusable": [
       "Observable",
-      "SSE"
+      "SSE",
+      "Zustand",
+      "TanStack Query"
     ]
   },
   {
@@ -7413,7 +7448,9 @@
     ],
     "confusable": [
       "SSE",
-      "Webhook"
+      "Webhook",
+      "WebRTC",
+      "SIP"
     ],
     "added": "2026-12-10"
   },
@@ -7870,7 +7907,9 @@
     ],
     "confusable": [
       "MSA",
-      "Monolith"
+      "Monolith",
+      "Ontology",
+      "Knowledge graph"
     ],
     "added": "2026-12-14"
   },
@@ -7915,7 +7954,8 @@
     ],
     "confusable": [
       "Observability",
-      "SLI"
+      "SLI",
+      "Distributed tracing"
     ],
     "added": "2026-12-14"
   },
@@ -7937,7 +7977,8 @@
       "CI/CD",
       "IaC",
       "Helm",
-      "Kustomize"
+      "Kustomize",
+      "Argo CD"
     ],
     "added": "2026-12-14"
   },
@@ -7981,7 +8022,9 @@
     ],
     "confusable": [
       "Vector DB",
-      "Hybrid search"
+      "Hybrid search",
+      "Ontology",
+      "Bounded context"
     ],
     "added": "2026-12-14"
   },
@@ -8022,7 +8065,9 @@
     ],
     "confusable": [
       "OpenAPI",
-      "REST"
+      "REST",
+      "NestJS",
+      "Next.js"
     ],
     "added": "2026-12-14"
   },
@@ -8043,7 +8088,10 @@
     ],
     "confusable": [
       "Kustomize",
-      "GitOps"
+      "GitOps",
+      "Terraform",
+      "IaC",
+      "Argo CD"
     ],
     "added": "2026-12-14"
   },
@@ -8172,6 +8220,468 @@
       "WebView"
     ],
     "added": "2026-12-14"
+  },
+  {
+    "word": "Turn-taking",
+    "meanings": [
+      "음성 대화에서 사용자와 AI 가 말할 차례를 주고받는 제어(언제 말하고 언제 기다릴지)",
+      "Turn-taking"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "턴테이킹",
+      "말차례 교대"
+    ],
+    "level": 3,
+    "aliases": [
+      "Turn-taking"
+    ],
+    "confusable": [
+      "End-of-turn detection",
+      "Backchannel"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "End-of-turn detection",
+    "meanings": [
+      "사용자가 말을 끝냈는지 잠깐 쉰 것인지를 무음 길이·억양·문맥으로 판단하는 기능",
+      "End-of-Turn Detection"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "발화 종료 감지",
+      "턴 종료 감지"
+    ],
+    "level": 3,
+    "aliases": [
+      "End-of-turn detection",
+      "End-of-Turn Detection"
+    ],
+    "confusable": [
+      "Turn-taking",
+      "Backchannel"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Backchannel",
+    "meanings": [
+      "상대가 말하는 도중 '네'·'음' 처럼 듣고 있음을 알리는 짧은 맞장구(차례를 가져가지 않는다)",
+      "Backchannel"
+    ],
+    "partOfSpeech": "대화형 AI",
+    "near": [
+      "백채널",
+      "맞장구"
+    ],
+    "level": 3,
+    "aliases": [
+      "Backchannel"
+    ],
+    "confusable": [
+      "Turn-taking",
+      "End-of-turn detection"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Upstream sync",
+    "meanings": [
+      "포크해 고쳐 쓰는 저장소에 원본(upstream)의 새 변경을 주기적으로 받아 합치는 작업",
+      "Upstream Synchronization"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "업스트림 동기화",
+      "업스트림 싱크"
+    ],
+    "level": 3,
+    "aliases": [
+      "Upstream sync",
+      "Upstream Synchronization"
+    ],
+    "confusable": [
+      "Merge",
+      "Branch"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "GraphQL",
+    "meanings": [
+      "클라이언트가 스키마에 정의된 필드 중 필요한 것만 골라 한 번에 요청하는 API 질의 언어",
+      "GraphQL"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "그래프QL",
+      "그래프큐엘"
+    ],
+    "level": 3,
+    "aliases": [
+      "GraphQL"
+    ],
+    "confusable": [
+      "REST",
+      "tRPC"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Kafka",
+    "meanings": [
+      "이벤트를 순서대로 로그에 쌓아 두고 소비자마다 자기 위치(offset)부터 읽어 가는 분산 스트리밍 플랫폼",
+      "Apache Kafka"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "카프카",
+      "아파치 카프카"
+    ],
+    "level": 3,
+    "aliases": [
+      "Kafka",
+      "Apache Kafka"
+    ],
+    "confusable": [
+      "RabbitMQ",
+      "Redis Streams"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Strangler fig",
+    "meanings": [
+      "레거시를 한 번에 갈아엎지 않고 기능 단위로 새 시스템에 옮기며 요청을 점점 새 쪽으로 돌리는 교체 방식",
+      "Strangler Fig Pattern"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "스트랭글러 피그",
+      "스트랭글러 패턴",
+      "교살자 무화과 패턴"
+    ],
+    "level": 3,
+    "aliases": [
+      "Strangler fig",
+      "Strangler Fig Pattern",
+      "Strangler pattern",
+      "Strangler"
+    ],
+    "confusable": [
+      "Canary release",
+      "Blue-green"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Ontology",
+    "meanings": [
+      "업무 개념(설비·공정·고객 등)과 그 관계·규칙을 정의해 데이터를 같은 뜻으로 묶는 공통 개념 모델",
+      "Ontology"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "온톨로지"
+    ],
+    "level": 3,
+    "aliases": [
+      "Ontology"
+    ],
+    "confusable": [
+      "Knowledge graph",
+      "Bounded context"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "WebRTC",
+    "meanings": [
+      "브라우저·앱끼리 플러그인 없이 음성·영상을 실시간으로 주고받는 표준(저지연 음성봇·화상 상담)",
+      "Web Real-Time Communication"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "웹RTC",
+      "웹알티씨"
+    ],
+    "level": 2,
+    "aliases": [
+      "WebRTC",
+      "Web Real-Time Communication"
+    ],
+    "confusable": [
+      "SIP",
+      "WebSocket"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "SIP",
+    "meanings": [
+      "인터넷 전화(VoIP)에서 통화를 연결·종료하는 신호 규약(음성 자체는 RTP 로 흐른다)",
+      "Session Initiation Protocol"
+    ],
+    "partOfSpeech": "컨택센터",
+    "near": [
+      "세션 개시 프로토콜",
+      "에스아이피"
+    ],
+    "level": 2,
+    "aliases": [
+      "SIP",
+      "Session Initiation Protocol"
+    ],
+    "confusable": [
+      "WebRTC",
+      "WebSocket",
+      "IPCC",
+      "IVR"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "RabbitMQ",
+    "meanings": [
+      "큐에 넣은 메시지를 소비자가 꺼내 처리하면 지우는 메시지 브로커(작업 분배·재시도에 강함)",
+      "RabbitMQ"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "래빗MQ",
+      "래빗엠큐"
+    ],
+    "level": 2,
+    "aliases": [
+      "RabbitMQ"
+    ],
+    "confusable": [
+      "Kafka",
+      "Redis Streams",
+      "Queue",
+      "Pub/Sub"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Distributed tracing",
+    "meanings": [
+      "요청 하나가 여러 서비스를 거친 경로와 구간별 소요 시간을 trace id 로 이어 보는 기법",
+      "Distributed Tracing"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "분산 추적",
+      "분산 트레이싱"
+    ],
+    "level": 2,
+    "aliases": [
+      "Distributed tracing",
+      "Distributed Tracing"
+    ],
+    "confusable": [
+      "OpenTelemetry",
+      "Observability"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Secret management",
+    "meanings": [
+      "API 키·DB 비밀번호를 코드에 두지 않고 전용 저장소(Vault 등)에서 권한별로 꺼내 쓰고 교체하는 관리",
+      "Secret Management"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "시크릿 관리",
+      "비밀값 관리"
+    ],
+    "level": 2,
+    "aliases": [
+      "Secret management",
+      "Secret Management",
+      "Secrets management"
+    ],
+    "confusable": [
+      "AES-GCM",
+      "PII masking"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "간편인증",
+    "meanings": [
+      "카카오·네이버·PASS 등 민간 인증서로 본인확인·전자서명을 하는 방식(공동인증서 대신 씀)",
+      "Simple Authentication"
+    ],
+    "partOfSpeech": "보안·권한",
+    "near": [
+      "민간인증서 인증",
+      "민간 간편인증"
+    ],
+    "level": 2,
+    "aliases": [
+      "간편인증",
+      "Simple Authentication"
+    ],
+    "confusable": [
+      "OAuth",
+      "SSO",
+      "MFA"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Terraform",
+    "meanings": [
+      "클라우드 자원을 코드로 선언하고 plan 으로 변경을 미리 본 뒤 apply 로 반영하는 IaC 도구",
+      "HashiCorp Terraform"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "테라폼"
+    ],
+    "level": 2,
+    "aliases": [
+      "Terraform",
+      "HashiCorp Terraform"
+    ],
+    "confusable": [
+      "IaC",
+      "Helm"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Argo CD",
+    "meanings": [
+      "Git 의 쿠버네티스 선언 파일과 클러스터 상태를 비교해 맞춰 주는 GitOps 배포 도구(차이를 화면으로 보여 줌)",
+      "Argo CD"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "아르고CD",
+      "아르고 씨디"
+    ],
+    "level": 2,
+    "aliases": [
+      "Argo CD"
+    ],
+    "confusable": [
+      "GitOps",
+      "Helm"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "NestJS",
+    "meanings": [
+      "모듈·의존성 주입(DI) 구조를 갖춘 TypeScript Node.js 백엔드 프레임워크(Spring 과 비슷한 구조)",
+      "NestJS"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "네스트JS",
+      "네스트제이에스"
+    ],
+    "level": 2,
+    "aliases": [
+      "NestJS"
+    ],
+    "confusable": [
+      "FastAPI",
+      "Next.js"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Trunk-based development",
+    "meanings": [
+      "긴 기능 브랜치 대신 main 에 작은 변경을 자주 합치고 미완성 기능은 플래그로 숨기는 브랜치 전략",
+      "Trunk-Based Development"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "트렁크 기반 개발"
+    ],
+    "level": 2,
+    "aliases": [
+      "Trunk-based development",
+      "Trunk-Based Development",
+      "Trunk-based"
+    ],
+    "confusable": [
+      "Feature flag",
+      "CI/CD"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Zustand",
+    "meanings": [
+      "React 용 가벼운 클라이언트 상태 관리 라이브러리(서버 데이터는 TanStack Query 에 맡기는 조합이 흔함)",
+      "Zustand"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "주스탄드",
+      "주스탄트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Zustand"
+    ],
+    "confusable": [
+      "TanStack Query",
+      "RxJS"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Design system",
+    "meanings": [
+      "색·글꼴·간격 규칙과 공통 UI 컴포넌트를 한 묶음으로 관리해 모든 화면을 같은 디자인 언어로 만드는 체계",
+      "Design System"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "디자인 시스템"
+    ],
+    "level": 2,
+    "aliases": [
+      "Design system",
+      "Design System"
+    ],
+    "confusable": [
+      "Web accessibility",
+      "UI/UX"
+    ],
+    "added": "2026-12-15"
+  },
+  {
+    "word": "Web accessibility",
+    "meanings": [
+      "스크린리더·키보드 사용자도 쓸 수 있게 시맨틱 태그·대체 텍스트·포커스 순서를 지키는 것(기준 WCAG)",
+      "Web Accessibility"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "웹 접근성",
+      "접근성"
+    ],
+    "level": 2,
+    "aliases": [
+      "Web accessibility",
+      "Web Accessibility",
+      "Accessibility",
+      "a11y"
+    ],
+    "confusable": [
+      "Design system",
+      "UI/UX"
+    ],
+    "added": "2026-12-15"
   },
   {
     "word": "Server",
@@ -9296,7 +9806,8 @@
     "confusable": [
       "Commit",
       "Merge",
-      "PR"
+      "PR",
+      "Upstream sync"
     ]
   },
   {
@@ -9317,7 +9828,8 @@
     "confusable": [
       "Commit",
       "Branch",
-      "PR"
+      "PR",
+      "Upstream sync"
     ]
   },
   {
@@ -9540,7 +10052,10 @@
       "User Interface / User Experience",
       "UI UX"
     ],
-    "confusable": []
+    "confusable": [
+      "Design system",
+      "Web accessibility"
+    ]
   },
   {
     "word": "Middleware",
