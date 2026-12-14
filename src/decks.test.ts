@@ -41,4 +41,7 @@ describe('데이터의 added', () => {
   it('12/10 에 넣은 34개 + 원격 1주차 Langflow 에 날짜가 붙어 있다', () => {
     expect((master as Word[]).filter((x) => x.added === '2026-12-10')).toHaveLength(35);
   });
+  it('원격 2주차 17개에 12/14 날짜가 붙어 있다', () => {
+    expect((master as Word[]).filter((x) => x.added === '2026-12-14')).toHaveLength(17);
+  });
 });

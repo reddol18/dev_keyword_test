@@ -75,7 +75,8 @@
     "confusable": [
       "Few-shot",
       "CoT",
-      "Temperature"
+      "Temperature",
+      "Prompt engineering"
     ]
   },
   {
@@ -428,7 +429,9 @@
     "confusable": [
       "pgvector",
       "Milvus",
-      "Qdrant"
+      "Qdrant",
+      "Knowledge graph",
+      "Hybrid search"
     ]
   },
   {
@@ -531,7 +534,8 @@
     "confusable": [
       "System prompt",
       "CoT",
-      "Temperature"
+      "Temperature",
+      "Prompt engineering"
     ]
   },
   {
@@ -755,7 +759,10 @@
       "CICD",
       "CI CD"
     ],
-    "confusable": []
+    "confusable": [
+      "GitOps",
+      "IaC"
+    ]
   },
   {
     "word": "DevOps",
@@ -1092,7 +1099,10 @@
       "IaC",
       "Infrastructure as Code"
     ],
-    "confusable": []
+    "confusable": [
+      "GitOps",
+      "CI/CD"
+    ]
   },
   {
     "word": "Observability",
@@ -1109,7 +1119,10 @@
     "aliases": [
       "Observability"
     ],
-    "confusable": []
+    "confusable": [
+      "OpenTelemetry",
+      "SLI"
+    ]
   },
   {
     "word": "SLA",
@@ -1168,7 +1181,9 @@
     ],
     "confusable": [
       "SLA",
-      "SLO"
+      "SLO",
+      "OpenTelemetry",
+      "Observability"
     ]
   },
   {
@@ -1273,7 +1288,8 @@
       "At-least-once",
       "Retry / Backoff",
       "Reproducibility",
-      "Temperature"
+      "Temperature",
+      "Transactional outbox"
     ]
   },
   {
@@ -1405,7 +1421,10 @@
       "REST",
       "Representational State Transfer"
     ],
-    "confusable": []
+    "confusable": [
+      "FastAPI",
+      "OpenAPI"
+    ]
   },
   {
     "word": "Webhook",
@@ -1488,7 +1507,9 @@
     "confusable": [
       "Queue",
       "Pub/Sub",
-      "Webhook"
+      "Webhook",
+      "CDC",
+      "Transactional outbox"
     ]
   },
   {
@@ -1531,7 +1552,8 @@
     ],
     "confusable": [
       "Monolith",
-      "Serverless"
+      "Serverless",
+      "Bounded context"
     ]
   },
   {
@@ -1552,7 +1574,8 @@
     ],
     "confusable": [
       "MSA",
-      "Serverless"
+      "Serverless",
+      "Bounded context"
     ]
   },
   {
@@ -2211,7 +2234,9 @@
     ],
     "confusable": [
       "Backorder",
-      "Fulfillment"
+      "Fulfillment",
+      "S&OP",
+      "SCM"
     ]
   },
   {
@@ -2384,7 +2409,10 @@
     "aliases": [
       "React Native"
     ],
-    "confusable": []
+    "confusable": [
+      "Flutter",
+      "WebView"
+    ]
   },
   {
     "word": "Expo",
@@ -2556,7 +2584,9 @@
     "confusable": [
       "BM25",
       "Reranker",
-      "RRF"
+      "RRF",
+      "Knowledge graph",
+      "Vector DB"
     ]
   },
   {
@@ -2758,7 +2788,8 @@
     ],
     "confusable": [
       "Apache Solr",
-      "BM25"
+      "BM25",
+      "OpenSearch"
     ]
   },
   {
@@ -2779,7 +2810,8 @@
     ],
     "confusable": [
       "Elasticsearch",
-      "BM25"
+      "BM25",
+      "OpenSearch"
     ]
   },
   {
@@ -2927,7 +2959,8 @@
       "Gemma",
       "Open-weight model",
       "TensorRT",
-      "ONNX"
+      "ONNX",
+      "Ollama"
     ]
   },
   {
@@ -2950,7 +2983,8 @@
     ],
     "confusable": [
       "vLLM",
-      "Gemma"
+      "Gemma",
+      "Ollama"
     ]
   },
   {
@@ -3440,7 +3474,9 @@
     ],
     "confusable": [
       "MES",
-      "ERP"
+      "ERP",
+      "S&OP",
+      "Safety stock"
     ]
   },
   {
@@ -5579,7 +5615,8 @@
     ],
     "confusable": [
       "Idempotency",
-      "Retry / Backoff"
+      "Retry / Backoff",
+      "Transactional outbox"
     ]
   },
   {
@@ -6592,7 +6629,9 @@
       "tRPC",
       "ts-rest",
       "zod",
-      "openapi-typescript"
+      "openapi-typescript",
+      "FastAPI",
+      "REST"
     ]
   },
   {
@@ -6817,7 +6856,8 @@
     "confusable": [
       "Drizzle",
       "ORM",
-      "Multi-DB driver"
+      "Multi-DB driver",
+      "JPA"
     ]
   },
   {
@@ -7331,7 +7371,8 @@
     "confusable": [
       "LlamaIndex",
       "LangGraph",
-      "Langflow"
+      "Langflow",
+      "Spring AI"
     ],
     "added": "2026-12-10"
   },
@@ -7351,7 +7392,8 @@
     ],
     "confusable": [
       "LangChain",
-      "LangGraph"
+      "LangGraph",
+      "Spring AI"
     ],
     "added": "2026-12-10"
   },
@@ -7444,7 +7486,10 @@
     "aliases": [
       "WebView"
     ],
-    "confusable": [],
+    "confusable": [
+      "Flutter",
+      "React Native"
+    ],
     "added": "2026-12-10"
   },
   {
@@ -7712,7 +7757,8 @@
       "Korea Laboratory Accreditation Scheme"
     ],
     "confusable": [
-      "TTA"
+      "TTA",
+      "CSV"
     ],
     "added": "2026-12-10"
   },
@@ -7732,7 +7778,8 @@
       "Telecommunications Technology Association"
     ],
     "confusable": [
-      "KOLAS"
+      "KOLAS",
+      "CSV"
     ],
     "added": "2026-12-10"
   },
@@ -7756,6 +7803,374 @@
       "LangGraph"
     ],
     "added": "2026-12-10"
+  },
+  {
+    "word": "CDC",
+    "meanings": [
+      "DB 변경(삽입·수정·삭제)을 로그에서 읽어 다른 시스템에 이벤트로 흘려보내는 방식",
+      "Change Data Capture"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "변경 데이터 캡처",
+      "변경 데이터 수집"
+    ],
+    "level": 3,
+    "aliases": [
+      "CDC",
+      "Change Data Capture"
+    ],
+    "confusable": [
+      "Transactional outbox",
+      "Event-driven"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Transactional outbox",
+    "meanings": [
+      "DB 변경과 보낼 메시지를 한 트랜잭션으로 outbox 테이블에 함께 저장한 뒤 따로 발행하는 패턴",
+      "Transactional Outbox Pattern"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "트랜잭셔널 아웃박스",
+      "아웃박스 패턴",
+      "Outbox pattern"
+    ],
+    "level": 3,
+    "aliases": [
+      "Transactional outbox",
+      "Transactional Outbox Pattern"
+    ],
+    "confusable": [
+      "CDC",
+      "Event-driven",
+      "At-least-once",
+      "Idempotency"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Bounded context",
+    "meanings": [
+      "같은 단어가 같은 뜻으로 통하는 도메인 경계(경계마다 모델을 따로 둔다)",
+      "Bounded Context (DDD)"
+    ],
+    "partOfSpeech": "아키텍처",
+    "near": [
+      "바운디드 컨텍스트",
+      "경계 컨텍스트",
+      "제한된 컨텍스트"
+    ],
+    "level": 3,
+    "aliases": [
+      "Bounded context",
+      "Bounded Context (DDD)"
+    ],
+    "confusable": [
+      "MSA",
+      "Monolith"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "S&OP",
+    "meanings": [
+      "판매 예측과 생산·재고·구매 계획을 하나의 숫자로 맞추는 월간 계획 절차",
+      "Sales and Operations Planning"
+    ],
+    "partOfSpeech": "커머스 운영",
+    "near": [
+      "판매운영계획",
+      "수요공급 계획",
+      "에스앤오피"
+    ],
+    "level": 3,
+    "aliases": [
+      "S&OP",
+      "Sales and Operations Planning"
+    ],
+    "confusable": [
+      "SCM",
+      "Safety stock"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "OpenTelemetry",
+    "meanings": [
+      "로그·지표·트레이스를 같은 형식으로 수집해 원하는 백엔드로 보내는 표준 계측 도구",
+      "OpenTelemetry (OTel)"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "OTel",
+      "오픈텔레메트리"
+    ],
+    "level": 3,
+    "aliases": [
+      "OpenTelemetry",
+      "OpenTelemetry (OTel)"
+    ],
+    "confusable": [
+      "Observability",
+      "SLI"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "GitOps",
+    "meanings": [
+      "Git 저장소의 선언 파일을 정답으로 두고 도구가 클러스터를 그 상태로 자동으로 맞추는 배포 방식",
+      "GitOps"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "깃옵스"
+    ],
+    "level": 3,
+    "aliases": [
+      "GitOps"
+    ],
+    "confusable": [
+      "CI/CD",
+      "IaC",
+      "Helm",
+      "Kustomize"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Prompt engineering",
+    "meanings": [
+      "지시문·예시·출력 형식을 설계해 LLM 답의 정확도와 일관성을 높이는 작업",
+      "Prompt Engineering"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "프롬프트 엔지니어링",
+      "프롬프트 설계"
+    ],
+    "level": 3,
+    "aliases": [
+      "Prompt engineering",
+      "Prompt Engineering"
+    ],
+    "confusable": [
+      "System prompt",
+      "Few-shot"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Knowledge graph",
+    "meanings": [
+      "개체와 관계를 노드·간선으로 저장해 관계를 따라 근거를 찾게 하는 데이터 구조",
+      "Knowledge Graph"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "지식 그래프",
+      "놀리지 그래프"
+    ],
+    "level": 3,
+    "aliases": [
+      "Knowledge graph",
+      "Knowledge Graph"
+    ],
+    "confusable": [
+      "Vector DB",
+      "Hybrid search"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Ollama",
+    "meanings": [
+      "오픈소스 LLM 을 내 PC·서버에서 명령 한 줄로 내려받아 실행하는 로컬 추론 도구",
+      "Ollama"
+    ],
+    "partOfSpeech": "LLM 서빙",
+    "near": [
+      "올라마"
+    ],
+    "level": 3,
+    "aliases": [
+      "Ollama"
+    ],
+    "confusable": [
+      "vLLM",
+      "Open-weight model"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "FastAPI",
+    "meanings": [
+      "타입 힌트로 요청 검증과 OpenAPI 문서를 자동으로 만들어 주는 Python 비동기 웹 프레임워크",
+      "FastAPI"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "패스트API",
+      "패스트에이피아이"
+    ],
+    "level": 3,
+    "aliases": [
+      "FastAPI"
+    ],
+    "confusable": [
+      "OpenAPI",
+      "REST"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Helm",
+    "meanings": [
+      "쿠버네티스 배포 파일 묶음(차트)을 값만 바꿔 설치·업그레이드·롤백하는 패키지 관리자",
+      "Helm"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "헬름",
+      "헬름 차트"
+    ],
+    "level": 2,
+    "aliases": [
+      "Helm"
+    ],
+    "confusable": [
+      "Kustomize",
+      "GitOps"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Kustomize",
+    "meanings": [
+      "기본 YAML 위에 환경별 차이만 덧씌워(overlay) 쿠버네티스 배포 파일을 만드는 도구",
+      "Kustomize"
+    ],
+    "partOfSpeech": "쿠버네티스·인프라",
+    "near": [
+      "커스터마이즈"
+    ],
+    "level": 2,
+    "aliases": [
+      "Kustomize"
+    ],
+    "confusable": [
+      "Helm",
+      "GitOps"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "JPA",
+    "meanings": [
+      "자바 객체와 DB 테이블을 잇는 자바 ORM 표준(대표 구현체 Hibernate)",
+      "Java Persistence API"
+    ],
+    "partOfSpeech": "개발·DevOps",
+    "near": [
+      "자바 퍼시스턴스 API",
+      "제이피에이"
+    ],
+    "level": 2,
+    "aliases": [
+      "JPA",
+      "Java Persistence API"
+    ],
+    "confusable": [
+      "Prisma",
+      "ORM"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Spring AI",
+    "meanings": [
+      "Spring 에서 여러 LLM·벡터DB·도구 호출을 같은 인터페이스로 다루게 하는 프레임워크",
+      "Spring AI"
+    ],
+    "partOfSpeech": "AI·에이전트",
+    "near": [
+      "스프링 AI",
+      "스프링 에이아이"
+    ],
+    "level": 2,
+    "aliases": [
+      "Spring AI"
+    ],
+    "confusable": [
+      "LangChain",
+      "LlamaIndex"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "OpenSearch",
+    "meanings": [
+      "Elasticsearch 에서 갈라져 나온 오픈소스 검색 엔진(키워드·벡터 검색 지원)",
+      "OpenSearch"
+    ],
+    "partOfSpeech": "RAG·검색",
+    "near": [
+      "오픈서치"
+    ],
+    "level": 2,
+    "aliases": [
+      "OpenSearch"
+    ],
+    "confusable": [
+      "Elasticsearch",
+      "Apache Solr"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "CSV",
+    "meanings": [
+      "제약·바이오 업무 시스템이 규정(GMP 등)대로 동작함을 문서로 입증하는 검증 절차",
+      "Computer System Validation"
+    ],
+    "partOfSpeech": "품질 인증",
+    "near": [
+      "컴퓨터 시스템 밸리데이션",
+      "컴퓨터 시스템 검증"
+    ],
+    "level": 2,
+    "aliases": [
+      "CSV",
+      "Computer System Validation"
+    ],
+    "confusable": [
+      "KOLAS",
+      "TTA"
+    ],
+    "added": "2026-12-14"
+  },
+  {
+    "word": "Flutter",
+    "meanings": [
+      "Dart 한 코드로 안드로이드·iOS 앱을 만드는 구글의 크로스플랫폼 앱 프레임워크",
+      "Flutter"
+    ],
+    "partOfSpeech": "모바일·프론트",
+    "near": [
+      "플러터"
+    ],
+    "level": 2,
+    "aliases": [
+      "Flutter"
+    ],
+    "confusable": [
+      "React Native",
+      "WebView"
+    ],
+    "added": "2026-12-14"
   },
   {
     "word": "Server",
@@ -8231,7 +8646,8 @@
     "confusable": [
       "Prisma",
       "Drizzle",
-      "Multi-DB driver"
+      "Multi-DB driver",
+      "JPA"
     ]
   },
   {

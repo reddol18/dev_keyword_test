@@ -737,6 +737,23 @@ CONFUSABLE = [
     ["BIM", "IFC", "DWG / DXF"],                                  # 관리 방식 / BIM 교환 형식 / CAD 도면
     ["KOLAS", "TTA"],                                             # 시험기관 인정 제도 / 시험인증 기관
     ["WebSocket", "SSE", "Webhook"],                              # 양방향 / 서버→브라우저 / 서버→서버
+    # 원격 2주차 (12/14)
+    ["CDC", "Transactional outbox", "Event-driven"],              # 로그에서 변경 읽기 / 같은 트랜잭션에 메시지 저장 / 개념
+    ["Transactional outbox", "At-least-once", "Idempotency"],     # 유실 방지 / 중복 전제 / 중복 방어
+    ["Bounded context", "MSA", "Monolith"],                       # 도메인 경계 / 서비스 분리 / 한 덩어리
+    ["S&OP", "SCM", "Safety stock"],                              # 계획 절차 / 공급망 전체 / 재고 기준
+    ["OpenTelemetry", "Observability", "SLI"],                    # 계측 도구 / 개념 / 지표
+    ["GitOps", "CI/CD", "IaC"],                                   # Git 기준 동기화 / 빌드·배포 자동화 / 인프라 코드화
+    ["Helm", "Kustomize", "GitOps"],                              # 차트·값 / overlay / 배포 방식
+    ["Prompt engineering", "System prompt", "Few-shot"],          # 작업 / 지시문 위치 / 예시 기법
+    ["Knowledge graph", "Vector DB", "Hybrid search"],            # 관계 / 유사도 / 섞어 찾기
+    ["Ollama", "vLLM", "Open-weight model"],                      # 로컬 실행 / 대량 서빙 엔진 / 모델 종류
+    ["FastAPI", "OpenAPI", "REST"],                               # 프레임워크 / 명세 / 설계 방식
+    ["JPA", "Prisma", "ORM"],                                     # 자바 표준 / TS 도구 / 개념
+    ["Spring AI", "LangChain", "LlamaIndex"],                     # 자바 / 파이썬 체인 / 파이썬 RAG
+    ["OpenSearch", "Elasticsearch", "Apache Solr"],               # 갈라진 오픈소스 / 원조 / 루씬 계열 다른 엔진
+    ["CSV", "KOLAS", "TTA"],                                      # 시스템 검증 절차 / 시험기관 인정 / 시험인증 기관
+    ["Flutter", "React Native", "WebView"],                       # Dart / JS·React / 웹페이지 띄우기
 ]
 
 
@@ -748,10 +765,35 @@ WEEK_01 = [
 ]
 
 
+# ── 원격 추가 2주차 (12/14) — 최근 채용공고 4곳에서 나온 용어 ──────────────
+# 제안 18개 중 Function calling 은 Tool calling 의 허용 표기(ALIASES)로 이미 있어 뺐다.
+# CSV 는 이 덱에 '쉼표로 구분된 값' 뜻이 없어 그대로 쓰되, 뜻에 검증 절차임을 밝혔다.
+# 제안의 근접어는 관련 용어였다 — near 에는 음차·번역어만 두고 관련 용어는 CONFUSABLE 로 옮겼다.
+WEEK_02 = [
+    ("아키텍처", "CDC", "Change Data Capture", "DB 변경(삽입·수정·삭제)을 로그에서 읽어 다른 시스템에 이벤트로 흘려보내는 방식", ["변경 데이터 캡처", "변경 데이터 수집"], 1),
+    ("아키텍처", "Transactional outbox", "Transactional Outbox Pattern", "DB 변경과 보낼 메시지를 한 트랜잭션으로 outbox 테이블에 함께 저장한 뒤 따로 발행하는 패턴", ["트랜잭셔널 아웃박스", "아웃박스 패턴", "Outbox pattern"], 1),
+    ("아키텍처", "Bounded context", "Bounded Context (DDD)", "같은 단어가 같은 뜻으로 통하는 도메인 경계(경계마다 모델을 따로 둔다)", ["바운디드 컨텍스트", "경계 컨텍스트", "제한된 컨텍스트"], 1),
+    ("커머스 운영", "S&OP", "Sales and Operations Planning", "판매 예측과 생산·재고·구매 계획을 하나의 숫자로 맞추는 월간 계획 절차", ["판매운영계획", "수요공급 계획", "에스앤오피"], 1),
+    ("개발·DevOps", "OpenTelemetry", "OpenTelemetry (OTel)", "로그·지표·트레이스를 같은 형식으로 수집해 원하는 백엔드로 보내는 표준 계측 도구", ["OTel", "오픈텔레메트리"], 1),
+    ("개발·DevOps", "GitOps", "GitOps", "Git 저장소의 선언 파일을 정답으로 두고 도구가 클러스터를 그 상태로 자동으로 맞추는 배포 방식", ["깃옵스"], 1),
+    ("AI·에이전트", "Prompt engineering", "Prompt Engineering", "지시문·예시·출력 형식을 설계해 LLM 답의 정확도와 일관성을 높이는 작업", ["프롬프트 엔지니어링", "프롬프트 설계"], 1),
+    ("RAG·검색", "Knowledge graph", "Knowledge Graph", "개체와 관계를 노드·간선으로 저장해 관계를 따라 근거를 찾게 하는 데이터 구조", ["지식 그래프", "놀리지 그래프"], 1),
+    ("LLM 서빙", "Ollama", "Ollama", "오픈소스 LLM 을 내 PC·서버에서 명령 한 줄로 내려받아 실행하는 로컬 추론 도구", ["올라마"], 1),
+    ("개발·DevOps", "FastAPI", "FastAPI", "타입 힌트로 요청 검증과 OpenAPI 문서를 자동으로 만들어 주는 Python 비동기 웹 프레임워크", ["패스트API", "패스트에이피아이"], 1),
+    ("쿠버네티스·인프라", "Helm", "Helm", "쿠버네티스 배포 파일 묶음(차트)을 값만 바꿔 설치·업그레이드·롤백하는 패키지 관리자", ["헬름", "헬름 차트"], 0),
+    ("쿠버네티스·인프라", "Kustomize", "Kustomize", "기본 YAML 위에 환경별 차이만 덧씌워(overlay) 쿠버네티스 배포 파일을 만드는 도구", ["커스터마이즈"], 0),
+    ("개발·DevOps", "JPA", "Java Persistence API", "자바 객체와 DB 테이블을 잇는 자바 ORM 표준(대표 구현체 Hibernate)", ["자바 퍼시스턴스 API", "제이피에이"], 0),
+    ("AI·에이전트", "Spring AI", "Spring AI", "Spring 에서 여러 LLM·벡터DB·도구 호출을 같은 인터페이스로 다루게 하는 프레임워크", ["스프링 AI", "스프링 에이아이"], 0),
+    ("RAG·검색", "OpenSearch", "OpenSearch", "Elasticsearch 에서 갈라져 나온 오픈소스 검색 엔진(키워드·벡터 검색 지원)", ["오픈서치"], 0),
+    ("품질 인증", "CSV", "Computer System Validation", "제약·바이오 업무 시스템이 규정(GMP 등)대로 동작함을 문서로 입증하는 검증 절차", ["컴퓨터 시스템 밸리데이션", "컴퓨터 시스템 검증"], 0),
+    ("모바일·프론트", "Flutter", "Flutter", "Dart 한 코드로 안드로이드·iOS 앱을 만드는 구글의 크로스플랫폼 앱 프레임워크", ["플러터"], 0),
+]
+
+
 def main():
     global T
     # 기초는 level 1. Load balancer 는 기초의 Load balancing 과 겹치므로 아키텍처에서 뺀다.
-    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 + WEEK_01 \
+    T = [r for r in T if r[1] != "Load balancer"] + EICN + TCCINS + DOCFLOW + STACK + JD_1210 + WEEK_01 + WEEK_02 \
         + [(c, w, f, k, n, 0) for c, w, f, k, n in BASIC]
     lv = {w: 1 for _, w, *_ in BASIC}
 
@@ -770,7 +812,7 @@ def main():
     # 추가한 날짜. 앱이 최근 30일 안에 들어온 용어에 🆕 를 붙이고 '새 용어' 로 골라 풀게 한다.
     # 원격 목록으로 용어를 더할 때마다 여기에 (날짜, 묶음) 을 한 줄씩 늘린다.
     # 처음 424개는 날짜가 없다 — 새 용어가 아니다.
-    ADDED = [("2026-12-10", JD_1210), ("2026-12-10", WEEK_01)]
+    ADDED = [("2026-12-10", JD_1210), ("2026-12-10", WEEK_01), ("2026-12-14", WEEK_02)]
     added = {}
     for day, batch in ADDED:
         for _, w, *_ in batch:
